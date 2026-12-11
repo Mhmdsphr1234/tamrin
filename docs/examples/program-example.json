@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "example-full-body",
+  "version": 1,
+  "addedIn": "1.1.0",
+  "name": { "fa": "تمام‌بدن ۲۰ دقیقه‌ای (نمونه)", "en": "20-minute full body (example)" },
+  "style": { "fa": "تمام‌بدن با وزن بدن", "en": "Bodyweight full body" },
+  "description": {
+    "fa": "نمونه‌ی فرمت برای مستندات. این فایل در برنامه نمایش داده نمی‌شود.",
+    "en": "Format example for the docs. This file is not shown in the app."
+  },
+  "level": "beginner",
+  "equipment": [],
+  "daysPerWeek": 3,
+  "durationMin": 20,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "Post title or first line of the caption",
+    "author": "@account",
+    "url": "https://www.instagram.com/p/EXAMPLE/",
+    "retrievedAt": "2026-12-11",
+    "notes": { "fa": "تعداد ست‌ها در ویدیو گفته نشده بود.", "en": "The video did not say how many sets." }
+  },
+  "workouts": [
+    {
+      "id": "a",
+      "name": { "fa": "روز A", "en": "Day A" },
+      "days": [0, 2, 4],
+      "items": [
+        { "exercise": "Bodyweight_Squat", "sets": 3, "reps": 15, "rest": 45, "suggested": ["sets", "rest"] },
+        { "exercise": "Pushups", "sets": 3, "reps": 10, "rest": 60, "suggested": ["rest"] },
+        { "exercise": "Plank", "sets": 3, "seconds": 30, "rest": 30, "suggested": [] },
+        { "exercise": "custom:hollow-hold", "sets": 3, "seconds": 20, "rest": 40, "suggested": ["sets", "seconds", "rest"],
+          "note": { "fa": "کمر را به زمین بچسبانید.", "en": "Keep the lower back on the floor." } }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "hollow-hold",
+      "name": { "fa": "هالو هولد", "en": "Hollow hold" },
+      "steps": {
+        "fa": ["به پشت دراز بکشید و دست‌ها را بالای سر ببرید.", "شانه‌ها و پاها را کمی از زمین بلند کنید.", "کمر را به زمین فشار دهید و نگه دارید."],
+        "en": ["Lie on your back with arms overhead.", "Lift shoulders and legs a little off the floor.", "Press the lower back into the floor and hold."]
+      },
+      "frames": ["hollow-hold-0.webp", "hollow-hold-1.webp"],
+      "primary": ["abdominals"],
+      "secondary": [],
+      "equipment": [],
+      "level": "beginner",
+      "timed": true,
+      "perSide": false
+    }
+  ]
+}

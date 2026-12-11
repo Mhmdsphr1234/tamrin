@@ -1,0 +1,15 @@
+name: 🏋️ پیشنهاد برنامه‌ی آماده / Program suggestion
+description: یک برنامه‌ی تمرینی برای «برنامه‌های هارک» / A workout program for "Programs from Hark"
+labels: [program]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: منبع (لینک یا نام) / Source (link or name)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: حرکات، ست‌ها، تکرارها / Moves, sets, reps
+      description: هر چه در منبع گفته شده؛ بقیه پیشنهادی علامت می‌خورد. / Whatever the source states; anything else is marked as suggested.

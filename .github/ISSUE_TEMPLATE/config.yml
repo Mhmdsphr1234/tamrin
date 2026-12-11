@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 گزارش مشکل امنیتی / Report a security vulnerability
+    url: https://github.com/Mhmdsphr1234/tamrin/security/advisories/new
+    about: خصوصی گزارش دهید، نه در Issue عمومی / Please report privately, not in a public issue.
+  - name: 📖 فرمت برنامه‌های آماده / Ready-made program format
+    url: https://github.com/Mhmdsphr1234/tamrin/blob/main/docs/PROGRAMS.md
+    about: چطور یک برنامه به «برنامه‌های هارک» اضافه می‌شود / How a program is added to "Programs from Hark".

@@ -1,0 +1,13 @@
+{
+  "name": "tamrin-worker",
+  "private": true,
+  "description": "Cloudflare Worker that serves the Tamrin web app (static, no backend)",
+  "scripts": {
+    "build": "cd .. && npm run build && node worker/build-site.mjs",
+    "upload-images": "node upload-images.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.1"
+  }
+}

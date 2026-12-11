@@ -1,0 +1,63 @@
+import { existsSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { filterLibrary, LIBRARY, LIBRARY_BY_ID, normalizeSearch, PATTERNS } from '../src/lib/library';
+import { MUSCLES } from '../src/lib/types';
+
+const pub = (u: string) => new URL('../public/' + decodeURIComponent(u.replace(/^\.\//, '')), import.meta.url);
+
+describe('exercise library', () => {
+  it('has the full home library with unique ids', () => {
+    expect(LIBRARY.length).toBeGreaterThanOrEqual(350);
+    expect(new Set(LIBRARY.map((e) => e.id)).size).toBe(LIBRARY.length);
+  });
+  it('every exercise is complete in both languages', () => {
+    for (const e of LIBRARY) {
+      expect(e.name.fa, e.id).toBeTruthy();
+      expect(e.name.en, e.id).toBeTruthy();
+      expect(e.steps.fa!.length, e.id).toBeGreaterThanOrEqual(3);
+      expect(e.steps.en!.length, e.id).toBeGreaterThanOrEqual(1);
+      expect(PATTERNS[e.pattern!], e.id).toBeTruthy();
+      expect(e.primary.length, e.id).toBeGreaterThan(0);
+      for (const m of [...e.primary, ...e.secondary]) expect(MUSCLES).toContain(m);
+    }
+  });
+  it('every pattern has good-for, 3 mistakes and 3 tips in fa and en', () => {
+    for (const [k, p] of Object.entries(PATTERNS)) {
+      for (const l of ['fa', 'en'] as const) {
+        expect(p[l].good, k).toBeTruthy();
+        expect(p[l].mistakes.length, k).toBe(3);
+        expect(p[l].tips.length, k).toBe(3);
+      }
+    }
+  });
+  it('every exercise has two bundled frames', () => {
+    for (const e of LIBRARY) {
+      expect(e.frames.length).toBe(2);
+      for (const f of e.frames) expect(existsSync(pub(f)), f).toBe(true);
+    }
+  });
+  it('variations point to existing exercises and go the right way', () => {
+    for (const e of LIBRARY) {
+      for (const id of [...e.easier, ...e.harder, ...e.similar]) expect(LIBRARY_BY_ID.has(id), `${e.id} → ${id}`).toBe(true);
+      for (const id of e.easier) expect(LIBRARY_BY_ID.get(id)!.rank).toBeLessThan(e.rank);
+      for (const id of e.harder) expect(LIBRARY_BY_ID.get(id)!.rank).toBeGreaterThan(e.rank);
+    }
+    expect(LIBRARY_BY_ID.get('Pushups')!.easier).toContain('Incline_Push-Up');
+  });
+  it('search works in Persian (any keyboard) and English', () => {
+    expect(filterLibrary(LIBRARY, { q: 'شنا سوئدي' }).some((e) => e.id === 'Pushups')).toBe(true); // Arabic yeh
+    expect(filterLibrary(LIBRARY, { q: 'push up' }).length).toBeGreaterThan(0);
+    expect(filterLibrary(LIBRARY, { q: 'goblet' }).map((e) => e.id)).toContain('Goblet_Squat');
+    expect(normalizeSearch('ك ي ۱۲')).toBe('ک ی 12');
+  });
+  it('filters by muscle, level, equipment and "only what I can do"', () => {
+    const chest = filterLibrary(LIBRARY, { muscles: ['chest'] });
+    expect(chest.every((e) => e.primary.includes('chest') || e.secondary.includes('chest'))).toBe(true);
+    const none = filterLibrary(LIBRARY, { equipment: ['none'] });
+    expect(none.every((e) => e.equipment.length === 0)).toBe(true);
+    expect(none.length).toBeGreaterThan(100);
+    const mine = filterLibrary(LIBRARY, { forMe: { level: 'beginner', equipment: [] } });
+    expect(mine.every((e) => e.equipment.length === 0 && e.level !== 'expert')).toBe(true);
+    expect(filterLibrary(LIBRARY, { equipment: ['pullupBar'] }).map((e) => e.id)).toContain('Pullups');
+  });
+});

@@ -1,0 +1,112 @@
+<div align="center">
+
+<img src="public/favicon.svg" width="104" height="104" alt="Tamrin logo">
+
+# Tamrin · تمرین
+
+**Your home gym in your pocket – offline, bilingual, free**
+
+357 at-home exercises with animations and step-by-step instructions, your own workout programs, a workout player with timers
+and voice cues, and a progress calendar. No account, no ads, no internet needed.
+
+[![Latest release](https://img.shields.io/github/v/release/Mhmdsphr1234/tamrin?color=10b981)](https://github.com/Mhmdsphr1234/tamrin/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Mhmdsphr1234/tamrin/total?color=0ea5a3)](https://github.com/Mhmdsphr1234/tamrin/releases)
+[![CI](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/ci.yml/badge.svg)](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/codeql.yml/badge.svg)](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/codeql.yml)
+[![License: MIT](https://img.shields.io/github/license/Mhmdsphr1234/tamrin?color=blue)](LICENSE)
+[![Platforms](https://img.shields.io/badge/platform-Android%20%7C%20Web-0b1114)](#-download)
+[![Exercises](https://img.shields.io/badge/exercises-357-10b981)](docs/LIBRARY.md)
+
+<a href="https://github.com/Mhmdsphr1234/tamrin/releases/latest/download/Tamrin.apk"><img src="https://img.shields.io/badge/Download%20for%20Android-Tamrin.apk-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
+<a href="https://tamrin.lmnop.dpdns.org"><img src="https://img.shields.io/badge/Web%20version-tamrin.lmnop.dpdns.org-0b1114?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web version"></a>
+
+[**⬇️ Download**](#-download) · [**🌐 Web version**](https://tamrin.lmnop.dpdns.org) · [**فارسی**](README.md)
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en-light-home.webp" width="200" alt="Home: today's workout, streak, suggestions"></td>
+    <td><img src="docs/screenshots/en-light-library.webp" width="200" alt="Library of 357 exercises with search and filters"></td>
+    <td><img src="docs/screenshots/en-light-exercise.webp" width="200" alt="Exercise page with animation and steps"></td>
+    <td><img src="docs/screenshots/en-light-muscles.webp" width="200" alt="Muscle map"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/en-light-player.webp" width="200" alt="Workout player with rep counter"></td>
+    <td><img src="docs/screenshots/en-light-rest.webp" width="200" alt="Rest countdown with the next exercise"></td>
+    <td><img src="docs/screenshots/en-light-progress.webp" width="200" alt="Training calendar and streaks"></td>
+    <td><img src="docs/screenshots/en-light-program.webp" width="200" alt="A program with sets, reps and rest"></td>
+  </tr>
+</table>
+
+</div>
+
+## ✨ Features
+
+- 🏋️ **357 home exercises** – bodyweight, dumbbells, kettlebell, resistance band, pull-up bar and chair/bench. Each one has an
+  **animation**, step-by-step instructions, what it is good for, primary and secondary muscles, level, equipment,
+  **common mistakes**, **tips** and **easier / harder variations**. Everything in English and Persian.
+- 🗺️ **Muscle map** – front and back body; the muscles of each exercise light up, and you can tap muscles to filter the library.
+- 🔎 **Search and filters** in both languages: muscle, level, equipment, and “only what I can do” (from your profile).
+- 📝 **Your own programs** – pick exercises, sets, reps or time, rest, order and training days; multi-day (A/B), duplicate,
+  edit, delete. Missing a move? Add a custom exercise with your own photos.
+- ▶️ **Workout player** – get-ready countdown, big animation, set and rep counter, timers for timed moves, rest countdown
+  (+15 s / skip), **beeps and vibration**, **voice cues** (text-to-speech), screen kept on, and **swap to an easier or harder
+  version** mid-workout.
+- 🔥 **Automatic warm-up and cool-down** (~3 min each), matched to the muscles you train; can be turned off.
+- 📈 **Progress** – history, training calendar, streaks, workouts and minutes per week, per-exercise progress chart.
+- ⏰ **Workout reminders** – Android notifications on your days and time.
+- ✨ **Programs from Hark** – ready-made programs that ship with updates, each naming its source and marking every value the
+  source did not state as *suggested*.
+- 💾 **Backup** – your data stays on your device; save and restore with one file.
+- ⬆️ **Easy updates** – “Check for updates” in Settings; new versions install over the old one and keep your data.
+- 🎨 Persian (RTL, default) and English, light and dark themes (or follow the system); no files or fonts from the internet.
+
+## ⬇️ Download
+
+| | File | Notes |
+|---|---|---|
+| 🤖 **Android** 7+ | [**Tamrin.apk**](https://github.com/Mhmdsphr1234/tamrin/releases/latest/download/Tamrin.apk) | all images built in, works fully offline |
+| 🌐 **Web** | [**tamrin.lmnop.dpdns.org**](https://tamrin.lmnop.dpdns.org) | no install; can be added to the home screen (PWA) |
+
+**Install on Android:** download → open → allow “install from this source” if asked → Install. Updates install the same way
+and keep your programs and history. Signing certificate SHA-256:
+`FE:1D:23:3E:3B:CA:BA:B0:D2:C9:74:65:EC:1A:CC:41:B7:09:90:4D:BE:76:09:F1:72:87:78:8E:33:7E:50:DE` (checksums in `SHA256SUMS.txt`).
+
+## Programs from Hark
+
+Ready-made programs (for example from an Instagram post or a video) are JSON files inside the app and arrive with new
+versions. Format and the step-by-step for adding one: [docs/PROGRAMS.md](docs/PROGRAMS.md).
+
+## 🔒 Privacy
+
+No account, no server, no trackers or ads. Data lives only on the device. The only network request is the optional update
+check against the public GitHub API, made when you tap it. See [SECURITY.md](SECURITY.md).
+
+## 🛠️ Development
+
+React 18 · TypeScript · Vite · Tailwind · Dexie (IndexedDB) · Capacitor 8 (Android) · Workbox (PWA) · Cloudflare Workers (web)
+
+```bash
+npm install
+npm run dev          # http://localhost:5173
+npm test             # unit/integration tests
+npm run build        # web build
+npm run android:apk  # APK (needs the Android SDK)
+node scripts/e2e.mjs # end-to-end check of dist/ in Chromium
+```
+
+Releases: add a section to `CHANGELOG.md`, bump `package.json`, push a `vX.Y.Z` tag – GitHub Actions builds, signs and
+publishes the APK. Docs: [exercise library](docs/LIBRARY.md) · [programs](docs/PROGRAMS.md) · [web deploy](docs/DEPLOY.md) ·
+[contributing](CONTRIBUTING.md).
+
+## 🙏 Credits
+
+- Exercise images and English instructions: [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain,
+  Unlicense). Persian translations, tips, common mistakes, variations and a few drawn frames: Hark.
+- Fonts: [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and [Inter](https://rsms.me/inter/) (OFL), bundled. Icons: [Lucide](https://lucide.dev) (ISC).
+
+## 📄 License
+
+[MIT](LICENSE).
+
+⚠️ Tamrin is not medical advice. If you have an illness, injury or pain, talk to a doctor before you start, and stop any
+exercise that hurts.

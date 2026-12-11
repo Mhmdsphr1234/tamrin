@@ -1,0 +1,16 @@
+// Deploy (see docs/DEPLOY.md):  npm run build && node worker/build-site.mjs && node worker/deploy.mjs
+// The image shard Workers (tamrin-img-0 … 3) must be deployed before this one (deploy.mjs does that).
+{
+  "name": "tamrin",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "tamrin.lmnop.dpdns.org", "custom_domain": true }],
+  "services": [
+    { "binding": "IMG0", "service": "tamrin-img-0" },
+    { "binding": "IMG1", "service": "tamrin-img-1" },
+    { "binding": "IMG2", "service": "tamrin-img-2" },
+    { "binding": "IMG3", "service": "tamrin-img-3" }
+  ],
+  "observability": { "enabled": true }
+}
