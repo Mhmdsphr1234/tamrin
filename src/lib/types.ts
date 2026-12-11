@@ -1,4 +1,4 @@
-// Domain types shared by the UI, the database, the player and the "Programs from Hark" loader.
+// Domain types shared by the UI, the database, the player and the "Ready-made programs" loader.
 
 export type Lang = 'fa' | 'en';
 export type Level = 'beginner' | 'intermediate' | 'expert';
@@ -12,6 +12,9 @@ export const MUSCLES: Muscle[] = [
   'chest', 'shoulders', 'biceps', 'triceps', 'forearms', 'abdominals', 'lats', 'middle back', 'lower back', 'traps',
   'neck', 'glutes', 'quadriceps', 'hamstrings', 'adductors', 'abductors', 'calves'
 ];
+
+/** "What it is good for", common mistakes and tips of an exercise. */
+export interface AboutText { good: string; mistakes: string[]; tips: string[] }
 
 /** Bilingual text. At least one language is present; the UI falls back to the other one. */
 export type I18nText = { fa?: string; en?: string };
@@ -42,6 +45,8 @@ export interface Exercise {
   source: 'library' | 'custom' | 'hark';
   /** extra notes for custom / hark exercises */
   note?: I18nText;
+  /** what it is good for, common mistakes and tips (hark exercises; library ones use their movement pattern) */
+  about?: { fa?: AboutText; en?: AboutText };
 }
 
 export interface ProgramItem {

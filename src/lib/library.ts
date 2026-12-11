@@ -68,6 +68,7 @@ export function stepsOf(e: Exercise, lang: Lang): string[] {
 }
 
 export function patternText(e: Exercise, lang: Lang): PatternText | null {
+  if (e.about) return (lang === 'fa' ? e.about.fa ?? e.about.en : e.about.en ?? e.about.fa) ?? null;
   const p = e.pattern ? PATTERNS[e.pattern] : undefined;
   return p ? p[lang] : null;
 }

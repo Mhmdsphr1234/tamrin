@@ -1,4 +1,4 @@
-// "Programs from Hark": ready-made programs that ship with app updates.
+// "Ready-made programs": ready-made programs that ship with app updates.
 // Each program is one JSON file in src/programs/ (format documented in docs/PROGRAMS.md);
 // frames for custom exercises live in src/programs/assets/<program-id>/.
 import { z } from 'zod';
@@ -14,6 +14,9 @@ const level = z.enum(['beginner', 'intermediate', 'expert']);
 const muscle = z.enum(MUSCLES as [Muscle, ...Muscle[]]);
 const equipment = z.enum(EQUIPMENT as [Equipment, ...Equipment[]]);
 const suggestedKey = z.enum(['sets', 'reps', 'seconds', 'rest']);
+const aboutText = z
+  .object({ good: z.string().min(1), mistakes: z.array(z.string().min(1)).default([]), tips: z.array(z.string().min(1)).default([]) })
+  .strict();
 
 export const harkItemSchema = z
   .object({
@@ -44,7 +47,12 @@ export const harkCustomExerciseSchema = z
     level: level.default('beginner'),
     timed: z.boolean().default(false),
     perSide: z.boolean().default(false),
-    note: text.optional()
+    note: text.optional(),
+    /** what it is good for, common mistakes and tips, shown on the exercise page */
+    about: z.object({ fa: aboutText.optional(), en: aboutText.optional() }).strict().optional(),
+    /** easier / harder variations (library ids or "custom:<id>"), offered by "Swap" in the player */
+    easier: z.array(z.string().min(1)).default([]),
+    harder: z.array(z.string().min(1)).default([])
   })
   .strict();
 
@@ -100,6 +108,10 @@ export function checkHarkProgram(p: HarkProgram, assetNames?: Set<string>): stri
   if (customIds.size !== p.customExercises.length) errs.push('duplicate custom exercise id');
   const wIds = new Set(p.workouts.map((w) => w.id));
   if (wIds.size !== p.workouts.length) errs.push('duplicate workout id');
+  const known = (ref: string) => (ref.startsWith('custom:') ? customIds.has(ref.slice(7)) : LIBRARY_BY_ID.has(ref));
+  for (const c of p.customExercises) {
+    for (const ref of [...c.easier, ...c.harder]) if (!known(ref)) errs.push(`${c.id}: unknown variation ${ref}`);
+  }
   for (const w of p.workouts) {
     for (const it of w.items) {
       if (it.exercise.startsWith('custom:')) {
@@ -161,27 +173,32 @@ function customToExercise(programId: string, c: HarkProgram['customExercises'][n
     perSide: c.perSide,
     rank: c.level === 'beginner' ? 3 : c.level === 'intermediate' ? 6 : 9,
     frames: c.frames.map((f) => ASSET_URL.get(`${programId}/${f}`)).filter((u): u is string => !!u),
-    easier: [],
-    harder: [],
+    easier: c.easier.map((r) => refToId(programId, r)),
+    harder: c.harder.map((r) => refToId(programId, r)),
     similar: [],
     source: 'hark',
-    note: c.note
+    note: c.note,
+    about: c.about
   };
+}
+
+function refToId(programId: string, ref: string): string {
+  return ref.startsWith('custom:') ? `hark:${programId}:${ref.slice(7)}` : ref;
 }
 
 export const HARK_PROGRAMS: LoadedHarkProgram[] = loadAll();
 export const HARK_EXERCISES = new Map(HARK_PROGRAMS.flatMap((p) => p.exercises).map((e) => [e.id, e]));
 
-export function harkItemToProgramItem(programId: string, it: HarkProgram['workouts'][number]['items'][number]): ProgramItem {
+export function harkItemToProgramItem(programId: string, it: HarkProgram['workouts'][number]['items'][number], lang: 'fa' | 'en' = 'fa'): ProgramItem {
   return {
-    exerciseId: it.exercise.startsWith('custom:') ? `hark:${programId}:${it.exercise.slice(7)}` : it.exercise,
+    exerciseId: refToId(programId, it.exercise),
     sets: it.sets,
     mode: it.seconds !== undefined ? 'time' : 'reps',
     reps: it.reps,
     seconds: it.seconds,
     rest: it.rest,
     restAfter: it.restAfter,
-    note: it.note?.fa || it.note?.en,
+    note: (lang === 'fa' ? it.note?.fa || it.note?.en : it.note?.en || it.note?.fa) || undefined,
     suggested: it.suggested
   };
 }
@@ -196,7 +213,7 @@ export function harkToProgram(h: HarkProgram, lang: 'fa' | 'en', id: string, now
     level: h.level,
     warmup: h.warmup,
     cooldown: h.cooldown,
-    workouts: h.workouts.map((w) => ({ id: w.id, name: pick(w.name), days: w.days, items: w.items.map((it) => harkItemToProgramItem(h.id, it)) })),
+    workouts: h.workouts.map((w) => ({ id: w.id, name: pick(w.name), days: w.days, items: w.items.map((it) => harkItemToProgramItem(h.id, it, lang)) })),
     createdAt: now,
     updatedAt: now,
     fromHark: h.id

@@ -1,4 +1,4 @@
-# Programs from Hark · برنامه‌های هارک
+# Ready-made programs · برنامه‌های آماده
 
 Ready-made programs ship **inside the app**: each one is a JSON file in [`src/programs/`](../src/programs/). Adding a
 program is adding a file + a changelog line + a release. Nothing is downloaded at runtime, so programs work offline and
@@ -12,13 +12,14 @@ never break when a website is blocked.
 1. **Collect** the source (Instagram post/reel, video file, website, book…): the moves in order, and whatever the source
    *states* about sets, reps, time and rest. Note anything that is unclear.
 2. **Map every move** to a library exercise id (search the app or `src/data/library.json`). If a move is not in the library,
-   add it under `customExercises` with 1–2 frames (start and end position) in `src/programs/assets/<program-id>/`.
+   add it under `customExercises` with 1–2 frames (start and end position) in `src/programs/assets/<program-id>/`
+   and its “good for / common mistakes / tips” texts (`about`).
 3. **Write the file** `src/programs/<program-id>.json` (format below). Every value the source did **not** state goes into
    that item's `suggested` list – the app shows it with a “suggested” badge.
 4. **Validate:** `npm test` (tests/programs.test.ts checks the schema, every exercise id, every frame file and that the
    file name equals the id). `npm run dev` → *Programs* to look at it.
 5. **Changelog:** add a section for the new version in `CHANGELOG.md` (Persian + English), e.g.
-   “New in Programs from Hark: *20-minute full body* (from @account)”.
+   “New in Ready-made programs: *20-minute full body* (from @account)”.
 6. **Release:** bump `version` in `package.json` (minor for new programs, e.g. 1.1.0), commit, tag `v1.1.0`, push the tag.
    CI builds and signs the APK and publishes the release; deploy the web version (docs/DEPLOY.md). Users get it with the
    in-app update check.
@@ -79,7 +80,13 @@ A complete, validated example: [`docs/examples/program-example.json`](examples/p
       "equipment": [],
       "level": "beginner",
       "timed": true,                 // done for time by default
-      "perSide": false               // left and right
+      "perSide": false,              // left and right
+      "about": {                     // optional, shown as “What it is good for”, “Common mistakes”, “Tips”
+        "fa": { "good": "…", "mistakes": ["…"], "tips": ["…"] },
+        "en": { "good": "…", "mistakes": ["…"], "tips": ["…"] }
+      },
+      "easier": ["Crunches"],        // optional variations (library ids or "custom:<id>"), offered by “Swap” in the player
+      "harder": ["custom:other-move"]
     }
   ]
 }
@@ -91,14 +98,28 @@ and `suggested` may only name values that exist.
 
 ### Frames for custom moves
 
-Two frames – start and end position – are cross-faded in a loop, like the library. Use WebP, ~480 px wide, light
-background, the whole body visible, e.g. `cwebp -q 60 -resize 480 0 in.jpg -o hollow-hold-0.webp`. Frames taken from a
-video should be screenshots of the two end positions. Only use images you may redistribute (own photos/drawings,
-public domain or permissive licenses) – the repository is public.
+Two frames – start and end position – are cross-faded in a loop, like the library. Use WebP or SVG, 4:3 (~480×360),
+light background, the whole body visible; the app shows frames cropped to 3:2, so keep the figure away from the top and
+bottom edges. Photos: `cwebp -q 60 -resize 480 0 in.jpg -o hollow-hold-0.webp`. Only use images you may redistribute
+(own photos/drawings, public domain or permissive licenses) – the repository is public, so do **not** use stills from the
+source video.
+
+Drawn frames: `scripts/draw_program_frames.py` draws stick figures in the same style as the library's drawn frames
+(posed with fixed limb lengths, near limbs dark, far limbs light, a small top-view inset for hand positions) and writes
+SVGs into `src/programs/assets/<program-id>/`. Add new poses there and run `python3 scripts/draw_program_frames.py`.
 
 ## How the app uses it
 
-- *Programs → Programs from Hark* lists every file (newest `addedIn` first) with style, level and duration.
-- The program page shows the source block (type, title, author, link, date, notes) and the legend for suggested values.
-- **Start** runs it directly; **Add to my programs** copies it into the user's programs, where it can be edited freely.
-  Later versions of the file never overwrite a user's copy.
+- The Programs screen has two tabs: **My programs** (the user's own, `#/programs`) and **Ready-made programs**
+  (`#/programs/ready`), which lists every file (newest `addedIn` first) with style, level, duration and author.
+- A ready-made program is **never** added to the user's programs automatically. The program page shows the description,
+  the workouts, the source block (type, title, author, link, date, notes) and the legend for suggested values.
+- **Start** runs it once without copying; **Add to my programs** copies it (toast, then the My programs tab), where it can
+  be edited freely. If a copy exists already the page says so and offers *Add another copy*. Later versions of the file
+  never overwrite a user's copy.
+
+## Programs in the app
+
+| id | Name | Added in | Source |
+|---|---|---|---|
+| `full-body-home-bodyweight` | تمام بدن در خانه با وزن بدن · Full-body home bodyweight | 1.1.0 | Instagram reel by @mahmoud.akbari6464 |

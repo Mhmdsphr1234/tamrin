@@ -5,6 +5,20 @@ and the project uses [Semantic Versioning](https://semver.org/). Each section be
 
 همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. متن هر نسخه، یادداشت انتشار همان نسخه در گیت‌هاب است.
 
+## [1.1.0] – 2026-12-11
+
+### فارسی
+
+- **برنامه‌های من و برنامه‌های آماده، جدا از هم**: صفحه‌ی برنامه‌ها حالا دو زبانه دارد. برنامه‌های آماده هیچ‌وقت خودبه‌خود به برنامه‌های شما اضافه نمی‌شوند؛ بازشان کنید، جزئیات و منبع را ببینید و با «افزودن به برنامه‌های من» یک نسخه‌ی قابل ویرایش بگیرید
+- **اولین برنامه‌ی آماده: «تمام بدن در خانه با وزن بدن»** از محمود اکبری (@mahmoud.akbari6464) – ۱۱ حرکت برای سینه، زیربغل و ساعد، سرشانه، بازوها، شکم و پا، در دو سطح مبتدی و پیشرفته، بدون هیچ وسیله‌ای جز یک صندلی
+- ۸ حرکت جدید با تصاویر طراحی‌شده: شنا روی زانو (دست باز و جمع)، شنا روی مشت، شنا پایک، نگه داشتن پایک، شنا با دست برعکس (روی زانو و پنجه) و اسکات سومو
+
+### English
+
+- **My programs and Ready-made programs, side by side**: the Programs screen now has two tabs. Ready-made programs are never added to your programs on their own – open one, read its details and source, and tap “Add to my programs” for an editable copy
+- **First ready-made program: “Full-body home bodyweight”** by Mahmoud Akbari (@mahmoud.akbari6464) – 11 moves for chest, lats and forearms, shoulders, arms, abs and legs, in beginner and advanced versions, with nothing but a chair
+- 8 new moves with drawn illustrations: knee push-ups (wide and close), knuckle push-up, pike push-up, pike hold, reverse-hand push-ups (knees and toes) and sumo squat
+
 ## [1.0.0] – 2026-12-11
 
 ### فارسی
@@ -29,4 +43,5 @@ The first release of Tamrin: your home gym in your pocket – fully offline and 
 - Muscle map, search and filters, level and equipment profile, workout reminders, backup files, light and dark themes
 - “Programs from Hark” is ready; ready-made programs arrive with future updates
 
+[1.1.0]: https://github.com/Mhmdsphr1234/tamrin/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Mhmdsphr1234/tamrin/releases/tag/v1.0.0

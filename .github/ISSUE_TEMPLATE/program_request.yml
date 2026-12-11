@@ -1,5 +1,5 @@
 name: 🏋️ پیشنهاد برنامه‌ی آماده / Program suggestion
-description: یک برنامه‌ی تمرینی برای «برنامه‌های هارک» / A workout program for "Programs from Hark"
+description: یک برنامه‌ی تمرینی برای «برنامه‌های آماده» / A workout program for "Ready-made programs"
 labels: [program]
 body:
   - type: input

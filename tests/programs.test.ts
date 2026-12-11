@@ -7,7 +7,7 @@ import { makeLookup } from '../src/lib/exercises';
 const dir = new URL('../src/programs/', import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
 
-describe('Programs from Hark (src/programs/*.json)', () => {
+describe('Ready-made programs (src/programs/*.json)', () => {
   it.each(files.length ? files : ['(none yet)'])('%s is valid and complete', (f) => {
     if (f === '(none yet)') return;
     const json = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
@@ -37,6 +37,31 @@ describe('Programs from Hark (src/programs/*.json)', () => {
     both.workouts[0].items[1].seconds = 30; // reps and seconds together
     expect(harkProgramSchema.safeParse(both).success).toBe(false);
     expect(harkProgramSchema.safeParse({ ...json, extra: 1 }).success).toBe(false);
+  });
+  it('full-body home bodyweight: two levels, drawn custom moves with texts and variations', () => {
+    const h = HARK_PROGRAMS.find((x) => x.program.id === 'full-body-home-bodyweight');
+    expect(h).toBeTruthy();
+    const p = h!.program;
+    expect(p.workouts.map((w) => w.id)).toEqual(['beginner', 'advanced']);
+    expect(p.source.url).toBe('https://www.instagram.com/reel/DgxfM7Ah7JB/');
+    expect(p.warmup && p.cooldown).toBe(true);
+    // every rest value was suggested by Hark (the video states none)
+    for (const w of p.workouts) for (const it of w.items) expect(it.suggested).toContain('rest');
+    for (const e of h!.exercises) {
+      expect(e.frames.length).toBeGreaterThan(0);
+      expect(e.about?.fa?.mistakes.length).toBeGreaterThan(0);
+      expect(e.about?.en?.tips.length).toBeGreaterThan(0);
+    }
+    const lookup = makeLookup([]);
+    const prog = harkToProgram(p, 'en', 'copy', 0);
+    for (const w of prog.workouts) {
+      const plan = buildPlan(w, lookup, { warmup: true, cooldown: true, defaultRest: 60 });
+      expect(plan.steps.length).toBeGreaterThan(w.items.length);
+      for (const it of w.items) for (const id of [it.exerciseId, ...(lookup(it.exerciseId)?.easier ?? []), ...(lookup(it.exerciseId)?.harder ?? [])]) expect(lookup(id), id).toBeTruthy();
+    }
+    expect(prog.fromHark).toBe(p.id);
+    expect(prog.workouts[1].items[0].note).toBe('Chest'); // notes follow the language
+    expect(harkToProgram(p, 'fa', 'c', 0).workouts[1].items[0].note).toBe('سینه');
   });
   it('a library-only program builds a player plan', () => {
     const lookup = makeLookup([]);

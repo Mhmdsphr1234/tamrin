@@ -96,6 +96,7 @@ textarea.input { min-height: 96px; resize: vertical; line-height: 1.7; }
 .seg button { flex: 1; min-height: 38px; border: 0; border-radius: 11px; background: none; color: var(--mu); font-weight: 600; font-size: 14px; padding: 0 8px; white-space: nowrap; }
 .seg button.on { background: var(--card); color: var(--tx); box-shadow: var(--shadow); }
 :root[data-theme='dark'] .seg button.on { background: var(--card2); color: var(--ac); }
+.seg.wrap button { white-space: normal; line-height: 1.25; padding: 6px 8px; }
 .toggle { position: relative; width: 50px; height: 30px; border-radius: 15px; background: var(--m-off); border: 0; flex: none; transition: background-color .2s; }
 .toggle::after { content: ''; position: absolute; top: 3px; inset-inline-start: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transition: inset-inline-start .2s; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
 .toggle.on { background: var(--ac); }

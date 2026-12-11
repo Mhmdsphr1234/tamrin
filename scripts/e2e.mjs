@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // End-to-end check of the built web app (dist/) in Chromium:
 //   onboarding (fa) → build a program → run the whole workout in the player (warm-up, sets, rests, swap,
-//   cool-down) → history/calendar → English + light theme → library search in both languages → backup export/import.
+//   cool-down) → history/calendar → English + light theme → library search in both languages → backup export/import →
+//   Programs tabs (My programs / Ready-made programs) and adding a ready-made program.
 // Fails (exit 1) on any console error, failed request or horizontal overflow.
 // Usage: npm run build && node scripts/e2e.mjs
 import { chromium } from 'playwright';
@@ -19,6 +20,11 @@ page.on('requestfailed', (r) => problems.push('requestfailed: ' + r.url()));
 page.on('response', (r) => r.status() >= 400 && problems.push(`http ${r.status()}: ${r.url()}`));
 const log = (...a) => console.log('•', ...a);
 const assert = (c, msg) => { if (!c) throw new Error('ASSERT: ' + msg); };
+
+/** waits until `sel` matches exactly n elements; returns the last count seen */
+async function count(sel, n) {
+  return page.waitForFunction(([s, k]) => document.querySelectorAll(s).length === k, [sel, n], { timeout: 4000 }).then(() => n, () => page.locator(sel).count());
+}
 
 async function overflow() {
   return page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth + Math.max(0, (document.querySelector('.main')?.scrollWidth ?? 0) - (document.querySelector('.main')?.clientWidth ?? 0)));
@@ -55,7 +61,7 @@ try {
   // exercise page with hand-drawn frames
   await page.goto(srv.url + '#/exercise/Burpees');
   await page.waitForSelector('[data-testid=try-now]');
-  const ok = await page.evaluate(() => [...document.querySelectorAll('.anim img')].every((i) => i.complete && i.naturalWidth > 0));
+  const ok = await page.waitForFunction(() => { const im = [...document.querySelectorAll('.anim img')]; return im.length > 0 && im.every((i) => i.complete && i.naturalWidth > 0); }, null, { timeout: 5000 }).then(() => true, () => false);
   assert(ok, 'Burpees frames load');
 
   // build a program
@@ -126,7 +132,49 @@ try {
   await page.waitForTimeout(500);
   log('backup export/import ok');
 
-  for (const p of ['home', 'library', 'programs', 'history', 'settings', 'exercise/Goblet_Squat']) {
+  // Programs: two tabs; ready-made programs are only copied when the user asks
+  const HARK_ID = 'full-body-home-bodyweight';
+  await page.goto(srv.url + '#/programs');
+  await page.waitForSelector('[data-testid=panel-mine]');
+  assert((await page.getAttribute('[data-testid=seg-mine]', 'aria-selected')) === 'true', 'My programs tab is selected by default');
+  const mine0 = await count('[data-testid=program-card]', 1);
+  assert(mine0 === 1, 'one own program before adding, got ' + mine0);
+  await page.click('[data-testid=seg-ready]');
+  await page.waitForSelector('[data-testid=panel-ready]');
+  assert((await count('[data-testid=program-card]', 0)) === 0, 'ready tab does not list own programs');
+  assert((await page.locator('[data-testid=hark-card]').count()) >= 1, 'ready-made programs listed');
+  assert((await page.textContent('[data-testid=seg-ready]')).includes('Ready-made programs'), 'ready tab label');
+  assert(await page.evaluate(() => [...document.querySelectorAll('[data-testid=programs-seg] button')].every((x) => x.scrollWidth <= x.clientWidth + 1)), 'tab labels fit');
+  await page.click('[data-testid=seg-mine]');
+  await page.waitForSelector('[data-testid=panel-mine]');
+  assert((await count('[data-testid=program-card]', 1)) === 1, 'opening the ready tab adds nothing');
+  await page.goto(srv.url + '#/programs/ready');
+  await page.locator('[data-testid=hark-card]').first().click();
+  await page.waitForSelector('[data-testid=add-to-mine]');
+  assert(page.url().includes('#/hark/' + HARK_ID), 'opened the ready-made program');
+  assert((await page.locator('[data-testid=already-mine]').count()) === 0, 'not marked as added yet');
+  assert((await page.locator('a[href*="instagram.com"]').count()) === 1, 'source link shown');
+  const thumbs = await page.evaluate(async () => Promise.all([...document.querySelectorAll('.main .thumb img')].map((i) => new Promise((ok) => { const im = new Image(); im.onload = () => ok(im.naturalWidth > 0); im.onerror = () => ok(false); im.src = i.src; }))));
+  assert(thumbs.length === 22 && thumbs.every(Boolean), 'every exercise of both workouts has a frame that loads (' + thumbs.length + ')');
+  await page.click('[data-testid=add-to-mine]');
+  await page.waitForSelector('[data-testid=panel-mine]');
+  assert((await page.getAttribute('[data-testid=seg-mine]', 'aria-selected')) === 'true', 'switched to My programs after adding');
+  assert((await page.locator('.toast').count()) >= 1, 'toast after adding');
+  assert((await count('[data-testid=program-card]', 2)) === 2, 'copy added to My programs');
+  await page.goto(srv.url + '#/hark/' + HARK_ID);
+  await page.waitForSelector('[data-testid=already-mine]');
+  await page.click('[data-testid=add-to-mine]');
+  await page.waitForSelector('[data-testid=panel-mine]');
+  assert((await count('[data-testid=program-card]', 3)) === 3, 'another copy can be added');
+  log('programs tabs + add to my programs ok');
+  // a drawn custom move of the ready-made program
+  await page.goto(srv.url + '#/exercise/' + encodeURIComponent('hark:' + HARK_ID + ':pike-push-up'));
+  await page.waitForSelector('[data-testid=try-now]');
+  assert(await page.waitForFunction(() => { const im = [...(document.querySelector('.anim:not(.thumb)')?.querySelectorAll('img') ?? [])]; return im.length === 2 && im.every((i) => i.complete && i.naturalWidth > 0); }, null, { timeout: 5000 }).then(() => true, () => false), 'custom move frames load');
+  assert((await page.locator('ul.dots li').count()) >= 4, 'custom move shows mistakes and tips');
+  log('custom move page ok');
+
+  for (const p of ['home', 'library', 'programs', 'programs/ready', 'hark/full-body-home-bodyweight', 'history', 'settings', 'exercise/Goblet_Squat']) {
     await page.goto(srv.url + '#/' + p);
     await page.waitForTimeout(400);
     const o = await overflow();

@@ -1,0 +1,864 @@
+{
+  "format": 1,
+  "id": "full-body-home-bodyweight",
+  "version": 1,
+  "addedIn": "1.1.0",
+  "name": {
+    "fa": "تمام بدن در خانه با وزن بدن",
+    "en": "Full-body home bodyweight"
+  },
+  "style": {
+    "fa": "تمام‌بدن با وزن بدن · کالیستنیکس خانگی",
+    "en": "Full body · bodyweight calisthenics"
+  },
+  "description": {
+    "fa": "یک برنامه‌ی کامل برای تمام بدن، فقط با وزن بدن و بدون باشگاه؛ تنها وسیله یک صندلی محکم یا چند آجر برای حرکت دیپ است. محمود اکبری در این ویدیو می‌گوید با همین حرکات می‌شود کل بدن را در خانه تمرین داد و روزی حدود یک ساعت برایش وقت گذاشت. ترتیب حرکات همان ترتیب ویدیو است: سینه، زیربغل و ساعد، سرشانه، پشت‌بازو، جلوبازو، شکم و در آخر پا.\n\nدو سطح دارد: «مبتدی» با نسخه‌های روی زانو و ساده‌تری که خود مربی برای تازه‌کارها گفته، و «پیشرفته» با نسخه‌های کامل روی پنجه. اگر تازه شروع کرده‌اید یا مدتی ورزش نکرده‌اید، از مبتدی شروع کنید و هر حرکتی را که ۴ ست کاملش با فرم درست راحت شد، با نسخه‌ی پیشرفته‌اش عوض کنید.\n\nچند بار در هفته؟ ویدیو تعداد روزها را نمی‌گوید. چون هر جلسه همه‌ی عضلات را کار می‌کند، هارک پیشنهاد می‌کند هفته‌ای ۳ روز غیرپشت‌سرهم (مثلاً شنبه، دوشنبه، چهارشنبه) تمرین کنید تا عضلات بین جلسه‌ها فرصت ریکاوری داشته باشند. زمان استراحت‌ها را هم مربی نگفته و با برچسب «پیشنهادی» مشخص شده‌اند.",
+    "en": "A complete full-body program with just your bodyweight – no gym; the only thing you need is a sturdy chair or a few bricks for the dips. In this video Mahmoud Akbari says these moves are enough to train the whole body at home, spending about one hour a day. The moves follow the order of the video: chest, lats and forearms, shoulders, triceps, biceps, abs and finally legs.\n\nIt comes in two levels: “Beginner” with the knee and easier versions the coach gives for newcomers, and “Advanced” with the full versions on the toes. If you are new or coming back after a break, start with Beginner and swap each move for its advanced version once all four sets feel easy with good form.\n\nHow often? The video does not say how many days a week. Since every session trains every muscle, Hark suggests 3 non-consecutive days a week (e.g. Saturday, Monday, Wednesday) so the muscles can recover between sessions. Rest times were not stated either and are marked “suggested”."
+  },
+  "level": "beginner",
+  "equipment": [
+    "bench"
+  ],
+  "durationMin": 70,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "ورزش فقط در خانه با وزن بدن با برنامه",
+    "author": "@mahmoud.akbari6464",
+    "url": "https://www.instagram.com/reel/DgxfM7Ah7JB/",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "از ویدیو: ترتیب حرکات، ست و تکرار هر حرکت، نسخه‌های مبتدی و «حدود یک ساعت در روز». گفته نشده و پیشنهاد هارک است: زمان استراحت‌ها، تعداد ست نگه داشتن پایک و تعداد روزهای هفته. مربی شنای روی مشت را برای زیربغل و ساعد گفته است؛ عضلات این حرکت در برنامه طبق منابع رایج تمرینی نوشته شده‌اند. تصاویر حرکات جدید را هارک کشیده است و از ویدیو برداشته نشده‌اند.",
+      "en": "From the video: the order of the moves, sets and reps for each, the beginner versions and “about one hour a day”. Not stated, suggested by Hark: rest times, the number of pike-hold sets and days per week. The coach names the knuckle push-up for the lats and forearms; the app lists its muscles following common exercise references. The drawings of the new moves are by Hark, not taken from the video."
+    }
+  },
+  "workouts": [
+    {
+      "id": "beginner",
+      "name": {
+        "fa": "مبتدی",
+        "en": "Beginner"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "custom:knee-wide-push-up",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "سینه",
+            "en": "Chest"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:knee-close-push-up",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "داخل سینه",
+            "en": "Inner chest"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:knuckle-push-up",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "مربی برای این حرکت نسخه‌ی ساده‌تری نگفته است. اگر روی پنجه سخت بود، روی زانو انجام دهید یا یک حوله‌ی تاشده زیر مشت‌ها بگذارید (پیشنهاد هارک).",
+            "en": "The coach gives no easier version of this move. If it is too hard on the toes, do it on your knees or put a folded towel under your fists (Hark’s suggestion)."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:pike-hold",
+          "sets": 3,
+          "seconds": 60,
+          "rest": 45,
+          "note": {
+            "fa": "برای کسانی که هنوز پایک پوشاپ را نمی‌توانند: فقط در حالت پایک بمانید. تعداد ست را مربی نگفته است.",
+            "en": "For those who cannot do pike push-ups yet: just hold the pike position. The coach did not say how many sets."
+          },
+          "suggested": [
+            "sets",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bench_Dips",
+          "sets": 4,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "مربی دست‌ها را روی دو آجر یا دمبل پشت سر می‌گذارد؛ لبه‌ی یک صندلی محکم یا مبل هم کافی است. پاها صاف و کشیده.",
+            "en": "The coach puts his hands on two bricks or dumbbells behind him; the edge of a sturdy chair or sofa works too. Legs straight."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:reverse-hand-knee-push-up",
+          "sets": 4,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "جلوبازو – انگشت‌ها رو به پاها",
+            "en": "Biceps – fingers pointing toward your feet"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 60,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Air_Bike",
+          "sets": 4,
+          "seconds": 30,
+          "rest": 30,
+          "note": {
+            "fa": "دست‌ها پشت گردن، بدون کشیدن سر.",
+            "en": "Hands behind the neck – do not pull on your head."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Seated_Leg_Tucks",
+          "sets": 4,
+          "reps": 15,
+          "rest": 45,
+          "note": {
+            "fa": "زیر شکم – نسخه‌ی مبتدی با زانوی خم",
+            "en": "Lower abs – beginner version with bent knees"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bodyweight_Squat",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:sumo-squat",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": {
+        "fa": "پیشرفته",
+        "en": "Advanced"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Push-Up_Wide",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "سینه",
+            "en": "Chest"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Ups_-_Close_Triceps_Position",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "داخل سینه",
+            "en": "Inner chest"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:knuckle-push-up",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "زیربغل و ساعد (به گفته‌ی مربی)",
+            "en": "Lats and forearms (as the coach puts it)"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:pike-push-up",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "سرشانه",
+            "en": "Shoulders"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bench_Dips",
+          "sets": 4,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "مربی دست‌ها را روی دو آجر یا دمبل پشت سر می‌گذارد؛ لبه‌ی یک صندلی محکم یا مبل هم کافی است. پاها صاف و کشیده.",
+            "en": "The coach puts his hands on two bricks or dumbbells behind him; the edge of a sturdy chair or sofa works too. Legs straight."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:reverse-hand-push-up",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "جلوبازو – انگشت‌ها رو به پاها",
+            "en": "Biceps – fingers pointing toward your feet"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 60,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Air_Bike",
+          "sets": 4,
+          "seconds": 30,
+          "rest": 30,
+          "note": {
+            "fa": "دست‌ها پشت گردن، بدون کشیدن سر.",
+            "en": "Hands behind the neck – do not pull on your head."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 4,
+          "reps": 15,
+          "rest": 45,
+          "note": {
+            "fa": "دست‌ها کنار لگن روی زمین.",
+            "en": "Hands on the floor beside your hips."
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bodyweight_Squat",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:sumo-squat",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "knee-wide-push-up",
+      "name": {
+        "fa": "شنا سوئدی دست باز روی زانو",
+        "en": "Wide push-up on knees"
+      },
+      "steps": {
+        "fa": [
+          "روی زانوها قرار بگیرید و دست‌ها را کمی بازتر از عرض شانه روی زمین بگذارید.",
+          "از سر تا زانو یک خط صاف بسازید؛ شکم و باسن سفت.",
+          "آرنج‌ها را خم کنید و سینه را تا نزدیک زمین پایین ببرید.",
+          "زمین را هل بدهید و تا صاف شدن دست‌ها بالا بیایید."
+        ],
+        "en": [
+          "Kneel and place your hands on the floor a little wider than shoulder width.",
+          "Make a straight line from head to knees; brace your abs and glutes.",
+          "Bend the elbows and lower your chest close to the floor.",
+          "Push the floor away until your arms are straight."
+        ]
+      },
+      "frames": [
+        "knee-wide-push-up-0.svg",
+        "knee-wide-push-up-1.svg"
+      ],
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders",
+        "triceps",
+        "abdominals"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "نسخه‌ی سبک‌تر شنای دست باز؛ با فشار کمتر روی سینه و سرشانه کار می‌کند تا قدرت لازم برای شنای کامل ساخته شود.",
+          "mistakes": [
+            "شکستن لگن به سمت بالا یا پایین",
+            "دست‌های خیلی باز که به شانه فشار می‌آورد",
+            "پایین نرفتن کامل"
+          ],
+          "tips": [
+            "زانوها را روی یک حوله یا زیرانداز بگذارید",
+            "کنترل‌شده پایین بروید و با قدرت بالا بیایید",
+            "وقتی ۴ ست ۱۵تایی راحت شد، سراغ نسخه‌ی روی پنجه بروید"
+          ]
+        },
+        "en": {
+          "good": "An easier wide push-up: it trains the chest and shoulders with less load while you build strength for the full version.",
+          "mistakes": [
+            "Hips piking up or sagging",
+            "Hands so wide that the shoulders hurt",
+            "Not going all the way down"
+          ],
+          "tips": [
+            "Put a folded towel or mat under the knees",
+            "Lower under control, press up with power",
+            "Once 4×15 feels easy, move on to the version on your toes"
+          ]
+        }
+      },
+      "easier": [
+        "Incline_Push-Up_Wide"
+      ],
+      "harder": [
+        "Push-Up_Wide"
+      ]
+    },
+    {
+      "id": "knee-close-push-up",
+      "name": {
+        "fa": "شنا سوئدی دست جمع روی زانو",
+        "en": "Close-grip push-up on knees"
+      },
+      "steps": {
+        "fa": [
+          "روی زانوها قرار بگیرید و دست‌ها را زیر سینه، نزدیک به هم (کمتر از عرض شانه) بگذارید.",
+          "بدن از سر تا زانو صاف؛ شکم سفت.",
+          "آرنج‌ها را نزدیک بدن و رو به عقب خم کنید و پایین بروید.",
+          "با فشار کف دست‌ها بالا بیایید."
+        ],
+        "en": [
+          "Kneel and place your hands under your chest, close together (narrower than your shoulders).",
+          "Keep a straight line from head to knees; brace your abs.",
+          "Bend the elbows back, close to your body, and lower down.",
+          "Press through your palms back up."
+        ]
+      },
+      "frames": [
+        "knee-close-push-up-0.svg",
+        "knee-close-push-up-1.svg"
+      ],
+      "primary": [
+        "chest",
+        "triceps"
+      ],
+      "secondary": [
+        "shoulders",
+        "abdominals"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "بخش داخلی سینه و پشت‌بازو را با فشار کمتر تقویت می‌کند؛ قدم اول برای شنای دست جمع روی پنجه.",
+          "mistakes": [
+            "باز شدن آرنج‌ها به طرفین",
+            "افتادن لگن",
+            "خم کردن گردن به سمت زمین"
+          ],
+          "tips": [
+            "آرنج‌ها کنار دنده‌ها بمانند",
+            "نگاه کمی جلوتر از دست‌ها",
+            "اگر مچ اذیت شد، دست‌ها را کمی بازتر بگذارید"
+          ]
+        },
+        "en": {
+          "good": "Builds the inner chest and the triceps with a lighter load – the first step toward close-grip push-ups on your toes.",
+          "mistakes": [
+            "Elbows flaring out",
+            "Hips sagging",
+            "Dropping the head toward the floor"
+          ],
+          "tips": [
+            "Keep the elbows by your ribs",
+            "Look slightly ahead of your hands",
+            "If your wrists complain, widen the hands a little"
+          ]
+        }
+      },
+      "easier": [
+        "Incline_Push-Up_Close-Grip"
+      ],
+      "harder": [
+        "Push-Ups_-_Close_Triceps_Position"
+      ]
+    },
+    {
+      "id": "knuckle-push-up",
+      "name": {
+        "fa": "شنا سوئدی روی مشت",
+        "en": "Knuckle push-up"
+      },
+      "steps": {
+        "fa": [
+          "دست‌ها را مشت کنید و روی بند انگشت‌های اول (انگشت اشاره و وسط) به اندازه‌ی عرض شانه روی زمین بگذارید.",
+          "مچ‌ها صاف و محکم؛ روی پنجه‌ی پا بروید و بدن را صاف کنید.",
+          "آرنج‌ها را خم کنید و سینه را پایین ببرید.",
+          "با فشار مشت‌ها بالا بیایید و مچ را خم نکنید."
+        ],
+        "en": [
+          "Make fists and place them on the first knuckles (index and middle finger), shoulder-width apart.",
+          "Keep the wrists straight and firm; come up on your toes with a straight body.",
+          "Bend the elbows and lower your chest.",
+          "Press up through your fists without bending the wrists."
+        ]
+      },
+      "frames": [
+        "knuckle-push-up-0.svg",
+        "knuckle-push-up-1.svg"
+      ],
+      "primary": [
+        "chest",
+        "forearms"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders",
+        "abdominals"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "مچ و ساعد را قوی می‌کند و چون دست‌ها بالاتر از زمین است، دامنه‌ی حرکت سینه بیشتر می‌شود. برای کسانی که کف دستشان روی زمین درد می‌گیرد هم راحت‌تر است.",
+          "mistakes": [
+            "خم شدن مچ به داخل یا بیرون",
+            "تکیه روی همه‌ی بندها به‌جای دو بند اول",
+            "انجام روی زمین سفت بدون زیرانداز"
+          ],
+          "tips": [
+            "روی زیرانداز یا حوله‌ی تاشده انجام دهید",
+            "مشت را محکم ببندید",
+            "اگر مچ درد گرفت، متوقف شوید و روی کف دست ادامه دهید"
+          ]
+        },
+        "en": {
+          "good": "Strengthens the wrists and forearms, and with the hands raised the chest gets a longer range of motion. Often more comfortable for people whose wrists hurt with flat palms.",
+          "mistakes": [
+            "Wrists bending in or out",
+            "Resting on all knuckles instead of the first two",
+            "Doing it on a hard floor without padding"
+          ],
+          "tips": [
+            "Use a mat or a folded towel",
+            "Keep the fists tight",
+            "If your wrists hurt, stop and continue on flat palms"
+          ]
+        }
+      },
+      "easier": [
+        "Pushups"
+      ],
+      "harder": [
+        "Plyo_Push-up"
+      ]
+    },
+    {
+      "id": "pike-push-up",
+      "name": {
+        "fa": "شنا پایک (هفت)",
+        "en": "Pike push-up"
+      },
+      "steps": {
+        "fa": [
+          "از حالت شنا، لگن را بالا ببرید تا بدن شکل «هفت» وارونه بگیرد؛ پاها تا جای ممکن صاف.",
+          "دست‌ها کمی بازتر از شانه، سر بین دو دست.",
+          "آرنج‌ها را خم کنید و سر را به سمت زمین، کمی جلوتر از دست‌ها، پایین ببرید.",
+          "زمین را هل بدهید و به حالت اول برگردید."
+        ],
+        "en": [
+          "From a push-up position, lift your hips high so your body makes an upside-down V; legs as straight as you can.",
+          "Hands a little wider than shoulders, head between the arms.",
+          "Bend the elbows and lower your head toward the floor, slightly in front of your hands.",
+          "Push the floor away back to the start."
+        ]
+      },
+      "frames": [
+        "pike-push-up-0.svg",
+        "pike-push-up-1.svg"
+      ],
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "triceps",
+        "traps",
+        "chest",
+        "abdominals"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "سرشانه‌ها را بدون وزنه، مثل پرس سرشانه، تقویت می‌کند و پله‌ی قبل از شنای بالانس است.",
+          "mistakes": [
+            "پایین آمدن لگن و تبدیل شدن به شنای معمولی",
+            "باز شدن آرنج‌ها به طرفین",
+            "پایین آمدن با سرعت و برخورد سر با زمین"
+          ],
+          "tips": [
+            "هر چه پاها به دست‌ها نزدیک‌تر باشد، حرکت سخت‌تر می‌شود",
+            "سر، جلوتر از دست‌ها پایین برود تا یک مثلث بسازد",
+            "اگر هنوز نمی‌توانید، فقط در حالت پایک بمانید"
+          ]
+        },
+        "en": {
+          "good": "Builds the shoulders without weights, like an overhead press, and is the step before handstand push-ups.",
+          "mistakes": [
+            "Hips dropping so it turns into a normal push-up",
+            "Elbows flaring out",
+            "Dropping fast and bumping the head"
+          ],
+          "tips": [
+            "The closer your feet are to your hands, the harder it gets",
+            "Lower the head in front of the hands to form a triangle",
+            "If you cannot do it yet, just hold the pike position"
+          ]
+        }
+      },
+      "easier": [
+        "custom:pike-hold"
+      ],
+      "harder": [
+        "Handstand_Push-Ups"
+      ]
+    },
+    {
+      "id": "pike-hold",
+      "name": {
+        "fa": "نگه داشتن حالت پایک",
+        "en": "Pike hold"
+      },
+      "steps": {
+        "fa": [
+          "دست‌ها را روی زمین بگذارید و لگن را بالا ببرید تا بدن شکل «هفت» وارونه بگیرد.",
+          "دست‌ها صاف، زمین را از خود دور کنید و وزن را روی شانه‌ها بیاورید.",
+          "پاها تا جای ممکن صاف؛ پاشنه‌ها لازم نیست به زمین برسند.",
+          "آرام نفس بکشید و زمان را نگه دارید."
+        ],
+        "en": [
+          "Put your hands on the floor and lift your hips so your body makes an upside-down V.",
+          "Arms straight, push the floor away and bring your weight over your shoulders.",
+          "Legs as straight as you can; the heels do not need to touch the floor.",
+          "Breathe calmly and hold for the time."
+        ]
+      },
+      "frames": [
+        "pike-push-up-0.svg"
+      ],
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "triceps",
+        "abdominals",
+        "hamstrings"
+      ],
+      "level": "beginner",
+      "timed": true,
+      "about": {
+        "fa": {
+          "good": "قدرت ایستای سرشانه و ثبات بدن را می‌سازد تا به پایک پوشاپ برسید؛ پشت پا را هم می‌کشد.",
+          "mistakes": [
+            "قوز کردن پشت",
+            "قفل کردن نفس",
+            "وزن روی پاها به‌جای دست‌ها"
+          ],
+          "tips": [
+            "اگر یک دقیقه سخت بود، چند تکه‌ی کوتاه‌تر انجام دهید",
+            "زانوها را کمی خم کنید اگر پشت پا خیلی کشیده می‌شود",
+            "سینه را به سمت ران‌ها فشار دهید"
+          ]
+        },
+        "en": {
+          "good": "Builds static shoulder strength and body control on the way to pike push-ups; it also stretches the hamstrings.",
+          "mistakes": [
+            "Rounding the back",
+            "Holding the breath",
+            "Weight on the feet instead of the hands"
+          ],
+          "tips": [
+            "If one minute is too long, split it into shorter holds",
+            "Bend the knees a little if the hamstrings pull too much",
+            "Press the chest toward the thighs"
+          ]
+        }
+      },
+      "harder": [
+        "custom:pike-push-up"
+      ]
+    },
+    {
+      "id": "reverse-hand-knee-push-up",
+      "name": {
+        "fa": "شنا با دست برعکس روی زانو",
+        "en": "Reverse-hand push-up on knees"
+      },
+      "steps": {
+        "fa": [
+          "روی زانوها قرار بگیرید و دست‌ها را طوری بگذارید که انگشت‌ها رو به پاها باشد، کمی پایین‌تر از سینه.",
+          "بدن از سر تا زانو صاف.",
+          "آرنج‌ها را آرام و کنار بدن خم کنید و پایین بروید.",
+          "با فشار دست‌ها بالا بیایید."
+        ],
+        "en": [
+          "Kneel and place your hands with the fingers pointing toward your feet, a little below your chest.",
+          "Keep a straight line from head to knees.",
+          "Slowly bend the elbows close to your body and lower down.",
+          "Press back up."
+        ]
+      },
+      "frames": [
+        "reverse-hand-knee-push-up-0.svg",
+        "reverse-hand-knee-push-up-1.svg"
+      ],
+      "primary": [
+        "biceps",
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders",
+        "forearms"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "با چرخاندن دست‌ها، جلوبازو و ساعد بیشتر درگیر می‌شوند؛ مربی این حرکت را برای جلوبازو در خانه پیشنهاد می‌کند.",
+          "mistakes": [
+            "پایین رفتن سریع که به مچ و آرنج فشار می‌آورد",
+            "دامنه‌ی خیلی زیاد در جلسه‌های اول",
+            "باز شدن آرنج‌ها"
+          ],
+          "tips": [
+            "قبل از شروع مچ‌ها را گرم کنید",
+            "دامنه را کم شروع کنید و کم‌کم زیاد کنید",
+            "اگر مچ یا آرنج درد گرفت، حرکت را کنار بگذارید"
+          ]
+        },
+        "en": {
+          "good": "Turning the hands around puts more work on the biceps and forearms; the coach recommends it for the biceps at home.",
+          "mistakes": [
+            "Dropping fast, which strains the wrists and elbows",
+            "Too much range in the first sessions",
+            "Elbows flaring out"
+          ],
+          "tips": [
+            "Warm up your wrists first",
+            "Start with a short range and increase it slowly",
+            "If your wrists or elbows hurt, skip this move"
+          ]
+        }
+      },
+      "harder": [
+        "custom:reverse-hand-push-up"
+      ]
+    },
+    {
+      "id": "reverse-hand-push-up",
+      "name": {
+        "fa": "شنا با دست برعکس",
+        "en": "Reverse-hand push-up"
+      },
+      "steps": {
+        "fa": [
+          "روی پنجه‌ی پا بروید و دست‌ها را طوری بگذارید که انگشت‌ها رو به پاها باشد، کمی پایین‌تر از سینه.",
+          "بدن از سر تا پاشنه صاف؛ شکم و باسن سفت.",
+          "آرنج‌ها را آرام و کنار بدن خم کنید و پایین بروید.",
+          "با فشار دست‌ها بالا بیایید."
+        ],
+        "en": [
+          "Come up on your toes and place your hands with the fingers pointing toward your feet, a little below your chest.",
+          "Body straight from head to heels; brace abs and glutes.",
+          "Slowly bend the elbows close to your body and lower down.",
+          "Press back up."
+        ]
+      },
+      "frames": [
+        "reverse-hand-push-up-0.svg",
+        "reverse-hand-push-up-1.svg"
+      ],
+      "primary": [
+        "biceps",
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders",
+        "forearms",
+        "abdominals"
+      ],
+      "level": "expert",
+      "about": {
+        "fa": {
+          "good": "نسخه‌ی کامل و سنگین‌تر شنای دست برعکس برای جلوبازو و ساعد، برای کسانی که نسخه‌ی روی زانو برایشان راحت شده است.",
+          "mistakes": [
+            "شروع با این نسخه بدون آمادگی مچ",
+            "افتادن لگن",
+            "پایین رفتن سریع"
+          ],
+          "tips": [
+            "اول ۴ ست ۱۰تایی روی زانو را راحت انجام دهید",
+            "دست‌ها را کمی پایین‌تر از سینه بگذارید",
+            "کنترل‌شده و آرام"
+          ]
+        },
+        "en": {
+          "good": "The full, harder reverse-hand push-up for the biceps and forearms, for when the knee version has become easy.",
+          "mistakes": [
+            "Starting here without wrist preparation",
+            "Hips sagging",
+            "Dropping fast"
+          ],
+          "tips": [
+            "First make 4×10 on the knees easy",
+            "Place the hands a little below the chest",
+            "Slow and controlled"
+          ]
+        }
+      },
+      "easier": [
+        "custom:reverse-hand-knee-push-up"
+      ]
+    },
+    {
+      "id": "sumo-squat",
+      "name": {
+        "fa": "اسکات پا باز (سومو)",
+        "en": "Sumo squat (wide squat)"
+      },
+      "steps": {
+        "fa": [
+          "پاها را خیلی بازتر از عرض شانه باز کنید و نوک پاها را کمی به بیرون بچرخانید.",
+          "دست‌ها جلوی سینه؛ سینه باز و کمر صاف.",
+          "باسن را پایین ببرید و زانوها را هم‌جهت با نوک پا به بیرون هل بدهید.",
+          "با فشار پاشنه‌ها بلند شوید و باسن را در بالا سفت کنید."
+        ],
+        "en": [
+          "Stand with your feet much wider than your shoulders, toes turned out a little.",
+          "Hands in front of your chest; chest up, back straight.",
+          "Sit your hips down and push your knees out in line with your toes.",
+          "Drive through your heels to stand up and squeeze your glutes at the top."
+        ]
+      },
+      "frames": [
+        "sumo-squat-0.svg",
+        "sumo-squat-1.svg"
+      ],
+      "primary": [
+        "quadriceps",
+        "adductors",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "با باز بودن پاها، داخل ران و باسن بیشتر از اسکات معمولی کار می‌کنند و تحرک لگن بهتر می‌شود.",
+          "mistakes": [
+            "جمع شدن زانوها به داخل",
+            "خم شدن زیاد بالاتنه به جلو",
+            "بلند شدن پاشنه‌ها"
+          ],
+          "tips": [
+            "زانوها همیشه رو به نوک پا",
+            "تا جایی پایین بروید که کمر صاف می‌ماند",
+            "آرام پایین، سریع‌تر بالا"
+          ]
+        },
+        "en": {
+          "good": "With the wide stance the inner thighs and glutes work more than in a regular squat, and hip mobility improves.",
+          "mistakes": [
+            "Knees caving in",
+            "Leaning the torso far forward",
+            "Heels lifting"
+          ],
+          "tips": [
+            "Knees always track over the toes",
+            "Go only as low as you can with a straight back",
+            "Slow down, a bit faster up"
+          ]
+        }
+      },
+      "easier": [
+        "Sit_Squats"
+      ],
+      "harder": [
+        "Freehand_Jump_Squat"
+      ]
+    }
+  ]
+}

@@ -60,7 +60,7 @@ export default function App() {
   switch (route.page) {
     case 'library': page = <Library route={route} />; break;
     case 'exercise': page = <ExercisePage id={route.parts[0] ?? ''} />; break;
-    case 'programs': page = <Programs />; break;
+    case 'programs': page = <Programs tab={route.parts[0] === 'ready' ? 'ready' : 'mine'} />; break;
     case 'program': page = <ProgramView kind="mine" id={route.parts[0] ?? ''} />; break;
     case 'hark': page = <ProgramView kind="hark" id={route.parts[0] ?? ''} />; break;
     case 'edit': page = <ProgramEdit id={route.parts[0] ?? 'new'} route={route} />; break;

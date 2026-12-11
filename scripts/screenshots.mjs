@@ -80,6 +80,8 @@ async function shoot(lang, scheme) {
   await set('history'); await page.screenshot({ path: name('progress') });
   await page.evaluate(() => document.querySelector('.main').scrollTo(0, 520)); await page.waitForTimeout(400); await page.screenshot({ path: name('charts') });
   await set('program/p-full'); await page.screenshot({ path: name('program') });
+  await set('programs/ready'); await page.screenshot({ path: name('ready') });
+  await set('hark/full-body-home-bodyweight'); await page.screenshot({ path: name('ready-program') });
   await set('settings'); await page.screenshot({ path: name('settings') });
   // player: skip get-ready and the warm-up straight to the first real exercise
   await page.goto(srv.url + '#/play/mine/p-full/a');

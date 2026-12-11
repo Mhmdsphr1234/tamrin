@@ -35,6 +35,12 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
     <td><img src="docs/screenshots/en-light-progress.webp" width="200" alt="Training calendar and streaks"></td>
     <td><img src="docs/screenshots/en-light-program.webp" width="200" alt="A program with sets, reps and rest"></td>
   </tr>
+  <tr>
+    <td><img src="docs/screenshots/en-light-ready.webp" width="200" alt="Programs: My programs and Ready-made programs tabs"></td>
+    <td><img src="docs/screenshots/en-light-ready-program.webp" width="200" alt="A ready-made program with its description and source"></td>
+    <td><img src="docs/screenshots/en-light-charts.webp" width="200" alt="Weekly charts and per-exercise progress"></td>
+    <td><img src="docs/screenshots/en-light-settings.webp" width="200" alt="Settings"></td>
+  </tr>
 </table>
 
 </div>
@@ -54,8 +60,9 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 - 🔥 **Automatic warm-up and cool-down** (~3 min each), matched to the muscles you train; can be turned off.
 - 📈 **Progress** – history, training calendar, streaks, workouts and minutes per week, per-exercise progress chart.
 - ⏰ **Workout reminders** – Android notifications on your days and time.
-- ✨ **Programs from Hark** – ready-made programs that ship with updates, each naming its source and marking every value the
-  source did not state as *suggested*.
+- ✨ **Ready-made programs** – kept apart from *My programs*; they ship with updates, each with a full description, its
+  source and every value the source did not state marked as *suggested*. *Add to my programs* gives you an editable copy.
+  First one: **Full-body home bodyweight** (beginner and advanced).
 - 💾 **Backup** – your data stays on your device; save and restore with one file.
 - ⬆️ **Easy updates** – “Check for updates” in Settings; new versions install over the old one and keep your data.
 - 🎨 Persian (RTL, default) and English, light and dark themes (or follow the system); no files or fonts from the internet.
@@ -71,10 +78,16 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 and keep your programs and history. Signing certificate SHA-256:
 `FE:1D:23:3E:3B:CA:BA:B0:D2:C9:74:65:EC:1A:CC:41:B7:09:90:4D:BE:76:09:F1:72:87:78:8E:33:7E:50:DE` (checksums in `SHA256SUMS.txt`).
 
-## Programs from Hark
+## Ready-made programs
 
-Ready-made programs (for example from an Instagram post or a video) are JSON files inside the app and arrive with new
-versions. Format and the step-by-step for adding one: [docs/PROGRAMS.md](docs/PROGRAMS.md).
+The Programs screen has two separate tabs: **My programs** (yours) and **Ready-made programs**. Ready-made programs (for
+example from an Instagram post or a video) are JSON files inside the app and arrive with new versions. They are never added
+to your programs by themselves: open one, read its details and source, and tap *Add to my programs* for an editable copy.
+Format and the step-by-step for adding one: [docs/PROGRAMS.md](docs/PROGRAMS.md).
+
+| Program | Level | Source |
+|---|---|---|
+| Full-body home bodyweight | beginner + advanced | Instagram [@mahmoud.akbari6464](https://www.instagram.com/reel/DgxfM7Ah7JB/) |
 
 ## 🔒 Privacy
 

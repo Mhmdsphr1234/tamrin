@@ -140,8 +140,8 @@ export default function Home() {
       )}
 
       {programs && !programs.length && HARK_PROGRAMS.length > 0 && (
-        <button type="button" className="card card-pad between" style={{ width: '100%', marginTop: 12, textAlign: 'start' }} onClick={() => go('programs')}>
-          <span className="row" style={{ gap: 10 }}><Sparkles size={22} color="var(--ac)" /><span><b>{t('hark_programs')}</b><br /><span className="muted small">{t('hark_programs_hint')}</span></span></span><Chevron />
+        <button type="button" className="card card-pad between" style={{ width: '100%', marginTop: 12, textAlign: 'start' }} onClick={() => go('programs/ready')} data-testid="home-ready">
+          <span className="row" style={{ gap: 10 }}><Sparkles size={22} color="var(--ac)" /><span><b>{t('hark_programs')}</b><br /><span className="muted small clamp2">{t('hark_programs_hint')}</span></span></span><Chevron />
         </button>
       )}
 

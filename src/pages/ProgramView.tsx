@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Copy, ExternalLink, Pencil, Play, Plus, Trash2 } from 'lucide-react';
+import { CheckCircle2, Copy, ExternalLink, Pencil, Play, Plus, Trash2 } from 'lucide-react';
 import { go, useApp } from '../state';
 import { db } from '../lib/db';
 import { clock, digits, levelName, equipmentName } from '../lib/i18n';
@@ -36,6 +36,7 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
   const { t, lang, lookup, settings, toast } = useApp();
   const mine = useLiveQuery(async () => (kind === 'mine' ? (await db.programs.get(id)) ?? undefined : undefined), [kind, id], null);
   const hark = kind === 'hark' ? HARK_PROGRAMS.find((h) => h.program.id === id)?.program : undefined;
+  const copies = useLiveQuery(() => (kind === 'hark' ? db.programs.filter((x) => x.fromHark === id).count() : 0), [kind, id], 0);
   if (kind === 'mine' && mine === null) return null;
   const p: Program | undefined = kind === 'mine' ? mine ?? undefined : hark ? harkToProgram(hark, lang, `hark-${hark.id}`, 0) : undefined;
   if (!p) return <div><PageHeader title="" onBack /><Empty title={t('no_results')} /></div>;
@@ -59,7 +60,7 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
     const copy = harkToProgram(hark, lang, uuid(), now);
     await db.programs.add(copy);
     toast(t('added_mine'));
-    go(`program/${copy.id}`);
+    go('programs');
   };
   const playUrl = (wid: string) => (kind === 'mine' ? `play/mine/${encodeURIComponent(p.id)}/${encodeURIComponent(wid)}` : `play/hark/${encodeURIComponent(id)}/${encodeURIComponent(wid)}`);
 
@@ -80,7 +81,7 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
             {hark.daysPerWeek && <span className="tag">{digits(hark.daysPerWeek, lang)}× / {lang === 'fa' ? 'هفته' : 'week'}</span>}
             {hark.equipment.map((q) => <span key={q} className="tag">{equipmentName(q, t)}</span>)}
           </div>
-          <p style={{ margin: '0 0 10px' }}>{tx(hark.description, lang)}</p>
+          <p style={{ margin: '0 0 10px', whiteSpace: 'pre-line' }}>{tx(hark.description, lang)}</p>
           <div className="card" style={{ background: 'var(--field)', padding: 12 }}>
             <div className="muted small" style={{ fontWeight: 700 }}>{t('source')}</div>
             <div style={{ fontWeight: 650 }}>{[hark.source.title, hark.source.author].filter(Boolean).join(' – ') || hark.source.type}</div>
@@ -123,7 +124,10 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
             <button type="button" className="btn btn-danger" onClick={remove} data-testid="del-program"><Trash2 size={17} />{t('delete')}</button>
           </>
         ) : (
-          <button type="button" className="btn btn-primary" onClick={addMine}><Plus size={17} />{t('add_to_mine')}</button>
+          <div style={{ width: '100%' }}>
+            {copies > 0 && <p className="muted small" style={{ margin: '0 2px 10px' }} data-testid="already-mine"><CheckCircle2 size={15} color="var(--ac)" style={{ verticalAlign: '-3px', marginInlineEnd: 4 }} />{t('already_mine')}</p>}
+            <button type="button" className="btn btn-primary" style={{ width: '100%' }} onClick={addMine} data-testid="add-to-mine"><Plus size={17} />{copies > 0 ? t('add_another_copy') : t('add_to_mine')}</button>
+          </div>
         )}
       </div>
     </div>
