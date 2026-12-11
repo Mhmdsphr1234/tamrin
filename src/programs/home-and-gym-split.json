@@ -1,0 +1,765 @@
+{
+  "format": 1,
+  "id": "home-and-gym-split",
+  "version": 1,
+  "addedIn": "1.2.0",
+  "name": {
+    "fa": "خانه یا باشگاه: شکم، سینه، پشت و پا",
+    "en": "Home or gym: abs, chest, back and legs"
+  },
+  "style": {
+    "fa": "تقسیمی ۴ گروه عضلانی",
+    "en": "4-part split"
+  },
+  "description": {
+    "fa": "یک برنامه‌ی تقسیمی برای چهار گروه عضلانی – شکم، سینه و پشت‌بازو، پشت و جلوبازو، پا – که هر کدام دو نسخه دارد: «در خانه» با کش، دمبل یا بطری آب، کوله‌پشتی و صندلی، و «در باشگاه» با هالتر، سیم‌کش و دستگاه. هر روز یکی از دو نسخه را انتخاب کنید؛ مثلاً اگر امروز باشگاه نمی‌روید، همان گروه عضلانی را در خانه تمرین کنید.\n\nست و تکرار همه‌ی حرکات همان است که در پست آمده؛ وقتی منبع یک بازه گفته (مثلاً ۱۲ تا ۱۵ تکرار)، عدد کمتر هدف است و بازه در یادداشت حرکت آمده. پست تعداد روزهای هفته و زمان استراحت را نگفته است: هارک پیشنهاد می‌کند هر گروه عضلانی را هفته‌ای یک تا دو بار تمرین کنید (مثلاً شنبه سینه، یکشنبه پشت، سه‌شنبه پا، و شکم آخر دو جلسه) و استراحت‌ها با برچسب «پیشنهادی» آمده‌اند.\n\nتمرین‌های «در باشگاه» به باشگاه نیاز دارند و برچسبشان مشخص است. در کتابخانه هم با فیلتر وسایل «باشگاه» می‌توانید این حرکات را ببینید یا کنار بگذارید.",
+    "en": "A split for four muscle groups – abs, chest and triceps, back and biceps, legs – each in two versions: “At home” with a band, dumbbells or water jugs, a backpack and a chair, and “At the gym” with barbells, cables and machines. Pick one version per day; if you cannot make it to the gym, train the same muscle group at home.\n\nSets and reps are exactly as in the post; where it gives a range (e.g. 12–15 reps) the lower number is the target and the range is shown in the exercise note. The post does not say how many days a week or how long to rest: Hark suggests training each muscle group once or twice a week (e.g. chest Saturday, back Sunday, legs Tuesday, abs at the end of two sessions); rest times are marked “suggested”.\n\nThe “At the gym” workouts need a gym and are labelled as such. In the library, the equipment filter “Gym” shows or hides these moves."
+  },
+  "level": "beginner",
+  "equipment": [
+    "band",
+    "dumbbell",
+    "bench",
+    "gym"
+  ],
+  "location": [
+    "home",
+    "gym"
+  ],
+  "durationMin": 40,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "خانه | باشگاه",
+    "author": "@repziofit",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "کاروسل اینستاگرام (کاربر آن را به شکل PDF فرستاده است). از منبع: حرکات هر گروه عضلانی در دو ستون «در خانه» و «در باشگاه» با ست و تکرار. گفته نشده و پیشنهاد هارک است: زمان استراحت‌ها، روزهای هفته و تعداد تکرار «شنا تا ناتوانی». در صفحه‌ی سینه و پشت‌بازو (ستون باشگاه) ۵ تصویر ولی ۴ عنوان آمده؛ تصویر چهارم دیپ پارالل است که عنوان و ست ندارد – در برنامه با ست و تکرار پیشنهادی آمده است. «اسکوات با هالتر» در منبع «۴ × ۸ × ۱۰» چاپ شده که ۴ ست ۸ تا ۱۰ تکرار خوانده شد. تصاویر حرکات از کتابخانه‌ی آزاد free-exercise-db یا طراحی هارک است، نه از پست.",
+      "en": "Instagram carousel (sent by the user as a PDF). From the source: the moves for each muscle group in two columns, “at home” and “at the gym”, with sets and reps. Not stated, suggested by Hark: rest times, training days and the rep count for “push-ups to failure”. The gym column of the chest & triceps page shows 5 pictures but only 4 titles; the 4th picture (parallel-bar dips) has no title or sets and is included with suggested values. “Barbell squat” is printed “4 × 8 × 10”, read as 4 sets of 8–10. Exercise images come from the public-domain free-exercise-db or are drawn by Hark, not taken from the post."
+    }
+  },
+  "workouts": [
+    {
+      "id": "home-abs",
+      "name": {
+        "fa": "در خانه · شکم",
+        "en": "Home · Abs"
+      },
+      "days": [],
+      "location": "home",
+      "items": [
+        {
+          "exercise": "Crunches",
+          "sets": 4,
+          "reps": 20,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 4,
+          "reps": 15,
+          "rest": 45,
+          "note": {
+            "fa": "روی زمین دراز بکشید",
+            "en": "Lie on the floor"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 45,
+          "secondsMax": 60,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Air_Bike",
+          "sets": 3,
+          "reps": 20,
+          "rest": 45,
+          "note": {
+            "fa": "برای هر سمت",
+            "en": "each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Side_Bridge",
+          "sets": 3,
+          "seconds": 30,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-chest",
+      "name": {
+        "fa": "در خانه · سینه و پشت‌بازو",
+        "en": "Home · Chest and triceps"
+      },
+      "days": [],
+      "location": "home",
+      "items": [
+        {
+          "exercise": "Pushups",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "تا ناتوانی: هر ست تا جایی که با فرم درست می‌توانید",
+            "en": "To failure: as many reps as you can with good form"
+          },
+          "suggested": [
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bench_Press_-_With_Bands",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "روی زمین دراز بکشید و کش را از پشت کمر رد کنید",
+            "en": "Lie on the floor with the band behind your back"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Cross_Over_-_With_Bands",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "قفسه با کش، ایستاده",
+            "en": "Standing band fly"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bench_Dips",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "روی صندلی",
+            "en": "On a chair"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Speed_Band_Overhead_Triceps",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "پشت بازو بالای سر با کش؛ با سرعت کنترل‌شده",
+            "en": "Overhead band triceps extension, controlled tempo"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-back",
+      "name": {
+        "fa": "در خانه · پشت و جلوبازو",
+        "en": "Home · Back and biceps"
+      },
+      "days": [],
+      "location": "home",
+      "items": [
+        {
+          "exercise": "custom:band-bent-over-row",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Superman",
+          "sets": 3,
+          "reps": 15,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bent_Over_Two-Dumbbell_Row",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "با یک کوله‌پشتیِ پر به‌جای دمبل",
+            "en": "With a loaded backpack instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:band-curl",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Bicep_Curl",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با گالن آب به‌جای دمبل",
+            "en": "with a water jug instead of a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-legs",
+      "name": {
+        "fa": "در خانه · پا",
+        "en": "Home · Legs"
+      },
+      "days": [],
+      "location": "home",
+      "items": [
+        {
+          "exercise": "Split_Squat_with_Dumbbells",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات بلغاری؛ پای عقب روی صندلی",
+            "en": "Bulgarian split squat, rear foot on a chair"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Freehand_Jump_Squat",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Lunges",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات اسپلیت: پاها در حالت لانج ثابت بمانند و فقط بالا و پایین بروید",
+            "en": "Split squat: keep the feet in place in a lunge stance and just go down and up"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:wall-sit",
+          "sets": 3,
+          "seconds": 30,
+          "secondsMax": 45,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Step_Ups",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "روی صندلی یا پله‌ی محکم",
+            "en": "On a sturdy chair or step"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gym-abs",
+      "name": {
+        "fa": "در باشگاه · شکم",
+        "en": "Gym · Abs"
+      },
+      "days": [],
+      "location": "gym",
+      "items": [
+        {
+          "exercise": "Cable_Crunch",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Hanging_Leg_Raise",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Ab_Roller",
+          "sets": 3,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Ab_Crunch_Machine",
+          "sets": 3,
+          "reps": 15,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Cable_Wood_Chop",
+          "sets": 3,
+          "reps": 12,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gym-chest",
+      "name": {
+        "fa": "در باشگاه · سینه و پشت‌بازو",
+        "en": "Gym · Chest and triceps"
+      },
+      "days": [],
+      "location": "gym",
+      "items": [
+        {
+          "exercise": "Barbell_Bench_Press_-_Medium_Grip",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Incline_Dumbbell_Press",
+          "sets": 3,
+          "reps": 12,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Cable_Crossover",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dips_-_Triceps_Version",
+          "sets": 3,
+          "reps": 12,
+          "rest": 90,
+          "note": {
+            "fa": "در پست تصویرش آمده ولی عنوان و ست ندارد؛ ست و تکرار پیشنهادی است",
+            "en": "Pictured in the post without a title or sets; sets and reps are suggested"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Triceps_Pushdown",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gym-back",
+      "name": {
+        "fa": "در باشگاه · پشت و جلوبازو",
+        "en": "Gym · Back and biceps"
+      },
+      "days": [],
+      "location": "gym",
+      "items": [
+        {
+          "exercise": "Wide-Grip_Lat_Pulldown",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bent_Over_Barbell_Row",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Seated_Cable_Rows",
+          "sets": 3,
+          "reps": 12,
+          "rest": 75,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Barbell_Curl",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Hammer_Curls",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gym-legs",
+      "name": {
+        "fa": "در باشگاه · پا",
+        "en": "Gym · Legs"
+      },
+      "days": [],
+      "location": "gym",
+      "items": [
+        {
+          "exercise": "Barbell_Squat",
+          "sets": 4,
+          "reps": 8,
+          "repsMax": 10,
+          "rest": 120,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Leg_Press",
+          "sets": 4,
+          "reps": 12,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Romanian_Deadlift",
+          "sets": 3,
+          "reps": 10,
+          "rest": 90,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Leg_Extensions",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Lying_Leg_Curls",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "band-bent-over-row",
+      "name": {
+        "fa": "زیربغل خم با کش",
+        "en": "Bent-over band row"
+      },
+      "steps": {
+        "fa": [
+          "وسط کش را زیر هر دو پا بگذارید و دو سر آن را بگیرید.",
+          "زانوها را کمی خم کنید و از لگن به جلو خم شوید؛ کمر صاف و نگاه کمی جلوتر از پاها.",
+          "دست‌ها را به سمت پایین شکم بکشید، آرنج‌ها نزدیک بدن و کتف‌ها به هم نزدیک.",
+          "آرام دست‌ها را پایین ببرید."
+        ],
+        "en": [
+          "Stand on the middle of the band with both feet and hold both ends.",
+          "Bend the knees slightly and hinge forward at the hips; back flat, eyes just ahead of the feet.",
+          "Pull the hands toward your lower belly, elbows close, shoulder blades squeezed.",
+          "Lower the hands slowly."
+        ]
+      },
+      "frames": [
+        "band-bent-over-row-0.svg",
+        "band-bent-over-row-1.svg"
+      ],
+      "primary": [
+        "middle back"
+      ],
+      "secondary": [
+        "lats",
+        "biceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "band"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "زیربغل و عضلات وسط پشت را در خانه، فقط با یک کش، تقویت می‌کند و تعادل بدن را در برابر حرکات فشاری مثل شنا حفظ می‌کند.",
+          "mistakes": [
+            "گرد شدن کمر",
+            "کشیدن با دست به‌جای کتف",
+            "بالا آمدن تنه در هر تکرار"
+          ],
+          "tips": [
+            "برای سخت‌تر شدن، کش را کوتاه‌تر بگیرید",
+            "بالای حرکت یک ثانیه کتف‌ها را به هم فشار دهید",
+            "شکم را سفت نگه دارید تا کمر محافظت شود"
+          ]
+        },
+        "en": {
+          "good": "Builds the lats and mid-back at home with just a band and balances pushing moves like push-ups.",
+          "mistakes": [
+            "Rounding the back",
+            "Pulling with the hands instead of the shoulder blades",
+            "Torso rising with every rep"
+          ],
+          "tips": [
+            "Hold the band shorter to make it harder",
+            "Squeeze the shoulder blades for a second at the top",
+            "Brace the abs to protect the back"
+          ]
+        }
+      },
+      "easier": [
+        "Superman"
+      ],
+      "harder": [
+        "Bent_Over_Two-Dumbbell_Row"
+      ]
+    },
+    {
+      "id": "band-curl",
+      "name": {
+        "fa": "جلو بازو با کش",
+        "en": "Band biceps curl"
+      },
+      "steps": {
+        "fa": [
+          "وسط کش را زیر پاها بگذارید و دو سر آن را با کف دست‌های رو به جلو بگیرید.",
+          "صاف بایستید و آرنج‌ها را کنار بدن ثابت نگه دارید.",
+          "با خم کردن آرنج دست‌ها را تا جلوی شانه بالا بیاورید.",
+          "آرام و کنترل‌شده پایین ببرید."
+        ],
+        "en": [
+          "Stand on the middle of the band and hold both ends, palms facing forward.",
+          "Stand tall with the elbows fixed at your sides.",
+          "Bend the elbows and curl the hands up to the front of the shoulders.",
+          "Lower slowly and with control."
+        ]
+      },
+      "frames": [
+        "band-curl-0.svg",
+        "band-curl-1.svg"
+      ],
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "forearms"
+      ],
+      "equipment": [
+        "band"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "جلو بازو را در خانه و حتی در سفر تقویت می‌کند؛ کش در بالای حرکت سخت‌تر می‌شود و عضله را تا آخر درگیر نگه می‌دارد.",
+          "mistakes": [
+            "جلو و عقب رفتن آرنج‌ها",
+            "تاب دادن بدن",
+            "رها کردن سریع کش در پایین"
+          ],
+          "tips": [
+            "برای سخت‌تر شدن پاها را بازتر بگذارید",
+            "مچ‌ها صاف بمانند",
+            "پایین آمدن را ۲ تا ۳ ثانیه طول دهید"
+          ]
+        },
+        "en": {
+          "good": "Trains the biceps at home or while travelling; the band gets harder at the top and keeps the muscle working all the way.",
+          "mistakes": [
+            "Elbows drifting forward and back",
+            "Swinging the body",
+            "Letting the band snap back at the bottom"
+          ],
+          "tips": [
+            "Stand with the feet wider to make it harder",
+            "Keep the wrists straight",
+            "Take 2–3 seconds to lower"
+          ]
+        }
+      },
+      "easier": [
+        "Dumbbell_Bicep_Curl"
+      ],
+      "harder": [
+        "Hammer_Curls"
+      ]
+    },
+    {
+      "id": "wall-sit",
+      "name": {
+        "fa": "وال سیت (نشستن به دیوار)",
+        "en": "Wall sit"
+      },
+      "steps": {
+        "fa": [
+          "پشت را کامل به دیوار بچسبانید و پاها را حدود دو قدم جلوتر بگذارید.",
+          "آرام پایین بروید تا ران‌ها موازی زمین و زانوها ۹۰ درجه شوند.",
+          "زانوها بالای مچ پا باشند، نه جلوتر.",
+          "در همین حالت بمانید و آرام نفس بکشید."
+        ],
+        "en": [
+          "Press your back flat against a wall and step the feet about two steps forward.",
+          "Slide down until the thighs are parallel to the floor and the knees are at 90°.",
+          "Keep the knees above the ankles, not in front of them.",
+          "Hold the position and keep breathing."
+        ]
+      },
+      "frames": [
+        "wall-sit-0.svg"
+      ],
+      "primary": [
+        "quadriceps"
+      ],
+      "secondary": [
+        "glutes",
+        "calves"
+      ],
+      "level": "beginner",
+      "timed": true,
+      "about": {
+        "fa": {
+          "good": "استقامت جلوی ران را بدون فشار ضربه‌ای روی زانو بالا می‌برد و برای اسکی، کوه و دویدن مفید است.",
+          "mistakes": [
+            "بالا بودن باسن و کم شدن زاویه‌ی زانو",
+            "جلو رفتن زانوها از نوک پا",
+            "تکیه دادن دست‌ها روی ران‌ها"
+          ],
+          "tips": [
+            "برای سخت‌تر کردن، کمی پایین‌تر بروید یا وزنه روی ران بگذارید",
+            "وزن روی پاشنه‌ها باشد",
+            "اگر زانو درد گرفت کمی بالاتر بمانید"
+          ]
+        },
+        "en": {
+          "good": "Builds quad endurance with no impact on the knees – useful for skiing, hiking and running.",
+          "mistakes": [
+            "Hips too high so the knees barely bend",
+            "Knees drifting past the toes",
+            "Pushing the hands on the thighs"
+          ],
+          "tips": [
+            "Go a little lower or put a weight on your thighs to make it harder",
+            "Keep the weight on your heels",
+            "If your knees hurt, stay a little higher"
+          ]
+        }
+      },
+      "easier": [
+        "Bodyweight_Squat"
+      ],
+      "harder": [
+        "Freehand_Jump_Squat"
+      ]
+    }
+  ]
+}

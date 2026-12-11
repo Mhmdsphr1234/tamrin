@@ -1,0 +1,636 @@
+{
+  "format": 1,
+  "id": "build-at-home-5-day",
+  "version": 1,
+  "addedIn": "1.2.0",
+  "name": {
+    "fa": "بدنت را در خانه بساز – ۵ روزه",
+    "en": "Build your body at home – 5 days"
+  },
+  "style": {
+    "fa": "تقسیمی ۵ روزه · وزن بدن و بطری آب",
+    "en": "5-day split · bodyweight and water bottles"
+  },
+  "description": {
+    "fa": "یک برنامه‌ی تقسیمی ۵ روزه که کاملاً در خانه انجام می‌شود: روز اول سینه، دوم پا و باسن، سوم پشت و زیربغل، چهارم بازو و ساعد، پنجم سرشانه و کول. به‌جای دمبل از بطری و گالن آب، و به‌جای نیمکت از مبل استفاده می‌شود؛ برای بارفیکس یک میله و برای پارویی معکوس یک میز محکم لازم است.\n\nتمرین «شکم» را طبق پست هفته‌ای دو بار، آخر یکی از روزها انجام دهید. ست و تکرار همه‌ی حرکات از پست است؛ وقتی بازه گفته شده (مثلاً ۱۲ تا ۱۵)، عدد کمتر هدف است و بازه در یادداشت حرکت آمده. زمان استراحت گفته نشده و «پیشنهادی» است.",
+    "en": "A 5-day split done entirely at home: day 1 chest, day 2 legs and glutes, day 3 back and lats, day 4 arms and forearms, day 5 shoulders and traps. Water bottles and a water jug replace dumbbells and the sofa replaces a bench; you need a bar for pull-ups and a sturdy table for inverted rows.\n\nDo the “Abs” workout twice a week at the end of a session, as the post says. Sets and reps are all from the post; where it gives a range (e.g. 12–15) the lower number is the target and the range is shown in the exercise note. Rest times are not stated and are “suggested”."
+  },
+  "level": "beginner",
+  "equipment": [
+    "pullupBar",
+    "bench"
+  ],
+  "location": [
+    "home"
+  ],
+  "daysPerWeek": 5,
+  "durationMin": 40,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "تو خونه بدنت رو بساز",
+    "author": "probody.ir",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "کاروسل اینستاگرام (کاربر آن را به شکل PDF فرستاده است). از منبع: ۵ روز تمرین و یک صفحه‌ی شکم (دو بار در هفته، آخر تمرین) با ست و تکرار. این پست فقط برای خانه است و ستون باشگاه ندارد. گفته نشده و پیشنهاد هارک است: زمان استراحت‌ها و روزهای هفته. چند عدد در پست غیرعادی چاپ شده و همان‌طور که هست آمده: «شنا دست باز ۴ × ۱۰-۱۰» (۱۰ تکرار)، «هیپ تراست ۴ × ۱۲-۱۲» (۱۲ تکرار) و «زیربغل تک‌دست ۴ × ۱۶-۱۵» (۱۵ تا ۱۶). تصاویر حرکات از free-exercise-db یا طراحی هارک است.",
+      "en": "Instagram carousel (sent by the user as a PDF). From the source: 5 training days and an abs page (twice a week, at the end of a session) with sets and reps. This post is for home only and has no gym column. Not stated, suggested by Hark: rest times and training days. A few numbers are printed oddly and kept as printed: “wide push-up 4 × 10-10” (10 reps), “hip thrust 4 × 12-12” (12 reps) and “one-arm row 4 × 16-15” (15–16). Exercise images come from free-exercise-db or are drawn by Hark."
+    }
+  },
+  "workouts": [
+    {
+      "id": "d1-chest",
+      "name": {
+        "fa": "روز ۱ · سینه",
+        "en": "Day 1 · Chest"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Pushups",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Incline_Push-Up",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "دست‌ها روی مبل",
+            "en": "Hands on the sofa"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Up_Wide",
+          "sets": 4,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "در پست «۱۰-۱۰» چاپ شده",
+            "en": "Printed “10-10” in the post"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Floor_Press",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل",
+            "en": "with water bottles instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Flyes",
+          "sets": 3,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل؛ روی زمین",
+            "en": "with water bottles instead of dumbbells, on the floor"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2-legs",
+      "name": {
+        "fa": "روز ۲ · پا و باسن",
+        "en": "Day 2 · Legs and glutes"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Bodyweight_Squat",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Split_Squat_with_Dumbbells",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "note": {
+            "fa": "لانج بلغاری روی مبل؛ برای هر سمت؛ بدون وزنه یا با بطری",
+            "en": "Bulgarian lunge on the sofa, each side, bodyweight or bottles"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:hip-thrust",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "روی مبل؛ در پست «۱۲-۱۲» چاپ شده",
+            "en": "On the sofa; printed “12-12” in the post"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plie_Dumbbell_Squat",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات سومو با بطری آب",
+            "en": "Sumo squat holding a water bottle"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Dumbbell_Calf_Raise",
+          "sets": 4,
+          "reps": 18,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "روی پله؛ بدون وزنه یا با بطری",
+            "en": "On a step, bodyweight or a bottle"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3-back",
+      "name": {
+        "fa": "روز ۳ · پشت و زیربغل",
+        "en": "Day 3 · Back and lats"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Pullups",
+          "sets": 4,
+          "reps": 8,
+          "repsMax": 12,
+          "rest": 90,
+          "note": {
+            "fa": "دست باز",
+            "en": "Wide grip"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Inverted_Row",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "note": {
+            "fa": "پارویی معکوس زیر یک میز محکم",
+            "en": "Inverted row under a sturdy table"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "One-Arm_Dumbbell_Row",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 16,
+          "rest": 60,
+          "note": {
+            "fa": "با گالن آب به‌جای دمبل؛ برای هر سمت؛ در پست «۱۶-۱۵»",
+            "en": "with a water jug instead of a dumbbell, each side; printed “16-15”"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bent_Over_Two-Dumbbell_Row",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل",
+            "en": "with water bottles instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Superman",
+          "sets": 3,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "سوپرمن خوابیده",
+            "en": "Lying superman"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4-arms",
+      "name": {
+        "fa": "روز ۴ · بازو و ساعد",
+        "en": "Day 4 · Arms and forearms"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Dumbbell_Bicep_Curl",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با گالن آب به‌جای دمبل",
+            "en": "with a water jug instead of a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Hammer_Curls",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل",
+            "en": "with water bottles instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bench_Dips",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "روی مبل",
+            "en": "On the sofa"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_One-Arm_Dumbbell_Triceps_Extension",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "بالای سر با بطری آب؛ برای هر سمت",
+            "en": "Overhead with a water bottle, each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+          "sets": 3,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "مچ کرل ساعد با بطری آب",
+            "en": "Wrist curl with water bottles"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5-shoulders",
+      "name": {
+        "fa": "روز ۵ · سرشانه و کول",
+        "en": "Day 5 · Shoulders and traps"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "custom:pike-push-up",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 15,
+          "rest": 75,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Shoulder_Press",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل، نشسته",
+            "en": "with water bottles instead of dumbbells, seated"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Side_Lateral_Raise",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل",
+            "en": "with water bottles instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Front_Dumbbell_Raise",
+          "sets": 3,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "با بطری آب به‌جای دمبل",
+            "en": "with water bottles instead of dumbbells"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Shrug",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "شراگ با گالن آب",
+            "en": "Shrug with a water jug"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abs",
+      "name": {
+        "fa": "شکم · ۲ بار در هفته، آخر تمرین",
+        "en": "Abs · twice a week, after a session"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Crunches",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Reverse_Crunch",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 30,
+          "note": {
+            "fa": "خوابیده روی زمین",
+            "en": "Lying on the floor"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Air_Bike",
+          "sets": 3,
+          "reps": 16,
+          "repsMax": 20,
+          "rest": 30,
+          "note": {
+            "fa": "دوچرخه؛ برای هر سمت",
+            "en": "Bicycle, each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 30,
+          "secondsMax": 45,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "hip-thrust",
+      "name": {
+        "fa": "هیپ تراست (شانه روی مبل یا نیمکت)",
+        "en": "Hip thrust (shoulders on a sofa or bench)"
+      },
+      "steps": {
+        "fa": [
+          "روی زمین بنشینید و بالای پشت (زیر کتف‌ها) را به لبه‌ی مبل یا نیمکت تکیه دهید.",
+          "زانوها خم و کف پاها به عرض لگن روی زمین.",
+          "با فشار پاشنه‌ها لگن را بالا ببرید تا بدن از شانه تا زانو یک خط صاف شود.",
+          "باسن را سفت کنید، مکث کنید و آرام پایین بیایید."
+        ],
+        "en": [
+          "Sit on the floor with your upper back (below the shoulder blades) against the edge of a sofa or bench.",
+          "Knees bent, feet hip-width apart on the floor.",
+          "Drive through the heels and lift the hips until shoulders, hips and knees form a straight line.",
+          "Squeeze the glutes, pause and lower slowly."
+        ]
+      },
+      "frames": [
+        "hip-thrust-0.svg",
+        "hip-thrust-1.svg"
+      ],
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower back"
+      ],
+      "equipment": [
+        "bench"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "قوی‌ترین حرکت برای عضله‌ی باسن است و پشت ران و کمر را هم درگیر می‌کند؛ برای قدرت دویدن، پریدن و ثبات لگن عالی است.",
+          "mistakes": [
+            "گود کردن کمر به‌جای بالا بردن لگن",
+            "فشار آوردن روی پنجه به‌جای پاشنه",
+            "جدا شدن کمر بالا از لبه‌ی نیمکت یا مبل"
+          ],
+          "tips": [
+            "در بالای حرکت یک ثانیه باسن را سفت نگه دارید",
+            "چانه کمی پایین و نگاه رو به جلو باشد",
+            "ساق پا در بالای حرکت تقریباً عمود باشد"
+          ]
+        },
+        "en": {
+          "good": "The strongest move for the glutes, also working the hamstrings and lower back – great for running, jumping and hip stability.",
+          "mistakes": [
+            "Arching the lower back instead of lifting the hips",
+            "Pushing through the toes instead of the heels",
+            "Upper back sliding off the bench or sofa"
+          ],
+          "tips": [
+            "Squeeze the glutes for a second at the top",
+            "Keep the chin slightly tucked and look forward",
+            "Shins roughly vertical at the top"
+          ]
+        }
+      },
+      "easier": [
+        "Butt_Lift_Bridge"
+      ],
+      "harder": [
+        "Single_Leg_Glute_Bridge"
+      ]
+    },
+    {
+      "id": "pike-push-up",
+      "name": {
+        "fa": "شنا پایک (هفت)",
+        "en": "Pike push-up"
+      },
+      "steps": {
+        "fa": [
+          "از حالت شنا، لگن را بالا ببرید تا بدن شکل «هفت» وارونه بگیرد؛ پاها تا جای ممکن صاف.",
+          "دست‌ها کمی بازتر از شانه، سر بین دو دست.",
+          "آرنج‌ها را خم کنید و سر را به سمت زمین، کمی جلوتر از دست‌ها، پایین ببرید.",
+          "زمین را هل بدهید و به حالت اول برگردید."
+        ],
+        "en": [
+          "From a push-up position, lift your hips high so your body makes an upside-down V; legs as straight as you can.",
+          "Hands a little wider than shoulders, head between the arms.",
+          "Bend the elbows and lower your head toward the floor, slightly in front of your hands.",
+          "Push the floor away back to the start."
+        ]
+      },
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "triceps",
+        "traps",
+        "chest",
+        "abdominals"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "سرشانه‌ها را بدون وزنه، مثل پرس سرشانه، تقویت می‌کند و پله‌ی قبل از شنای بالانس است.",
+          "mistakes": [
+            "پایین آمدن لگن و تبدیل شدن به شنای معمولی",
+            "باز شدن آرنج‌ها به طرفین",
+            "پایین آمدن با سرعت و برخورد سر با زمین"
+          ],
+          "tips": [
+            "هر چه پاها به دست‌ها نزدیک‌تر باشد، حرکت سخت‌تر می‌شود",
+            "سر، جلوتر از دست‌ها پایین برود تا یک مثلث بسازد",
+            "اگر هنوز نمی‌توانید، فقط در حالت پایک بمانید"
+          ]
+        },
+        "en": {
+          "good": "Builds the shoulders without weights, like an overhead press, and is the step before handstand push-ups.",
+          "mistakes": [
+            "Hips dropping so it turns into a normal push-up",
+            "Elbows flaring out",
+            "Dropping fast and bumping the head"
+          ],
+          "tips": [
+            "The closer your feet are to your hands, the harder it gets",
+            "Lower the head in front of the hands to form a triangle",
+            "If you cannot do it yet, just hold the pike position"
+          ]
+        }
+      },
+      "easier": [
+        "Pushups"
+      ],
+      "harder": [
+        "Handstand_Push-Ups"
+      ],
+      "frames": [
+        "pike-push-up-0.svg",
+        "pike-push-up-1.svg"
+      ]
+    }
+  ]
+}

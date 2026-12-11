@@ -68,7 +68,7 @@ const custom = z.object({
   timed: z.boolean(),
   perSide: z.boolean(),
   level,
-  equipment: z.array(z.enum(['dumbbell', 'kettlebell', 'band', 'pullupBar', 'bench'])),
+  equipment: z.array(z.enum(['dumbbell', 'kettlebell', 'band', 'pullupBar', 'bench', 'gym'])),
   primary: muscles,
   secondary: muscles,
   frames: z.array(z.string().regex(/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/)).max(2),

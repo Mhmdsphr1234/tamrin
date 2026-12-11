@@ -60,4 +60,15 @@ describe('exercise library', () => {
     expect(mine.every((e) => e.equipment.length === 0 && e.level !== 'expert')).toBe(true);
     expect(filterLibrary(LIBRARY, { equipment: ['pullupBar'] }).map((e) => e.id)).toContain('Pullups');
   });
+  it('gym moves are tagged "gym", hidden from home users and never offered as a home variation', () => {
+    const gym = filterLibrary(LIBRARY, { equipment: ['gym'] });
+    expect(gym.map((e) => e.id)).toEqual(expect.arrayContaining(['Barbell_Squat', 'Leg_Press', 'Cable_Crossover', 'Wide-Grip_Lat_Pulldown', 'Ab_Roller']));
+    expect(filterLibrary(LIBRARY, { forMe: { level: 'expert', equipment: ['dumbbell', 'kettlebell', 'band', 'pullupBar', 'bench'] } }).some((e) => e.equipment.includes('gym'))).toBe(false);
+    expect(filterLibrary(LIBRARY, { forMe: { level: 'expert', equipment: ['gym'] } }).map((e) => e.id)).toContain('Leg_Press');
+    const byId = new Map(LIBRARY.map((e) => [e.id, e]));
+    for (const e of LIBRARY) {
+      if (e.equipment.includes('gym')) continue;
+      for (const v of [...e.easier, ...e.harder, ...e.similar]) expect(byId.get(v)!.equipment, `${e.id} → ${v}`).not.toContain('gym');
+    }
+  });
 });

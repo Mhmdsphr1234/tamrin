@@ -2,10 +2,11 @@
 """Builds the bundled exercise library from the sources in data/library/.
 
 Inputs (all committed):
-  data/library/source-exercises.json  home-doable subset of yuhonas/free-exercise-db (public domain, Unlicense)
+  data/library/source-exercises.json  selected entries of yuhonas/free-exercise-db (public domain, Unlicense): the home-doable
+                                      subset plus the gym moves used by ready-made programs (tagged "gym")
   data/library/fa/*.txt               Persian name, movement pattern and steps:  id|name|pattern|step~step~step
   data/library/patterns.json          bilingual "good for", common mistakes and tips per movement pattern
-  data/library/overrides.json         equipment, timed/per-side flags, difficulty ranks, missing English steps
+  data/library/overrides.json         equipment, timed/per-side flags, difficulty ranks, missing English steps, gym/dumbbell extras
 
 Outputs (committed, so CI never needs ImageMagick):
   src/data/library.json   compact exercise list used by the app
@@ -49,6 +50,7 @@ if missing:
 LEVEL_RANK = {'beginner': 3, 'intermediate': 6, 'expert': 9}
 STRETCH = {'stretch_legs', 'stretch_hips', 'stretch_upper', 'stretch_back', 'mobility'}
 EQ = {'dumbbell': 'dumbbell', 'kettlebells': 'kettlebell', 'bands': 'band'}
+GYM_EQ = {'barbell', 'cable', 'machine', 'e-z curl bar'}           # gym-only equipment → "gym" (machine, cable, barbell)
 BENCH_RE = re.compile('نیمکت|صندلی|پله|جعبه')
 MAT_RE = re.compile('دراز بکشید|روی زمین بنشینید|چهار دست و پا|زانو بزنید|روی زانوها|روی زمین دراز|حالت شنا|روی ساعدها|پلانک|حالت لانج|روی زمین بگذارید')
 
@@ -106,8 +108,13 @@ for i in sorted(src):
         eq.append('band')
     if i in ov['pullupBar']:
         eq.append('pullupBar')
+    gym = x['equipment'] in GYM_EQ or i in ov.get('gym', [])
+    if gym:
+        eq.append('gym')
+    if i in ov.get('dumbbellExtra', []):
+        eq.append('dumbbell')
     text = ' '.join(steps_fa)
-    if (BENCH_RE.search(text) and i not in ov['noBench']) or i in ov['benchExtra']:
+    if not gym and ((BENCH_RE.search(text) and i not in ov['noBench']) or i in ov['benchExtra']):
         eq.append('bench')
     props = []
     if i in ov['strap']:
@@ -148,7 +155,8 @@ def sim(a, b):
 
 
 for e in lib:
-    peers = [o for o in by_pat[e['p']] if o['id'] != e['id']]
+    # a home move never offers a gym-only variation (the player's Swap must stay doable at home)
+    peers = [o for o in by_pat[e['p']] if o['id'] != e['id'] and ('gym' in e['eq'] or 'gym' not in o['eq'])]
     if e['p'] in STRETCH:
         e['v'] = [[], [], [o['id'] for o in sorted(peers, key=lambda o: -sim(e, o))[:4]]]
         continue

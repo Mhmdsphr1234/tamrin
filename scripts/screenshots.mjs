@@ -126,7 +126,7 @@ async function banner(path, w, h, lang) {
     .ph img{width:100%;display:block} .ph.mid{transform:translateY(-14px) scale(1.06)}
     .logo svg{width:92px;height:92px}
   </style></head><body><div class="wrap">
-    <div class="txt"><div class="logo">${logo}</div><h1>تمرین</h1><p>ورزش در خانه، بدون اینترنت.<br>۳۵۷ حرکت با انیمیشن، برنامه‌ی دلخواه، پخش تمرین.</p>
+    <div class="txt"><div class="logo">${logo}</div><h1>تمرین</h1><p>ورزش در خانه، بدون اینترنت.<br>۳۷۷ حرکت با انیمیشن، برنامه‌ی دلخواه، پخش تمرین.</p>
       <p class="en">Tamrin – home workouts, fully offline</p></div>
     <div class="phones"><div class="ph"><img src="${shots[2]}"></div><div class="ph mid"><img src="${shots[1]}"></div><div class="ph"><img src="${shots[0]}"></div></div>
   </div></body></html>`);

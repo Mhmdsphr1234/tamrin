@@ -1,0 +1,778 @@
+{
+  "format": 1,
+  "id": "all-muscles-bodyweight",
+  "version": 1,
+  "addedIn": "1.2.0",
+  "name": {
+    "fa": "تمرین همه‌ی عضلات با وزن بدن",
+    "en": "Train every muscle with your bodyweight"
+  },
+  "style": {
+    "fa": "وزن بدن · کالیستنیکس · ۴ گروه عضلانی",
+    "en": "Bodyweight · calisthenics · 4 muscle groups"
+  },
+  "description": {
+    "fa": "۳۶ حرکت در چهار گروه – شکم، پا، سینه و بازو، پشت – برای این‌که هیچ عضله‌ای از قلم نیفتد. بیشتر حرکات با وزن بدن انجام می‌شوند؛ برای پشت و بازو یک میله‌ی بارفیکس (یا یک میز محکم برای بارفیکس معکوس)، یک صندلی و یک دمبل یا بطری آب کافی است.\n\nپست فقط نام و تصویر حرکات را دارد و هیچ عددی نگفته است؛ برای همین همه‌ی ست‌ها، تکرارها و زمان‌ها «پیشنهادی» هارک برای سطح مبتدی تا متوسط هستند. هر گروه را یک جلسه در نظر بگیرید و هفته‌ای ۳ تا ۴ جلسه تمرین کنید، یا از هر گروه ۴ تا ۵ حرکت انتخاب کنید و یک جلسه‌ی تمام‌بدن بسازید.",
+    "en": "36 moves in four groups – abs, legs, chest and arms, back – so no muscle is left out. Most are bodyweight moves; for back and arms a pull-up bar (or a sturdy table for inverted rows), a chair and a dumbbell or water bottle are enough.\n\nThe post only names and pictures the moves and gives no numbers, so every set, rep and time is Hark’s “suggested” value for beginner to intermediate level. Treat each group as one session and train 3–4 sessions a week, or pick 4–5 moves from each group for one full-body session."
+  },
+  "level": "beginner",
+  "equipment": [
+    "pullupBar",
+    "bench",
+    "dumbbell"
+  ],
+  "location": [
+    "home"
+  ],
+  "durationMin": 35,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "چطور تمام عضلات را تمرین بدهیم",
+    "author": "@Glowupboys.ir",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "کاروسل اینستاگرام (کاربر آن را به شکل PDF فرستاده است). از منبع: نام، ترتیب و تصویر حرکات هر گروه. این پست ستون «در خانه / در باشگاه» ندارد و همه‌ی حرکات خانگی‌اند، پس برنامه فقط نسخه‌ی خانه دارد. همه‌ی ست‌ها، تکرارها، زمان‌ها و استراحت‌ها پیشنهاد هارک است. نامشخص: «جلو پا خوابیده» (عنوانش همسترینگ را نشان می‌دهد ولی تصویر شبیه جمع کردن زانوها در حالت خوابیده است) و «بارفیکس پایک» در گروه پشت (تصویرش شنای پایک است)؛ هر دو طبق تصویر انتخاب شده‌اند. تصاویر حرکات از free-exercise-db یا طراحی هارک است.",
+      "en": "Instagram carousel (sent by the user as a PDF). From the source: the names, order and pictures of the moves in each group. This post has no home/gym columns – all moves are home moves, so the program has home workouts only. Every set, rep, time and rest is suggested by Hark. Unclear: “lying leg” move (its label points to the hamstrings but the picture looks like a lying knee tuck) and “pike pull-up” in the back group (the picture shows a pike push-up); both follow the picture. Exercise images come from free-exercise-db or are drawn by Hark."
+    }
+  },
+  "workouts": [
+    {
+      "id": "abs",
+      "name": {
+        "fa": "شکم",
+        "en": "Abs"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Crunches",
+          "sets": 3,
+          "reps": 15,
+          "rest": 30,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Reverse_Crunch",
+          "sets": 3,
+          "reps": 12,
+          "rest": 30,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 3,
+          "reps": 12,
+          "rest": 30,
+          "note": {
+            "fa": "روی زمین",
+            "en": "On the floor"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Air_Bike",
+          "sets": 3,
+          "reps": 12,
+          "rest": 30,
+          "note": {
+            "fa": "برای هر سمت",
+            "en": "each side"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flutter_Kicks",
+          "sets": 3,
+          "reps": 20,
+          "rest": 30,
+          "note": {
+            "fa": "کیک زدن تناوبی",
+            "en": "Alternating kicks"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Jackknife_Sit-Up",
+          "sets": 3,
+          "reps": 10,
+          "rest": 30,
+          "note": {
+            "fa": "V شکم",
+            "en": "V-up"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Russian_Twist",
+          "sets": 3,
+          "reps": 12,
+          "rest": 30,
+          "note": {
+            "fa": "برای هر سمت؛ با وزنه‌ی سبک یا بدون وزنه",
+            "en": "each side; with a light weight or none"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 30,
+          "rest": 30,
+          "suggested": [
+            "sets",
+            "seconds",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Mountain_Climbers",
+          "sets": 3,
+          "seconds": 30,
+          "rest": 30,
+          "suggested": [
+            "sets",
+            "seconds",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legs",
+      "name": {
+        "fa": "پا",
+        "en": "Legs"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Bodyweight_Squat",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bodyweight_Walking_Lunge",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Split_Squat_with_Dumbbells",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات بلغاری؛ پای عقب روی صندلی یا جعبه، بدون وزنه هم می‌شود",
+            "en": "Bulgarian split squat, rear foot on a chair or box; fine without weights"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Stiff-Legged_Dumbbell_Deadlift",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "در پست بدون وزنه است؛ با وزن بدن یا دمبل سبک",
+            "en": "Shown without weights; bodyweight or a light dumbbell"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "بالا بردن پا برای خم‌کننده‌های لگن؛ روی زمین",
+            "en": "Leg raise for the hip flexors, on the floor"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Step_Ups",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "استپ آپ روی جعبه یا پله؛ بدون وزنه هم می‌شود",
+            "en": "Step-up on a box or step; fine without weights"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Dumbbell_Calf_Raise",
+          "sets": 3,
+          "reps": 15,
+          "rest": 45,
+          "note": {
+            "fa": "بالا بردن پاشنه؛ در پست با وزن بدن",
+            "en": "Calf raise; bodyweight in the post"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Leg_Pull-In",
+          "sets": 3,
+          "reps": 12,
+          "rest": 45,
+          "note": {
+            "fa": "«جلو پا خوابیده» – طبق تصویر؛ عنوان پست همسترینگ را نشان می‌دهد",
+            "en": "“Lying leg” move – follows the picture; the post’s label points to the hamstrings"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Butt_Lift_Bridge",
+          "sets": 3,
+          "reps": 15,
+          "rest": 45,
+          "note": {
+            "fa": "پل باسن",
+            "en": "Glute bridge"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chest-arms",
+      "name": {
+        "fa": "سینه و بازو",
+        "en": "Chest and arms"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Pushups",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dips_-_Triceps_Version",
+          "sets": 3,
+          "reps": 10,
+          "rest": 90,
+          "note": {
+            "fa": "میله‌ی پارالل یا دو صندلی محکم",
+            "en": "Parallel bars or two sturdy chairs"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Incline_Push-Up",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "دست‌ها روی جعبه یا صندلی",
+            "en": "Hands on a box or chair"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Chin-Up",
+          "sets": 3,
+          "reps": 6,
+          "rest": 90,
+          "note": {
+            "fa": "بارفیکس برای جلو بازو",
+            "en": "Pull-up for the biceps"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "One-Arm_Dumbbell_Row",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "پارویی",
+            "en": "Row"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:pike-push-up",
+          "sets": 3,
+          "reps": 8,
+          "rest": 75,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Ups_-_Close_Triceps_Position",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "شنا الماسی: شست و اشاره‌ی دو دست به هم بچسبند",
+            "en": "Diamond push-up: thumbs and index fingers touching"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Bicep_Curl",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "با دمبل یا بطری آب",
+            "en": "With dumbbells or water bottles"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Ups_-_Close_Triceps_Position",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "شنا دست جمع: دست‌ها کمی نزدیک‌تر از عرض شانه",
+            "en": "Close-grip push-up: hands a little narrower than the shoulders"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": {
+        "fa": "پشت",
+        "en": "Back"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Pullups",
+          "sets": 3,
+          "reps": 6,
+          "rest": 90,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Pullups",
+          "sets": 3,
+          "reps": 6,
+          "rest": 90,
+          "note": {
+            "fa": "بارفیکس دست جمع: دست‌ها نزدیک هم",
+            "en": "Close-grip pull-up: hands close together"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Inverted_Row",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "بارفیکس معکوس؛ زیر میله‌ی پایین یا میز محکم",
+            "en": "Inverted row under a low bar or a sturdy table"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Inverted_Row",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "بارفیکس استرالیایی؛ زانوها را خم کنید تا آسان‌تر شود",
+            "en": "Australian pull-up; bend the knees to make it easier"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Superman",
+          "sets": 3,
+          "reps": 12,
+          "rest": 45,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:reverse-snow-angel",
+          "sets": 3,
+          "reps": 10,
+          "rest": 45,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:bird-dog",
+          "sets": 3,
+          "reps": 10,
+          "rest": 45,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Scapular_Pull-Up",
+          "sets": 3,
+          "reps": 10,
+          "rest": 60,
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:pike-push-up",
+          "sets": 3,
+          "reps": 8,
+          "rest": 75,
+          "note": {
+            "fa": "در پست «بارفیکس پایک» نام دارد؛ تصویرش شنای پایک است",
+            "en": "Called “pike pull-up” in the post; the picture shows a pike push-up"
+          },
+          "suggested": [
+            "sets",
+            "reps",
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "pike-push-up",
+      "name": {
+        "fa": "شنا پایک (هفت)",
+        "en": "Pike push-up"
+      },
+      "steps": {
+        "fa": [
+          "از حالت شنا، لگن را بالا ببرید تا بدن شکل «هفت» وارونه بگیرد؛ پاها تا جای ممکن صاف.",
+          "دست‌ها کمی بازتر از شانه، سر بین دو دست.",
+          "آرنج‌ها را خم کنید و سر را به سمت زمین، کمی جلوتر از دست‌ها، پایین ببرید.",
+          "زمین را هل بدهید و به حالت اول برگردید."
+        ],
+        "en": [
+          "From a push-up position, lift your hips high so your body makes an upside-down V; legs as straight as you can.",
+          "Hands a little wider than shoulders, head between the arms.",
+          "Bend the elbows and lower your head toward the floor, slightly in front of your hands.",
+          "Push the floor away back to the start."
+        ]
+      },
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "triceps",
+        "traps",
+        "chest",
+        "abdominals"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "سرشانه‌ها را بدون وزنه، مثل پرس سرشانه، تقویت می‌کند و پله‌ی قبل از شنای بالانس است.",
+          "mistakes": [
+            "پایین آمدن لگن و تبدیل شدن به شنای معمولی",
+            "باز شدن آرنج‌ها به طرفین",
+            "پایین آمدن با سرعت و برخورد سر با زمین"
+          ],
+          "tips": [
+            "هر چه پاها به دست‌ها نزدیک‌تر باشد، حرکت سخت‌تر می‌شود",
+            "سر، جلوتر از دست‌ها پایین برود تا یک مثلث بسازد",
+            "اگر هنوز نمی‌توانید، فقط در حالت پایک بمانید"
+          ]
+        },
+        "en": {
+          "good": "Builds the shoulders without weights, like an overhead press, and is the step before handstand push-ups.",
+          "mistakes": [
+            "Hips dropping so it turns into a normal push-up",
+            "Elbows flaring out",
+            "Dropping fast and bumping the head"
+          ],
+          "tips": [
+            "The closer your feet are to your hands, the harder it gets",
+            "Lower the head in front of the hands to form a triangle",
+            "If you cannot do it yet, just hold the pike position"
+          ]
+        }
+      },
+      "easier": [
+        "Pushups"
+      ],
+      "harder": [
+        "Handstand_Push-Ups"
+      ],
+      "frames": [
+        "pike-push-up-0.svg",
+        "pike-push-up-1.svg"
+      ]
+    },
+    {
+      "id": "reverse-snow-angel",
+      "name": {
+        "fa": "آنجل برفی معکوس",
+        "en": "Reverse snow angel"
+      },
+      "steps": {
+        "fa": [
+          "روی شکم دراز بکشید، پیشانی کمی بالاتر از زمین و دست‌ها کنار بدن، کف دست رو به پایین.",
+          "سینه و دست‌ها را کمی از زمین بلند کنید.",
+          "دست‌ها را صاف و بالای زمین، در یک نیم‌دایره تا بالای سر ببرید.",
+          "به همان مسیر به کنار بدن برگردید؛ دست‌ها زمین را لمس نکنند."
+        ],
+        "en": [
+          "Lie face down, forehead just off the floor, arms by your sides, palms down.",
+          "Lift the chest and arms slightly off the floor.",
+          "Sweep the straight arms in a half circle above the floor until they are overhead.",
+          "Sweep back to your sides the same way without touching the floor."
+        ]
+      },
+      "frames": [
+        "reverse-snow-angel-0.svg",
+        "reverse-snow-angel-1.svg"
+      ],
+      "primary": [
+        "middle back"
+      ],
+      "secondary": [
+        "shoulders",
+        "lower back",
+        "traps"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "عضلات بین کتف و پشت شانه را بدون وسیله تقویت می‌کند و برای اصلاح قوز و شانه‌های جلوآمده مفید است.",
+          "mistakes": [
+            "بالا بردن زیاد سر و فشار به گردن",
+            "خم شدن آرنج‌ها",
+            "حرکت سریع و بدون کنترل"
+          ],
+          "tips": [
+            "کتف‌ها را در تمام حرکت به هم و پایین نزدیک نگه دارید",
+            "آهسته حرکت کنید؛ هر رفت و برگشت ۳ تا ۴ ثانیه",
+            "نگاه رو به زمین باشد"
+          ]
+        },
+        "en": {
+          "good": "Strengthens the muscles between the shoulder blades and the rear shoulders without equipment – good against a rounded posture.",
+          "mistakes": [
+            "Lifting the head high and straining the neck",
+            "Bending the elbows",
+            "Moving fast without control"
+          ],
+          "tips": [
+            "Keep the shoulder blades squeezed and down the whole time",
+            "Go slowly – 3–4 seconds each way",
+            "Look at the floor"
+          ]
+        }
+      },
+      "easier": [
+        "Superman"
+      ],
+      "harder": [
+        "Inverted_Row"
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "name": {
+        "fa": "حرکت پرنده‌سگ (برد داگ)",
+        "en": "Bird dog"
+      },
+      "steps": {
+        "fa": [
+          "چهار دست و پا شوید: دست‌ها زیر شانه، زانوها زیر لگن، کمر صاف.",
+          "هم‌زمان یک دست را صاف به جلو و پای مخالف را صاف به عقب ببرید.",
+          "دو ثانیه نگه دارید؛ لگن نچرخد و کمر گود نشود.",
+          "برگردید و با دست و پای دیگر تکرار کنید."
+        ],
+        "en": [
+          "Get on all fours: hands under shoulders, knees under hips, back flat.",
+          "Reach one arm straight forward and the opposite leg straight back at the same time.",
+          "Hold for two seconds without rotating the hips or arching the back.",
+          "Return and repeat with the other arm and leg."
+        ]
+      },
+      "frames": [
+        "bird-dog-0.svg",
+        "bird-dog-1.svg"
+      ],
+      "primary": [
+        "lower back"
+      ],
+      "secondary": [
+        "abdominals",
+        "glutes",
+        "shoulders"
+      ],
+      "level": "beginner",
+      "perSide": true,
+      "about": {
+        "fa": {
+          "good": "ثبات ستون فقرات و هماهنگی را بالا می‌برد و کمر را بدون فشار تقویت می‌کند؛ برای کمردرد و گرم کردن عالی است.",
+          "mistakes": [
+            "گود شدن کمر وقتی پا بالا می‌رود",
+            "چرخیدن لگن به یک طرف",
+            "بالا بردن پا بیش از حد"
+          ],
+          "tips": [
+            "تصور کنید یک لیوان آب روی کمرتان است",
+            "دست و پا را به دور (نه بالا) بکشید",
+            "آهسته و با کنترل انجام دهید"
+          ]
+        },
+        "en": {
+          "good": "Improves spine stability and coordination and strengthens the lower back without load – great for back pain and warm-ups.",
+          "mistakes": [
+            "Arching the back as the leg rises",
+            "Hips rotating to one side",
+            "Lifting the leg too high"
+          ],
+          "tips": [
+            "Imagine a glass of water on your back",
+            "Reach long (not high) with the arm and leg",
+            "Move slowly and with control"
+          ]
+        }
+      },
+      "easier": [
+        "Superman"
+      ],
+      "harder": [
+        "Plank"
+      ]
+    }
+  ]
+}

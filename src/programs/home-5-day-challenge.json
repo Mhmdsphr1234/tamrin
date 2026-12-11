@@ -1,0 +1,540 @@
+{
+  "format": 1,
+  "id": "home-5-day-challenge",
+  "version": 1,
+  "addedIn": "1.2.0",
+  "name": {
+    "fa": "چالش ۵ روزه‌ی تمرین در خانه",
+    "en": "5-day home workout challenge"
+  },
+  "style": {
+    "fa": "تقسیمی ۵ روزه · خانگی",
+    "en": "5-day split · home"
+  },
+  "description": {
+    "fa": "«باشگاه نمی‌روی؟ اصلاً مهم نیست!» – یک چالش پنج روز در هفته که هر روز یک گروه عضلانی را در خانه تمرین می‌دهد: سینه، زیربغل، سرشانه، پشت‌بازو و جلوبازو، و پا. سینه، زیربغل و پا با وزن بدن انجام می‌شوند؛ برای سرشانه و بازو یک جفت دمبل سبک (یا بطری آب) لازم است و برای شنای سرازیر یک صندلی یا پله.\n\nست و تکرار حرکات از پست است؛ وقتی بازه گفته شده (مثلاً ۱۲ تا ۱۵)، عدد کمتر هدف است و بازه در یادداشت حرکت آمده. زمان استراحت گفته نشده و «پیشنهادی» است.",
+    "en": "“Not going to the gym? Doesn’t matter at all!” – a five-days-a-week challenge that trains one muscle group per day at home: chest, lats, shoulders, triceps and biceps, and legs. Chest, lats and legs are bodyweight; shoulders and arms need a pair of light dumbbells (or water bottles), and decline push-ups need a chair or step.\n\nSets and reps are from the post; where it gives a range (e.g. 12–15) the lower number is the target and the range is shown in the exercise note. Rest times are not stated and are “suggested”."
+  },
+  "level": "beginner",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "location": [
+    "home"
+  ],
+  "daysPerWeek": 5,
+  "durationMin": 35,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "باشگاه نمیری؟ اصلاً مهم نیست! – چالش تمرین در خانه پنج روز در هفته",
+    "author": "@fit_iran",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "کاروسل اینستاگرام «پیج بدنسازی فیت ایران» (کاربر آن را به شکل PDF فرستاده است). از منبع: ۵ برنامه‌ی روزانه با ست و تکرار. این پست فقط برای خانه است و ستون باشگاه ندارد. گفته نشده و پیشنهاد هارک است: زمان استراحت‌ها، روزهای هفته و تعداد ست «پله نشینی» (پست فقط «۱۵-۱۶ برای هر پا» نوشته). نامشخص: در «فلای سینه روی زمین» و «پرس سرشانه نشسته» وزنه‌ای در تصویر دیده نمی‌شود؛ «شنا معکوس» در تصویر همان دیپ روی زمین است؛ «شنا نزدیک دست» به شکل «۱۰ - ۱۰» چاپ شده (۱۰ تکرار). تصاویر حرکات از free-exercise-db یا طراحی هارک است.",
+      "en": "Instagram carousel by “Fit Iran” (sent by the user as a PDF). From the source: 5 daily workouts with sets and reps. This post is for home only and has no gym column. Not stated, suggested by Hark: rest times, training days and the number of step-up sets (the post only says “15-16 per leg”). Unclear: no weights are visible in “floor chest fly” and “seated shoulder press”; “reverse push-up” is pictured as a floor dip; “close-hand push-up” is printed “10 - 10” (10 reps). Exercise images come from free-exercise-db or are drawn by Hark."
+    }
+  },
+  "workouts": [
+    {
+      "id": "chest",
+      "name": {
+        "fa": "روز ۱ · سینه",
+        "en": "Day 1 · Chest"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Pushups",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Up_Wide",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Decline_Push-Up",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "شنا شیب‌دار: پاها روی صندلی یا پله",
+            "en": "Feet on a chair or step"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Ups_-_Close_Triceps_Position",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "note": {
+            "fa": "فشار دست جمع",
+            "en": "Close-grip push-up"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Flyes",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "روی زمین؛ در تصویر وزنه دیده نمی‌شود – با دمبل سبک یا بطری آب",
+            "en": "On the floor; no weight is visible in the picture – use light dumbbells or water bottles"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": {
+        "fa": "روز ۲ · زیربغل",
+        "en": "Day 2 · Lats"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Inverted_Row",
+          "sets": 4,
+          "reps": 8,
+          "repsMax": 12,
+          "rest": 60,
+          "note": {
+            "fa": "بارفیکس زیر میز",
+            "en": "Under-the-table pull-up"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Superman",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "قایقی سوپرمن: بالای حرکت آرنج‌ها را مثل پارو زدن عقب بکشید و دوباره دست‌ها را جلو ببرید",
+            "en": "Superman row: at the top pull the elbows back like rowing, then reach forward again"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:plank-reach",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:floor-dip",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "در پست «شنا معکوس» نام دارد؛ تصویرش همین حرکت است",
+            "en": "Called “reverse push-up” in the post; the picture shows this move"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dead_Bug",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 45,
+          "note": {
+            "fa": "برای هر سمت",
+            "en": "each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shoulders",
+      "name": {
+        "fa": "روز ۳ · سرشانه",
+        "en": "Day 3 · Shoulders"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Dumbbell_Shoulder_Press",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "نشسته روی زمین؛ در تصویر وزنه واضح نیست – دمبل سبک یا بطری",
+            "en": "Seated on the floor; weights unclear in the picture – light dumbbells or bottles"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Side_Lateral_Raise",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Reverse_Flyes",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "نشر خم معکوس",
+            "en": "Bent-over reverse fly"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Arnold_Dumbbell_Press",
+          "sets": 4,
+          "reps": 10,
+          "repsMax": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Shrug",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 45,
+          "note": {
+            "fa": "شراگ سرشانه",
+            "en": "Shoulder shrug"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arms",
+      "name": {
+        "fa": "روز ۴ · پشت‌بازو و جلوبازو",
+        "en": "Day 4 · Triceps and biceps"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "custom:floor-dip",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Dumbbell_Triceps_Extension",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "پشت بازو بالای سر؛ با یک دمبل یا بطری در دو دست",
+            "en": "Overhead extension with one dumbbell or bottle in both hands"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Push-Ups_-_Close_Triceps_Position",
+          "sets": 4,
+          "reps": 10,
+          "rest": 60,
+          "note": {
+            "fa": "شنا نزدیک دست؛ در پست «۱۰ - ۱۰» چاپ شده",
+            "en": "Close-hand push-up; printed “10 - 10” in the post"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Alternate_Bicep_Curl",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Hammer_Curls",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legs",
+      "name": {
+        "fa": "روز ۵ · پا",
+        "en": "Day 5 · Legs"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Bodyweight_Squat",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 20,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bodyweight_Walking_Lunge",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "لانج؛ برای هر سمت",
+            "en": "Lunge, each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Freehand_Jump_Squat",
+          "sets": 4,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Step_Ups",
+          "sets": 4,
+          "reps": 15,
+          "repsMax": 16,
+          "rest": 60,
+          "note": {
+            "fa": "پله نشینی؛ برای هر سمت؛ بدون وزنه هم می‌شود. تعداد ست در پست نیامده",
+            "en": "Step-up, each side; fine without weights. The post gives no set count"
+          },
+          "suggested": [
+            "sets",
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Dumbbell_Calf_Raise",
+          "sets": 4,
+          "reps": 20,
+          "repsMax": 25,
+          "rest": 45,
+          "note": {
+            "fa": "ساق پا با وزن بدن، یک دست روی دیوار",
+            "en": "Bodyweight calf raise, one hand on the wall"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "plank-reach",
+      "name": {
+        "fa": "پلانک با کشش دست",
+        "en": "Plank with arm reach"
+      },
+      "steps": {
+        "fa": [
+          "در حالت شنا (پلانک روی دست‌ها) قرار بگیرید؛ بدن از سر تا پاشنه صاف.",
+          "پاها را کمی باز کنید تا تعادل بیشتری داشته باشید.",
+          "یک دست را صاف به جلو دراز کنید و یک لحظه نگه دارید؛ لگن نچرخد.",
+          "دست را برگردانید و با دست دیگر تکرار کنید."
+        ],
+        "en": [
+          "Get into a high plank (push-up position), body straight from head to heels.",
+          "Spread the feet a little for balance.",
+          "Reach one arm straight forward and hold for a moment without rotating the hips.",
+          "Put it back and repeat with the other arm."
+        ]
+      },
+      "frames": [
+        "plank-reach-0.svg",
+        "plank-reach-1.svg"
+      ],
+      "primary": [
+        "abdominals"
+      ],
+      "secondary": [
+        "shoulders",
+        "lats",
+        "lower back"
+      ],
+      "level": "beginner",
+      "perSide": true,
+      "about": {
+        "fa": {
+          "good": "شکم، سرشانه و عضلات ثبات‌دهنده‌ی تنه را با هم کار می‌دهد و تعادل روی یک دست را تمرین می‌کند.",
+          "mistakes": [
+            "چرخیدن لگن هنگام بلند کردن دست",
+            "افتادن یا بالا رفتن باسن",
+            "نگه داشتن نفس"
+          ],
+          "tips": [
+            "هر چه پاها بازتر، حرکت آسان‌تر",
+            "شکم و باسن را سفت نگه دارید",
+            "برای آسان‌تر شدن روی زانو انجام دهید"
+          ]
+        },
+        "en": {
+          "good": "Works the abs, shoulders and trunk stabilisers together and trains balance on one arm.",
+          "mistakes": [
+            "Rotating the hips as the arm lifts",
+            "Hips sagging or piking up",
+            "Holding the breath"
+          ],
+          "tips": [
+            "The wider the feet, the easier it is",
+            "Keep the abs and glutes tight",
+            "Do it on your knees to make it easier"
+          ]
+        }
+      },
+      "easier": [
+        "Plank"
+      ],
+      "harder": [
+        "Alternating_Renegade_Row"
+      ]
+    },
+    {
+      "id": "floor-dip",
+      "name": {
+        "fa": "دیپ پشت بازو روی زمین",
+        "en": "Floor triceps dip"
+      },
+      "steps": {
+        "fa": [
+          "روی زمین بنشینید، پاها صاف جلو و کف دست‌ها کمی پشت باسن، انگشت‌ها رو به پاها.",
+          "با صاف کردن آرنج‌ها باسن را کمی از زمین بلند کنید.",
+          "آرنج‌ها را به عقب خم کنید و بدن را پایین ببرید تا باسن نزدیک زمین شود.",
+          "با فشار کف دست‌ها و صاف کردن آرنج‌ها بالا برگردید."
+        ],
+        "en": [
+          "Sit on the floor with legs straight, palms just behind your hips, fingers toward your feet.",
+          "Straighten the elbows to lift your hips slightly off the floor.",
+          "Bend the elbows straight back and lower until the hips almost touch the floor.",
+          "Press through the palms and straighten the elbows to come back up."
+        ]
+      },
+      "frames": [
+        "floor-dip-0.svg",
+        "floor-dip-1.svg"
+      ],
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "shoulders",
+        "chest"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "پشت بازو را بدون هیچ وسیله‌ای تقویت می‌کند و نسخه‌ی آسان‌ترِ دیپ روی صندلی است.",
+          "mistakes": [
+            "باز شدن آرنج‌ها به طرفین",
+            "بالا افتادن شانه‌ها به سمت گوش",
+            "حرکت دادن بدن با پا به‌جای دست"
+          ],
+          "tips": [
+            "آرنج‌ها مستقیم رو به عقب خم شوند",
+            "سینه باز و شانه‌ها پایین",
+            "برای آسان‌تر شدن زانوها را خم کنید"
+          ]
+        },
+        "en": {
+          "good": "Strengthens the triceps with no equipment at all – an easier version of the chair dip.",
+          "mistakes": [
+            "Elbows flaring out to the sides",
+            "Shoulders creeping up to the ears",
+            "Moving with the legs instead of the arms"
+          ],
+          "tips": [
+            "Bend the elbows straight back",
+            "Chest open, shoulders down",
+            "Bend the knees to make it easier"
+          ]
+        }
+      },
+      "easier": [
+        "Push-Ups_-_Close_Triceps_Position"
+      ],
+      "harder": [
+        "Bench_Dips"
+      ]
+    }
+  ]
+}

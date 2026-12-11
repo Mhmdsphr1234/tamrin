@@ -5,6 +5,7 @@ import { z } from 'zod';
 import { LIBRARY_BY_ID } from './library';
 import type { Equipment, Exercise, I18nText, Level, Muscle, Program, ProgramItem } from './types';
 import { EQUIPMENT, MUSCLES } from './types';
+import { translate } from './i18n';
 
 const text = z
   .object({ fa: z.string().min(1).optional(), en: z.string().min(1).optional() })
@@ -14,6 +15,8 @@ const level = z.enum(['beginner', 'intermediate', 'expert']);
 const muscle = z.enum(MUSCLES as [Muscle, ...Muscle[]]);
 const equipment = z.enum(EQUIPMENT as [Equipment, ...Equipment[]]);
 const suggestedKey = z.enum(['sets', 'reps', 'seconds', 'rest']);
+/** where a program / workout is done: at home, or at a gym (machines, cables, barbells) */
+const location = z.enum(['home', 'gym']);
 const aboutText = z
   .object({ good: z.string().min(1), mistakes: z.array(z.string().min(1)).default([]), tips: z.array(z.string().min(1)).default([]) })
   .strict();
@@ -24,7 +27,10 @@ export const harkItemSchema = z
     exercise: z.string().min(1),
     sets: z.number().int().min(1).max(20),
     reps: z.number().int().min(1).max(500).optional(),
+    /** upper end of a range stated by the source ("12–15 reps"); reps is the lower end and the player's target */
+    repsMax: z.number().int().min(2).max(500).optional(),
     seconds: z.number().int().min(5).max(3600).optional(),
+    secondsMax: z.number().int().min(6).max(3600).optional(),
     rest: z.number().int().min(0).max(600),
     restAfter: z.number().int().min(0).max(900).optional(),
     note: text.optional(),
@@ -32,7 +38,9 @@ export const harkItemSchema = z
     suggested: z.array(suggestedKey).default([])
   })
   .strict()
-  .refine((i) => (i.reps === undefined) !== (i.seconds === undefined), 'give exactly one of reps or seconds');
+  .refine((i) => (i.reps === undefined) !== (i.seconds === undefined), 'give exactly one of reps or seconds')
+  .refine((i) => i.repsMax === undefined || (i.reps !== undefined && i.repsMax > i.reps), 'repsMax needs reps and must be larger')
+  .refine((i) => i.secondsMax === undefined || (i.seconds !== undefined && i.secondsMax > i.seconds), 'secondsMax needs seconds and must be larger');
 
 export const harkCustomExerciseSchema = z
   .object({
@@ -68,6 +76,8 @@ export const harkProgramSchema = z
     description: text,
     level,
     equipment: z.array(equipment).default([]),
+    /** where it is done; ["home", "gym"] = it has home and gym workouts (shown as "Home + Gym") */
+    location: z.array(location).min(1).default(['home']),
     daysPerWeek: z.number().int().min(1).max(7).optional(),
     durationMin: z.number().int().min(1).max(240).optional(),
     warmup: z.boolean().default(true),
@@ -90,6 +100,8 @@ export const harkProgramSchema = z
             name: text,
             /** suggested weekdays, 0 = Saturday … 6 = Friday */
             days: z.array(z.number().int().min(0).max(6)).default([]),
+            /** set when the program mixes home and gym workouts */
+            location: location.optional(),
             items: z.array(harkItemSchema).min(1)
           })
           .strict()
@@ -189,7 +201,16 @@ function refToId(programId: string, ref: string): string {
 export const HARK_PROGRAMS: LoadedHarkProgram[] = loadAll();
 export const HARK_EXERCISES = new Map(HARK_PROGRAMS.flatMap((p) => p.exercises).map((e) => [e.id, e]));
 
+/** "12–15 reps" / "۳۰ تا ۴۵ ثانیه" for an item with a range, else "" */
+export function rangeText(it: { reps?: number; repsMax?: number; seconds?: number; secondsMax?: number }, lang: 'fa' | 'en'): string {
+  if (it.reps !== undefined && it.repsMax !== undefined) return translate(lang, 'range_reps', { a: it.reps, b: it.repsMax });
+  if (it.seconds !== undefined && it.secondsMax !== undefined) return translate(lang, 'range_seconds', { a: it.seconds, b: it.secondsMax });
+  return '';
+}
+
 export function harkItemToProgramItem(programId: string, it: HarkProgram['workouts'][number]['items'][number], lang: 'fa' | 'en' = 'fa'): ProgramItem {
+  // a user's program keeps one target number (the lower end); the stated range travels in the note
+  const note = [rangeText(it, lang), (lang === 'fa' ? it.note?.fa || it.note?.en : it.note?.en || it.note?.fa) || ''].filter(Boolean).join(' · ');
   return {
     exerciseId: refToId(programId, it.exercise),
     sets: it.sets,
@@ -198,7 +219,7 @@ export function harkItemToProgramItem(programId: string, it: HarkProgram['workou
     seconds: it.seconds,
     rest: it.rest,
     restAfter: it.restAfter,
-    note: (lang === 'fa' ? it.note?.fa || it.note?.en : it.note?.en || it.note?.fa) || undefined,
+    note: note || undefined,
     suggested: it.suggested
   };
 }

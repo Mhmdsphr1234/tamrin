@@ -1,0 +1,647 @@
+{
+  "format": 1,
+  "id": "dumbbell-fat-loss-5-day",
+  "version": 1,
+  "addedIn": "1.2.0",
+  "name": {
+    "fa": "ساخت بدن با دمبل – ۵ روز چربی‌سوزی",
+    "en": "Dumbbell body build – 5-day fat loss"
+  },
+  "style": {
+    "fa": "تمام‌بدن و هوازی · دمبل",
+    "en": "Full body and cardio · dumbbells"
+  },
+  "description": {
+    "fa": "برنامه‌ی پنج روزه‌ی «برای ساخت این بدن»: هر روز چند حرکت قدرتی با دمبل و یک حرکت هوازیِ درجا برای چربی‌سوزی. روز اول تمام‌بدن + هوازی، دوم پا و باسن + هوازی، سوم بالاتنه + هوازی، چهارم چربی‌سوزی کل بدن و پنجم تمام‌بدن + شکم. فقط یک جفت دمبل و یک نیمکت (یا صندلی محکم) لازم است و همه‌چیز در خانه انجام می‌شود.\n\nست، تکرار و زمان حرکات از پست است؛ زمان استراحت گفته نشده و «پیشنهادی» است. پست یک صفحه‌ی رژیم چربی‌سوزی هم دارد که در این برنامه نیامده است.",
+    "en": "The five-day plan “to build this body”: a few dumbbell strength moves each day plus one cardio move in place for fat loss. Day 1 full body + cardio, day 2 legs and glutes + cardio, day 3 upper body + cardio, day 4 full-body fat burn and day 5 full body + abs. All you need is a pair of dumbbells and a bench (or sturdy chair), all at home.\n\nSets, reps and times are from the post; rest times are not stated and are “suggested”. The post also has a fat-loss diet page, which is not part of this program."
+  },
+  "level": "beginner",
+  "equipment": [
+    "dumbbell",
+    "bench"
+  ],
+  "location": [
+    "home"
+  ],
+  "daysPerWeek": 5,
+  "durationMin": 35,
+  "warmup": true,
+  "cooldown": true,
+  "source": {
+    "type": "instagram",
+    "title": "برای ساخت این بدن",
+    "author": "آقای بدنساز",
+    "retrievedAt": "2026-12-11",
+    "notes": {
+      "fa": "کاروسل اینستاگرام «آقای بدنساز» (کاربر آن را به شکل PDF فرستاده است؛ در تصاویر شناسه‌ی اینستاگرام دیده نمی‌شود). از منبع: ۵ روز تمرین با ست، تکرار و زمان. این پست فقط برای خانه با دمبل است و ستون باشگاه ندارد. گفته نشده و پیشنهاد هارک است: زمان استراحت‌ها و روزهای هفته. حرکات هوازی درجا (درجا زدن سریع، بالا آوردن زانو، های‌نی) با یک حرکت طراحی‌شده و یادداشت جدا برای هر روز آمده‌اند؛ «فارمر مارچ درجا» با فارمر واک کتابخانه و یادداشت «درجا». صفحه‌ی رژیم غذایی وارد برنامه نشده است. تصاویر حرکات از free-exercise-db یا طراحی هارک است.",
+      "en": "Instagram carousel by “Mr. Bodybuilder” (sent by the user as a PDF; no Instagram handle is visible). From the source: 5 training days with sets, reps and times. This post is for home with dumbbells only and has no gym column. Not stated, suggested by Hark: rest times and training days. The cardio moves in place (fast running in place, knee raises, high knees) use one drawn move with a note per day; “farmer march in place” uses the library’s farmer’s walk with an “in place” note. The diet page is not part of the program. Exercise images come from free-exercise-db or are drawn by Hark."
+    }
+  },
+  "workouts": [
+    {
+      "id": "d1",
+      "name": {
+        "fa": "روز ۱ · فول بادی + هوازی",
+        "en": "Day 1 · Full body + cardio"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Goblet_Squat",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات گابلت با دمبل",
+            "en": "Goblet squat with a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Stiff-Legged_Dumbbell_Deadlift",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "ددلیفت رومانیایی دمبل",
+            "en": "Dumbbell Romanian deadlift"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "One-Arm_Dumbbell_Row",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "پارویی تک‌دست؛ برای هر سمت",
+            "en": "One-arm row, each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Floor_Press",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:high-knees",
+          "sets": 4,
+          "seconds": 40,
+          "rest": 30,
+          "note": {
+            "fa": "درجا زدن سریع",
+            "en": "Fast running in place"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Crunches",
+          "sets": 3,
+          "reps": 20,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": {
+        "fa": "روز ۲ · پا و باسن + هوازی",
+        "en": "Day 2 · Legs and glutes + cardio"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Goblet_Squat",
+          "sets": 3,
+          "reps": 12,
+          "repsMax": 15,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات گابلت با دمبل",
+            "en": "Goblet squat with a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:dumbbell-hip-thrust",
+          "sets": 4,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plie_Dumbbell_Squat",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات سومو دمبل",
+            "en": "Dumbbell sumo squat"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Standing_Dumbbell_Calf_Raise",
+          "sets": 4,
+          "reps": 20,
+          "rest": 45,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:high-knees",
+          "sets": 4,
+          "seconds": 40,
+          "rest": 30,
+          "note": {
+            "fa": "بالا آوردن زانو درجا",
+            "en": "Knee raises in place"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Russian_Twist",
+          "sets": 3,
+          "reps": 20,
+          "rest": 30,
+          "note": {
+            "fa": "روسین توئیست با دمبل",
+            "en": "Russian twist with a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "name": {
+        "fa": "روز ۳ · بالاتنه + هوازی",
+        "en": "Day 3 · Upper body + cardio"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "One-Arm_Dumbbell_Row",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "برای هر سمت",
+            "en": "each side"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Floor_Press",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Shoulder_Press",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Side_Lateral_Raise",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:high-knees",
+          "sets": 4,
+          "seconds": 45,
+          "rest": 30,
+          "note": {
+            "fa": "درجا زدن با سرعت متوسط، زانوها رو به بالا",
+            "en": "Medium-pace marching, knees up"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Mountain_Climbers",
+          "sets": 3,
+          "seconds": 30,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "name": {
+        "fa": "روز ۴ · چربی‌سوزی کل بدن",
+        "en": "Day 4 · Full-body fat burn"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "custom:dumbbell-thruster",
+          "sets": 4,
+          "reps": 12,
+          "rest": 75,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Stiff-Legged_Dumbbell_Deadlift",
+          "sets": 4,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "ددلیفت دمبل؛ زانوها کمی بیشتر از رومانیایی خم شوند",
+            "en": "Dumbbell deadlift; bend the knees a bit more than in the Romanian version"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Shoulder_Press",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Bent_Over_Two-Dumbbell_Row",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "پارویی دمبل خم",
+            "en": "Bent-over dumbbell row"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "custom:high-knees",
+          "sets": 4,
+          "seconds": 30,
+          "secondsMax": 40,
+          "rest": 30,
+          "note": {
+            "fa": "های‌نی درجا",
+            "en": "High knees in place"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "seconds": 30,
+          "secondsMax": 45,
+          "rest": 30,
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "name": {
+        "fa": "روز ۵ · فول بادی + شکم",
+        "en": "Day 5 · Full body + abs"
+      },
+      "days": [],
+      "items": [
+        {
+          "exercise": "Goblet_Squat",
+          "sets": 3,
+          "reps": 15,
+          "rest": 60,
+          "note": {
+            "fa": "اسکوات گابلت با دمبل",
+            "en": "Goblet squat with a dumbbell"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Stiff-Legged_Dumbbell_Deadlift",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "note": {
+            "fa": "ددلیفت رومانیایی دمبل",
+            "en": "Dumbbell Romanian deadlift"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Floor_Press",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Dumbbell_Bicep_Curl",
+          "sets": 3,
+          "reps": 12,
+          "rest": 60,
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Farmers_Walk",
+          "sets": 4,
+          "seconds": 40,
+          "rest": 45,
+          "note": {
+            "fa": "فارمر مارچ درجا: دمبل‌ها کنار بدن، درجا قدم بزنید",
+            "en": "Farmer march in place: dumbbells at your sides, march on the spot"
+          },
+          "suggested": [
+            "rest"
+          ]
+        },
+        {
+          "exercise": "Flat_Bench_Lying_Leg_Raise",
+          "sets": 3,
+          "reps": 15,
+          "rest": 30,
+          "note": {
+            "fa": "بالا آوردن پا خوابیده، روی زمین",
+            "en": "Lying leg raise on the floor"
+          },
+          "suggested": [
+            "rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "customExercises": [
+    {
+      "id": "high-knees",
+      "name": {
+        "fa": "درجا زدن با زانوی بلند (های‌نی)",
+        "en": "High knees / marching in place"
+      },
+      "steps": {
+        "fa": [
+          "صاف بایستید، پاها به عرض لگن و دست‌ها خم کنار بدن.",
+          "یک زانو را تا حدود ارتفاع لگن بالا بیاورید و دست مخالف را جلو ببرید.",
+          "پا را پایین بگذارید و زانوی دیگر را بالا بیاورید.",
+          "سرعت را طبق برنامه تنظیم کنید: آرام (قدم‌رو) یا سریع (دویدن درجا)."
+        ],
+        "en": [
+          "Stand tall, feet hip-width, arms bent at your sides.",
+          "Lift one knee to about hip height while the opposite arm swings forward.",
+          "Put it down and lift the other knee.",
+          "Set the pace the program asks for: a steady march or fast running in place."
+        ]
+      },
+      "frames": [
+        "high-knees-0.svg",
+        "high-knees-1.svg"
+      ],
+      "primary": [
+        "quadriceps"
+      ],
+      "secondary": [
+        "abdominals",
+        "calves",
+        "glutes"
+      ],
+      "level": "beginner",
+      "timed": true,
+      "about": {
+        "fa": {
+          "good": "یک تمرین هوازی ساده و بدون وسیله که ضربان قلب را بالا می‌برد و به چربی‌سوزی و آمادگی قلبی کمک می‌کند.",
+          "mistakes": [
+            "خم شدن تنه به عقب",
+            "فرود آمدن سنگین روی پاشنه",
+            "نگه داشتن نفس"
+          ],
+          "tips": [
+            "روی پنجه‌ها و نرم فرود بیایید",
+            "شکم را کمی سفت نگه دارید",
+            "اگر همسایه‌ی طبقه‌ی پایین دارید، نسخه‌ی قدم‌رو را انجام دهید"
+          ]
+        },
+        "en": {
+          "good": "A simple no-equipment cardio move that raises the heart rate and helps fat loss and fitness.",
+          "mistakes": [
+            "Leaning the torso back",
+            "Landing hard on the heels",
+            "Holding the breath"
+          ],
+          "tips": [
+            "Land softly on the balls of the feet",
+            "Keep the abs lightly braced",
+            "If you have neighbours below, do the marching version"
+          ]
+        }
+      },
+      "easier": [
+        "Jumping_Jacks"
+      ],
+      "harder": [
+        "Burpees"
+      ]
+    },
+    {
+      "id": "dumbbell-hip-thrust",
+      "name": {
+        "fa": "هیپ تراست دمبل",
+        "en": "Dumbbell hip thrust"
+      },
+      "steps": {
+        "fa": [
+          "روی زمین بنشینید و بالای پشت را به لبه‌ی نیمکت تکیه دهید؛ یک دمبل را روی لگن بگذارید و با دو دست نگه دارید.",
+          "زانوها خم و کف پاها به عرض لگن روی زمین.",
+          "با فشار پاشنه‌ها لگن را بالا ببرید تا بدن از شانه تا زانو صاف شود.",
+          "باسن را سفت کنید، مکث کنید و آرام پایین بیایید."
+        ],
+        "en": [
+          "Sit on the floor with your upper back against the edge of a bench; rest a dumbbell on your hips and hold it with both hands.",
+          "Knees bent, feet hip-width apart on the floor.",
+          "Drive through the heels and lift the hips until shoulders, hips and knees form a straight line.",
+          "Squeeze the glutes, pause and lower slowly."
+        ]
+      },
+      "frames": [
+        "dumbbell-hip-thrust-0.svg",
+        "dumbbell-hip-thrust-1.svg"
+      ],
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower back"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "level": "beginner",
+      "about": {
+        "fa": {
+          "good": "قوی‌ترین حرکت برای عضله‌ی باسن است و پشت ران و کمر را هم درگیر می‌کند؛ برای قدرت دویدن، پریدن و ثبات لگن عالی است.",
+          "mistakes": [
+            "گود کردن کمر به‌جای بالا بردن لگن",
+            "فشار آوردن روی پنجه به‌جای پاشنه",
+            "جدا شدن کمر بالا از لبه‌ی نیمکت یا مبل"
+          ],
+          "tips": [
+            "در بالای حرکت یک ثانیه باسن را سفت نگه دارید",
+            "چانه کمی پایین و نگاه رو به جلو باشد",
+            "ساق پا در بالای حرکت تقریباً عمود باشد"
+          ]
+        },
+        "en": {
+          "good": "The strongest move for the glutes, also working the hamstrings and lower back – great for running, jumping and hip stability.",
+          "mistakes": [
+            "Arching the lower back instead of lifting the hips",
+            "Pushing through the toes instead of the heels",
+            "Upper back sliding off the bench or sofa"
+          ],
+          "tips": [
+            "Squeeze the glutes for a second at the top",
+            "Keep the chin slightly tucked and look forward",
+            "Shins roughly vertical at the top"
+          ]
+        }
+      },
+      "easier": [
+        "Butt_Lift_Bridge"
+      ],
+      "harder": [
+        "Single_Leg_Glute_Bridge"
+      ]
+    },
+    {
+      "id": "dumbbell-thruster",
+      "name": {
+        "fa": "تراستر دمبل",
+        "en": "Dumbbell thruster"
+      },
+      "steps": {
+        "fa": [
+          "دو دمبل را جلوی شانه‌ها نگه دارید، پاها کمی بازتر از عرض لگن.",
+          "اسکوات کنید تا ران‌ها نزدیک موازی زمین شوند؛ سینه بالا.",
+          "با یک حرکت پیوسته بلند شوید و از نیروی پاها دمبل‌ها را بالای سر پرس کنید.",
+          "دمبل‌ها را به جلوی شانه برگردانید و اسکوات بعدی را شروع کنید."
+        ],
+        "en": [
+          "Hold two dumbbells at the front of your shoulders, feet slightly wider than the hips.",
+          "Squat until the thighs are near parallel; chest up.",
+          "Stand up in one smooth motion and use the drive of the legs to press the dumbbells overhead.",
+          "Bring the dumbbells back to the shoulders and start the next squat."
+        ]
+      },
+      "frames": [
+        "dumbbell-thruster-0.svg",
+        "dumbbell-thruster-1.svg"
+      ],
+      "primary": [
+        "quadriceps"
+      ],
+      "secondary": [
+        "shoulders",
+        "glutes",
+        "triceps",
+        "abdominals"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "level": "intermediate",
+      "about": {
+        "fa": {
+          "good": "یک حرکت تمام‌بدن که پا و سرشانه را با هم کار می‌دهد و ضربان قلب را حسابی بالا می‌برد؛ برای چربی‌سوزی بسیار موثر است.",
+          "mistakes": [
+            "پرس کردن فقط با دست بدون کمک پا",
+            "گود شدن کمر بالای سر",
+            "افتادن آرنج‌ها و جلو آمدن دمبل‌ها در اسکوات"
+          ],
+          "tips": [
+            "اسکوات و پرس یک حرکت پیوسته باشند",
+            "در بالای حرکت شکم و باسن را سفت کنید",
+            "وزنه را سبک‌تر از پرس سرشانه انتخاب کنید"
+          ]
+        },
+        "en": {
+          "good": "A full-body move that works legs and shoulders together and drives the heart rate up – very effective for fat loss.",
+          "mistakes": [
+            "Pressing with the arms only, without the legs",
+            "Arching the back overhead",
+            "Elbows dropping and the weights tipping forward in the squat"
+          ],
+          "tips": [
+            "Make the squat and press one continuous motion",
+            "Brace the abs and glutes at the top",
+            "Pick lighter weights than for a shoulder press"
+          ]
+        }
+      },
+      "easier": [
+        "Goblet_Squat"
+      ],
+      "harder": [
+        "Burpees"
+      ]
+    }
+  ]
+}

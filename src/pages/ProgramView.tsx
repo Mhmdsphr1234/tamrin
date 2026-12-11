@@ -77,6 +77,7 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
         <div className="card card-pad" style={{ marginBottom: 12 }}>
           <div className="row" style={{ flexWrap: 'wrap', gap: 6, marginBottom: 8 }}>
             <span className="tag ac">{t('style')}: {tx(hark.style, lang)}</span>
+            <span className="tag">{t(hark.location.includes('gym') ? (hark.location.includes('home') ? 'loc_home_gym' : 'loc_gym') : 'loc_home')}</span>
             <span className="tag">{levelName(hark.level, t)}</span>
             {hark.daysPerWeek && <span className="tag">{digits(hark.daysPerWeek, lang)}× / {lang === 'fa' ? 'هفته' : 'week'}</span>}
             {hark.equipment.map((q) => <span key={q} className="tag">{equipmentName(q, t)}</span>)}
@@ -101,11 +102,14 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
         {p.cooldown && <span className="tag ac">{t('auto_cooldown')}</span>}
       </div>
 
-      {p.workouts.map((w) => (
+      {p.workouts.map((w) => {
+        const where = hark?.workouts.find((x) => x.id === w.id)?.location;
+        return (
         <div key={w.id}>
           <div className="section-title">
             <div>
               <h2>{p.workouts.length > 1 ? w.name : t('exercises')}</h2>
+              {where && <span className={`tag ${where === 'gym' ? 'warn' : 'ac'}`} style={{ fontSize: 11.5, marginBottom: 2 }} data-testid="workout-location">{t(where === 'gym' ? 'loc_at_gym' : 'loc_at_home')}</span>}
               <div className="muted small"><DaysLine days={w.days} /> · {t('est_duration', { n: workoutMinutes(w, lookup, { warmup: p.warmup, cooldown: p.cooldown, defaultRest: settings.defaultRest }) })}</div>
             </div>
             <button type="button" className="btn btn-primary btn-sm" onClick={() => go(playUrl(w.id))} disabled={!w.items.length} data-testid="start-workout"><Play size={16} fill="currentColor" />{t('start')}</button>
@@ -114,7 +118,8 @@ export default function ProgramView({ kind, id }: { kind: 'mine' | 'hark'; id: s
             {w.items.length ? w.items.map((it, i) => <ItemLine key={i} it={it} />) : <div className="card-pad muted">{t('need_items')}</div>}
           </div>
         </div>
-      ))}
+        );
+      })}
 
       <div className="row" style={{ marginTop: 18, flexWrap: 'wrap' }}>
         {kind === 'mine' ? (

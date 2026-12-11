@@ -1,5 +1,5 @@
 {
- "_doc": "Hand-made metadata on top of free-exercise-db. rank = difficulty 1-10 used for easier/harder variations (default from level: beginner 3, intermediate 6, expert 9). timed = done for time instead of reps. noBench = mentions a bench/chair only as an option.",
+ "_doc": "Hand-made metadata on top of free-exercise-db. rank = difficulty 1-10 used for easier/harder variations (default from level: beginner 3, intermediate 6, expert 9). timed = done for time instead of reps. noBench = mentions a bench/chair only as an option. gym = gym-only move whose upstream equipment is not barbell/cable/machine (e.g. ab wheel). dumbbellExtra = done with dumbbells although upstream says other.",
  "pullupBar": [
   "Band_Assisted_Pull-Up",
   "Chin-Up",
@@ -44,7 +44,8 @@
   "Incline_Push-Up_Reverse_Grip",
   "Incline_Push-Up_Wide",
   "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl",
-  "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl"
+  "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl",
+  "Dips_-_Triceps_Version"
  ],
  "strap": [
   "Chest_And_Front_Of_Shoulder_Stretch",
@@ -76,7 +77,8 @@
   "Monster_Walk",
   "Spider_Crawl",
   "Wind_Sprints",
-  "Isometric_Wipers"
+  "Isometric_Wipers",
+  "Farmers_Walk"
  ],
  "repsNotTimed": [
   "Cat_Stretch",
@@ -171,7 +173,8 @@
   "Bottoms-Up_Clean_From_The_Hang_Position",
   "Front_Dumbbell_Raise",
   "Mixed_Grip_Chin",
-  "One_Arm_Chin-Up"
+  "One_Arm_Chin-Up",
+  "Standing_Cable_Wood_Chop"
  ],
  "rank": {
   "Incline_Push-Up": 2,
@@ -277,7 +280,8 @@
   "Knee_Tuck_Jump": 7,
   "Frog_Hops": 7,
   "Bench_Dips": 4,
-  "Handstand_Push-Ups": 10
+  "Handstand_Push-Ups": 10,
+  "Dips_-_Triceps_Version": 6
  },
  "en": {
   "Iron_Cross": [
@@ -304,5 +308,11 @@
    "Bring the elbow and knee close together, squeezing the side of your waist.",
    "Lower slowly and repeat; switch sides after the set."
   ]
- }
+ },
+ "gym": [
+  "Ab_Roller"
+ ],
+ "dumbbellExtra": [
+  "Farmers_Walk"
+ ]
 }

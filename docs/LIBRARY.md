@@ -1,13 +1,20 @@
 # Exercise library · کتابخانه‌ی حرکات
 
-357 at-home exercises, built from the public-domain [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
+377 exercises – 361 for home and 16 for the gym – built from the public-domain [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
 (Unlicense) and extended for Tamrin.
 
 ## What was selected
 
 Every exercise that can be done at home with bodyweight or common home equipment: **dumbbells, kettlebell, resistance band,
 pull-up bar, bench/chair, mat** (plus a towel, belt or broomstick for some stretches). Machines, cables, barbells, plates,
-sleds, rings and partner stretches were left out. Categories: strength, stretching/mobility, plyometrics/cardio.
+sleds, rings and partner stretches were left out of the home set. Categories: strength, stretching/mobility, plyometrics/cardio.
+
+Since 1.2.0 the library also has **16 gym moves** used by the ready-made programs (barbell bench press, squat, row, curl and
+Romanian deadlift; cable crunch, crossover, pushdown, lat pulldown, seated row and wood chop; leg press, leg extension, lying
+leg curl, ab-crunch machine; ab wheel). They carry the equipment tag **`gym`** (“Gym (machine, cable, barbell)”), so the
+equipment filter shows or hides them and “Only what I can do” leaves them out unless the profile says the user has a gym.
+A home move never offers a gym move as an easier/harder/similar variation. Four home moves were added at the same time:
+incline dumbbell press, bent-over reverse fly, farmer’s walk and parallel-bar dips (bars or two sturdy chairs).
 
 ## Sources in this repository
 
@@ -20,7 +27,7 @@ sleds, rings and partner stretches were left out. Categories: strength, stretchi
 | `data/library/frames.json` | hand-drawn stick-figure frames for the 6 exercises that have no photos upstream (burpees, jumping jacks, shadow boxing, kettlebell halo variants) |
 
 `python3 scripts/build_library.py --images <path-to-free-exercise-db>/exercises` generates `src/data/library.json`,
-`src/data/patterns.json` and the frames in `public/exercises/` (480 px WebP, quality 50, ≈6 MB for 714 frames). All outputs are
+`src/data/patterns.json` and the frames in `public/exercises/` (480 px WebP, quality 50, ≈6 MB for 754 frames). All outputs are
 committed, so normal development and CI never need ImageMagick or the upstream repository.
 
 ## Animation

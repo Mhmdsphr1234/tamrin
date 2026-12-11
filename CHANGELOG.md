@@ -5,6 +5,22 @@ and the project uses [Semantic Versioning](https://semver.org/). Each section be
 
 همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. متن هر نسخه، یادداشت انتشار همان نسخه در گیت‌هاب است.
 
+## [1.2.0] – 2026-12-11
+
+### فارسی
+
+- **۵ برنامه‌ی آماده‌ی جدید**: «خانه یا باشگاه: شکم، سینه، پشت و پا» (@repziofit)، «تمرین همه‌ی عضلات با وزن بدن» (@Glowupboys.ir)، «بدنت را در خانه بساز – ۵ روزه» (probody.ir)، «چالش ۵ روزه‌ی تمرین در خانه» (@fit_iran) و «ساخت بدن با دمبل – ۵ روز چربی‌سوزی» (آقای بدنساز)
+- **خانه + باشگاه**: هر گروه عضلانی یک نسخه‌ی خانگی و یک نسخه‌ی باشگاهی دارد؛ برچسب «خانه + باشگاه» در فهرست و «در باشگاه» روی هر تمرین باشگاهی
+- **۲۰ حرکت تازه در کتابخانه**، از جمله ۱۶ حرکت باشگاهی با هالتر، سیم‌کش و دستگاه؛ با فیلتر وسایل «باشگاه» نمایش یا پنهانشان کنید
+- ۱۱ حرکت با تصاویر طراحی‌شده، مثل هیپ تراست، وال سیت، برد داگ و تراستر دمبل؛ و بازه‌ی تکرارِ منبع (مثلاً ۱۲ تا ۱۵) کنار هر حرکت
+
+### English
+
+- **5 new ready-made programs**: “Home or gym: abs, chest, back and legs” (@repziofit), “Train every muscle with your bodyweight” (@Glowupboys.ir), “Build your body at home – 5 days” (probody.ir), “5-day home workout challenge” (@fit_iran) and “Dumbbell body build – 5-day fat loss” (Mr. Bodybuilder)
+- **Home + Gym**: every muscle group in a home and a gym version, labelled “Home + Gym” in the list and “At the gym” on each gym workout
+- **20 new library moves**, including 16 gym moves with barbells, cables and machines – show or hide them with the “Gym” equipment filter
+- 11 moves with drawn illustrations, such as hip thrust, wall sit, bird dog and dumbbell thruster; and the source’s rep range (e.g. 12–15) next to each move
+
 ## [1.1.0] – 2026-12-11
 
 ### فارسی
@@ -43,5 +59,6 @@ The first release of Tamrin: your home gym in your pocket – fully offline and 
 - Muscle map, search and filters, level and equipment profile, workout reminders, backup files, light and dark themes
 - “Programs from Hark” is ready; ready-made programs arrive with future updates
 
+[1.2.0]: https://github.com/Mhmdsphr1234/tamrin/releases/tag/v1.2.0
 [1.1.0]: https://github.com/Mhmdsphr1234/tamrin/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Mhmdsphr1234/tamrin/releases/tag/v1.0.0

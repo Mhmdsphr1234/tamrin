@@ -2,9 +2,10 @@
 
 export type Lang = 'fa' | 'en';
 export type Level = 'beginner' | 'intermediate' | 'expert';
-/** Equipment the user may or may not own (bodyweight, a mat and a towel/belt are assumed). */
-export type Equipment = 'dumbbell' | 'kettlebell' | 'band' | 'pullupBar' | 'bench';
-export const EQUIPMENT: Equipment[] = ['dumbbell', 'kettlebell', 'band', 'pullupBar', 'bench'];
+/** Equipment the user may or may not own (bodyweight, a mat and a towel/belt are assumed).
+ *  "gym" = gym-only equipment (machines, cables, barbells, ab wheel) used by the gym moves of ready-made programs. */
+export type Equipment = 'dumbbell' | 'kettlebell' | 'band' | 'pullupBar' | 'bench' | 'gym';
+export const EQUIPMENT: Equipment[] = ['dumbbell', 'kettlebell', 'band', 'pullupBar', 'bench', 'gym'];
 export type Muscle =
   | 'abdominals' | 'abductors' | 'adductors' | 'biceps' | 'calves' | 'chest' | 'forearms' | 'glutes' | 'hamstrings'
   | 'lats' | 'lower back' | 'middle back' | 'neck' | 'quadriceps' | 'shoulders' | 'traps' | 'triceps';

@@ -63,6 +63,49 @@ describe('Ready-made programs (src/programs/*.json)', () => {
     expect(prog.workouts[1].items[0].note).toBe('Chest'); // notes follow the language
     expect(harkToProgram(p, 'fa', 'c', 0).workouts[1].items[0].note).toBe('سینه');
   });
+  it('1.2.0 programs: home and gym workouts are labelled, home workouts need no gym, ranges travel in the note', () => {
+    const ids = ['home-and-gym-split', 'all-muscles-bodyweight', 'build-at-home-5-day', 'home-5-day-challenge', 'dumbbell-fat-loss-5-day'];
+    const lookup = makeLookup([]);
+    for (const id of ids) {
+      const h = HARK_PROGRAMS.find((x) => x.program.id === id);
+      expect(h, id).toBeTruthy();
+      const p = h!.program;
+      expect(p.addedIn).toBe('1.2.0');
+      expect(p.source.retrievedAt).toBe('2026-12-11');
+      expect(p.source.notes?.fa).toContain('PDF');
+      const mixed = p.location.includes('home') && p.location.includes('gym');
+      for (const w of p.workouts) {
+        if (mixed) expect(w.location, `${id}/${w.id}`).toBeTruthy();
+        const where = w.location ?? (p.location.length === 1 ? p.location[0] : undefined);
+        for (const it of w.items) {
+          const e = lookup(it.exercise.startsWith('custom:') ? `hark:${id}:${it.exercise.slice(7)}` : it.exercise)!;
+          expect(e, it.exercise).toBeTruthy();
+          if (where === 'home') expect(e.equipment, `${id}/${w.id}/${it.exercise}`).not.toContain('gym');
+          // values the post did not state must be marked: rest is never stated in these posts
+          expect(it.suggested).toContain('rest');
+        }
+      }
+      for (const e of h!.exercises) {
+        expect(e.frames.length).toBeGreaterThan(0);
+        expect(e.about?.fa?.mistakes.length).toBeGreaterThan(0);
+        expect(e.about?.en?.tips.length).toBeGreaterThan(0);
+      }
+    }
+    const split = HARK_PROGRAMS.find((x) => x.program.id === 'home-and-gym-split')!.program;
+    expect(split.location).toEqual(['home', 'gym']);
+    const gym = split.workouts.filter((w) => w.location === 'gym');
+    expect(gym.length).toBe(4);
+    expect(gym.flatMap((w) => w.items).some((it) => lookup(it.exercise)?.equipment.includes('gym'))).toBe(true);
+    // 4 × 12–15: the lower end is the target, the stated range is kept in the note
+    const prog = harkToProgram(split, 'en', 'c', 0);
+    const crunch = prog.workouts.find((w) => w.id === 'gym-abs')!.items[0];
+    expect([crunch.sets, crunch.reps, crunch.note]).toEqual([4, 12, '12–15 reps']);
+    expect(harkToProgram(split, 'fa', 'c', 0).workouts.find((w) => w.id === 'gym-abs')!.items[0].note).toBe('۱۲ تا ۱۵ تکرار');
+    // a range needs a matching lower value
+    const bad = structuredClone(split) as Record<string, any>;
+    bad.workouts[0].items[0].repsMax = 5;
+    expect(harkProgramSchema.safeParse(bad).success).toBe(false);
+  });
   it('a library-only program builds a player plan', () => {
     const lookup = makeLookup([]);
     const plan = buildPlan({ id: 'w', name: 'w', days: [], items: [{ exerciseId: 'Pushups', sets: 2, mode: 'reps', reps: 10, rest: 30 }] }, lookup, { warmup: false, cooldown: false, defaultRest: 45 });

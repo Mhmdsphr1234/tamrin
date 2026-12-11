@@ -81,13 +81,14 @@ export default function Programs({ tab = 'mine' }: { tab?: ProgramsTab }) {
             <Empty icon={<BookOpen size={30} />} title={t('hark_empty')} />
           ) : (
             HARK_PROGRAMS.map(({ program: h }) => (
-              <button type="button" key={h.id} className="card" style={{ width: '100%', textAlign: 'start', padding: 14, marginBottom: 10 }} onClick={() => go(`hark/${h.id}`)} data-testid="hark-card">
+              <button type="button" key={h.id} className="card" style={{ width: '100%', textAlign: 'start', padding: 14, marginBottom: 10 }} onClick={() => go(`hark/${h.id}`)} data-testid="hark-card" data-id={h.id}>
                 <div className="between">
                   <span className="h2">{tx(h.name, lang)}</span>
                   <Chevron />
                 </div>
                 <div className="row" style={{ flexWrap: 'wrap', gap: 6, margin: '6px 0' }}>
                   <span className="tag ac">{tx(h.style, lang)}</span>
+                  <span className="tag" data-testid="hark-location">{t(h.location.includes('gym') ? (h.location.includes('home') ? 'loc_home_gym' : 'loc_gym') : 'loc_home')}</span>
                   <span className="tag">{levelName(h.level, t)}</span>
                   {h.durationMin && <span className="tag">{t('est_duration', { n: h.durationMin })}</span>}
                   {h.workouts.length > 1 && <span className="tag">{digits(h.workouts.length, lang)} {t('workouts')}</span>}

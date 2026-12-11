@@ -55,7 +55,7 @@ try {
   await page.locator('svg [data-muscle="chest"]').first().click();
   await page.click('[data-testid=filters-done]');
   const nChest = Number((await page.textContent('[data-testid=lib-count]')).replace(/[^\d۰-۹]/g, '').replace(/[۰-۹]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
-  assert(nChest > 5 && nChest < 357, 'chest filter count ' + nChest);
+  assert(nChest > 5 && nChest < 377, 'chest filter count ' + nChest);
   log('muscle map filter', nChest);
 
   // exercise page with hand-drawn frames
@@ -149,7 +149,8 @@ try {
   await page.waitForSelector('[data-testid=panel-mine]');
   assert((await count('[data-testid=program-card]', 1)) === 1, 'opening the ready tab adds nothing');
   await page.goto(srv.url + '#/programs/ready');
-  await page.locator('[data-testid=hark-card]').first().click();
+  assert((await page.locator('[data-testid=hark-card]').count()) === 6, 'six ready-made programs listed');
+  await page.click(`[data-testid=hark-card][data-id=${HARK_ID}]`);
   await page.waitForSelector('[data-testid=add-to-mine]');
   assert(page.url().includes('#/hark/' + HARK_ID), 'opened the ready-made program');
   assert((await page.locator('[data-testid=already-mine]').count()) === 0, 'not marked as added yet');
@@ -174,7 +175,28 @@ try {
   assert((await page.locator('ul.dots li').count()) >= 4, 'custom move shows mistakes and tips');
   log('custom move page ok');
 
-  for (const p of ['home', 'library', 'programs', 'programs/ready', 'hark/full-body-home-bodyweight', 'history', 'settings', 'exercise/Goblet_Squat']) {
+  // 1.2.0: a program with home and gym workouts
+  const SPLIT = 'home-and-gym-split';
+  await page.goto(srv.url + '#/programs/ready');
+  await page.waitForSelector('[data-testid=panel-ready]');
+  assert((await page.textContent(`[data-testid=hark-card][data-id=${SPLIT}] [data-testid=hark-location]`)).includes('Home + Gym'), 'Home + Gym tag on the ready-made card');
+  assert((await page.textContent(`[data-testid=hark-card][data-id=build-at-home-5-day] [data-testid=hark-location]`)).trim() === 'Home', 'Home tag on a home-only program');
+  await page.click(`[data-testid=hark-card][data-id=${SPLIT}]`);
+  await page.waitForSelector('[data-testid=add-to-mine]');
+  const wl = await page.locator('[data-testid=workout-location]').allTextContents();
+  assert(wl.length === 8 && wl.filter((x) => x.includes('gym')).length === 4, 'each workout says home or gym: ' + wl.join(' | '));
+  const thumbs2 = await page.evaluate(async () => Promise.all([...document.querySelectorAll('.main .thumb img')].map((i) => new Promise((ok) => { const im = new Image(); im.onload = () => ok(im.naturalWidth > 0); im.onerror = () => ok(false); im.src = i.src; }))));
+  assert(thumbs2.length === 40 && thumbs2.every(Boolean), 'every exercise of the home + gym program has a frame that loads (' + thumbs2.length + ')');
+  assert((await page.textContent('.main')).includes('12–15 reps'), 'stated rep ranges are shown');
+  for (const id of ['all-muscles-bodyweight', 'build-at-home-5-day', 'home-5-day-challenge', 'dumbbell-fat-loss-5-day']) {
+    await page.goto(srv.url + '#/hark/' + id);
+    await page.waitForSelector('[data-testid=add-to-mine]');
+    const ok = await page.evaluate(async () => Promise.all([...document.querySelectorAll('.main .thumb img')].map((i) => new Promise((r) => { const im = new Image(); im.onload = () => r(im.naturalWidth > 0); im.onerror = () => r(false); im.src = i.src; }))));
+    assert(ok.length >= 25 && ok.every(Boolean), `${id}: every frame loads (${ok.length})`);
+  }
+  log('home + gym programs ok');
+
+  for (const p of ['home', 'library', 'programs', 'programs/ready', 'hark/full-body-home-bodyweight', 'hark/home-and-gym-split', 'history', 'settings', 'exercise/Goblet_Squat']) {
     await page.goto(srv.url + '#/' + p);
     await page.waitForTimeout(400);
     const o = await overflow();

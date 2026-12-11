@@ -6,7 +6,7 @@
 
 **Your home gym in your pocket – offline, bilingual, free**
 
-357 at-home exercises with animations and step-by-step instructions, your own workout programs, a workout player with timers
+377 exercises (home and gym) with animations and step-by-step instructions, 6 ready-made programs, your own workout programs, a workout player with timers
 and voice cues, and a progress calendar. No account, no ads, no internet needed.
 
 [![Latest release](https://img.shields.io/github/v/release/Mhmdsphr1234/tamrin?color=10b981)](https://github.com/Mhmdsphr1234/tamrin/releases/latest)
@@ -15,7 +15,7 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 [![CodeQL](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/codeql.yml/badge.svg)](https://github.com/Mhmdsphr1234/tamrin/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/github/license/Mhmdsphr1234/tamrin?color=blue)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platform-Android%20%7C%20Web-0b1114)](#-download)
-[![Exercises](https://img.shields.io/badge/exercises-357-10b981)](docs/LIBRARY.md)
+[![Exercises](https://img.shields.io/badge/exercises-377-10b981)](docs/LIBRARY.md)
 
 <a href="https://github.com/Mhmdsphr1234/tamrin/releases/latest/download/Tamrin.apk"><img src="https://img.shields.io/badge/Download%20for%20Android-Tamrin.apk-10b981?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
 <a href="https://tamrin.lmnop.dpdns.org"><img src="https://img.shields.io/badge/Web%20version-tamrin.lmnop.dpdns.org-0b1114?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web version"></a>
@@ -25,7 +25,7 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 <table>
   <tr>
     <td><img src="docs/screenshots/en-light-home.webp" width="200" alt="Home: today's workout, streak, suggestions"></td>
-    <td><img src="docs/screenshots/en-light-library.webp" width="200" alt="Library of 357 exercises with search and filters"></td>
+    <td><img src="docs/screenshots/en-light-library.webp" width="200" alt="Library of 377 exercises with search and filters"></td>
     <td><img src="docs/screenshots/en-light-exercise.webp" width="200" alt="Exercise page with animation and steps"></td>
     <td><img src="docs/screenshots/en-light-muscles.webp" width="200" alt="Muscle map"></td>
   </tr>
@@ -47,11 +47,12 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 
 ## ✨ Features
 
-- 🏋️ **357 home exercises** – bodyweight, dumbbells, kettlebell, resistance band, pull-up bar and chair/bench. Each one has an
+- 🏋️ **377 exercises** – 361 home moves (bodyweight, dumbbells, kettlebell, resistance band, pull-up bar, chair/bench) and
+  16 gym moves (barbell, cable, machine) that the “Gym” filter shows or hides. Each one has an
   **animation**, step-by-step instructions, what it is good for, primary and secondary muscles, level, equipment,
   **common mistakes**, **tips** and **easier / harder variations**. Everything in English and Persian.
 - 🗺️ **Muscle map** – front and back body; the muscles of each exercise light up, and you can tap muscles to filter the library.
-- 🔎 **Search and filters** in both languages: muscle, level, equipment, and “only what I can do” (from your profile).
+- 🔎 **Search and filters** in both languages: muscle, level, equipment (including “Gym”), and “only what I can do” (from your profile).
 - 📝 **Your own programs** – pick exercises, sets, reps or time, rest, order and training days; multi-day (A/B), duplicate,
   edit, delete. Missing a move? Add a custom exercise with your own photos.
 - ▶️ **Workout player** – get-ready countdown, big animation, set and rep counter, timers for timed moves, rest countdown
@@ -62,7 +63,7 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 - ⏰ **Workout reminders** – Android notifications on your days and time.
 - ✨ **Ready-made programs** – kept apart from *My programs*; they ship with updates, each with a full description, its
   source and every value the source did not state marked as *suggested*. *Add to my programs* gives you an editable copy.
-  First one: **Full-body home bodyweight** (beginner and advanced).
+  **6 programs**, from full-body bodyweight to 5-day splits and one with a **home + gym** version of every muscle group.
 - 💾 **Backup** – your data stays on your device; save and restore with one file.
 - ⬆️ **Easy updates** – “Check for updates” in Settings; new versions install over the old one and keep your data.
 - 🎨 Persian (RTL, default) and English, light and dark themes (or follow the system); no files or fonts from the internet.
@@ -85,9 +86,14 @@ example from an Instagram post or a video) are JSON files inside the app and arr
 to your programs by themselves: open one, read its details and source, and tap *Add to my programs* for an editable copy.
 Format and the step-by-step for adding one: [docs/PROGRAMS.md](docs/PROGRAMS.md).
 
-| Program | Level | Source |
+| Program | Where and how | Source |
 |---|---|---|
-| Full-body home bodyweight | beginner + advanced | Instagram [@mahmoud.akbari6464](https://www.instagram.com/reel/DgxfM7Ah7JB/) |
+| Full-body home bodyweight | home · beginner + advanced | Instagram [@mahmoud.akbari6464](https://www.instagram.com/reel/DgxfM7Ah7JB/) |
+| Home or gym: abs, chest, back and legs | **home + gym** · 8 workouts | Instagram @repziofit |
+| Train every muscle with your bodyweight | home · 4 groups, 36 moves | Instagram @Glowupboys.ir |
+| Build your body at home – 5 days | home · 5 days + abs | Instagram probody.ir |
+| 5-day home workout challenge | home · 5 days | Instagram @fit_iran |
+| Dumbbell body build – 5-day fat loss | home · dumbbells · 5 days | Instagram “Mr. Bodybuilder” |
 
 ## 🔒 Privacy
 
