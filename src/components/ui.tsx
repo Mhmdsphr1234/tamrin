@@ -143,22 +143,69 @@ export function Empty({ icon, title, text, action }: { icon?: ReactNode; title: 
   );
 }
 
-/** Start/end frames cross-faded into a smooth loop. */
+/** True while the system asks for reduced motion (follows changes live). */
+export function useReducedMotion(): boolean {
+  const query = '(prefers-reduced-motion: reduce)';
+  const [reduce, setReduce] = useState(() => typeof window !== 'undefined' && !!window.matchMedia?.(query).matches);
+  useEffect(() => {
+    const mq = window.matchMedia?.(query);
+    if (!mq) return;
+    const on = () => setReduce(mq.matches);
+    mq.addEventListener?.('change', on);
+    return () => mq.removeEventListener?.('change', on);
+  }, []);
+  return reduce;
+}
+
+/**
+ * The exercise picture. Animated moves (Open Exercises Dataset) play their looping animation; it shows its start still
+ * while paused, with reduced motion it gives way to the slow cross-fade of its start/end stills, and if it cannot be
+ * loaded the cross-fade takes over. Other moves cross-fade their start/end frames.
+ */
 export function ExerciseAnim({ ex, className = '', style, paused, eager }: { ex: Exercise; className?: string; style?: React.CSSProperties; paused?: boolean; eager?: boolean }) {
   const { lang } = useApp();
+  const reduce = useReducedMotion();
+  const [failed, setFailed] = useState<string | null>(null);
   const [f0, f1] = ex.frames;
   const alt = tx(ex.name, lang);
+  const loading = eager ? 'eager' : 'lazy';
+  const anim = ex.anim && failed !== ex.anim && !reduce ? ex.anim : null;
+  if (anim) {
+    return (
+      <div className={`anim moving ${className}`} style={style} data-anim="1">
+        {f0 && <img className="still" src={f0} alt={paused ? alt : ''} aria-hidden={paused ? undefined : true} loading={loading} decoding="async" draggable={false} />}
+        {!paused && <img className="loop" src={anim} alt={alt} loading={loading} decoding="async" draggable={false} onError={() => setFailed(anim)} />}
+      </div>
+    );
+  }
   return (
     <div className={`anim ${paused ? 'paused' : ''} ${className}`} style={style}>
       {f0 ? (
         <>
-          <img className="f0" src={f0} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" draggable={false} />
-          {f1 && <img className="f1" src={f1} alt="" aria-hidden="true" loading={eager ? 'eager' : 'lazy'} decoding="async" draggable={false} />}
+          <img className="f0" src={f0} alt={alt} loading={loading} decoding="async" draggable={false} />
+          {f1 && <img className="f1" src={f1} alt="" aria-hidden="true" loading={loading} decoding="async" draggable={false} />}
         </>
       ) : (
         <div className="ph"><Dumbbell size={28} /></div>
       )}
     </div>
+  );
+}
+
+export const OED_URL = 'https://github.com/laurentwu/open-exercises-dataset';
+export const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/';
+
+/** Attribution required by CC BY 4.0 for the Open Exercises Dataset animations (both links stay clickable). */
+export function OedCredit({ changes = true }: { changes?: boolean }) {
+  const { t } = useApp();
+  return (
+    <span data-testid="oed-credit">
+      {t('oed_animations')}{' '}
+      <a href={OED_URL} target="_blank" rel="noopener noreferrer" dir="ltr">Open Exercises Dataset</a>{' '}
+      {t('oed_by')}{' '}
+      <a href={CC_BY_URL} target="_blank" rel="noopener noreferrer" dir="ltr">CC BY 4.0</a>.
+      {changes && <> {t('oed_changes')}</>}
+    </span>
   );
 }
 

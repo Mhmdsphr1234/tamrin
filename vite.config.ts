@@ -59,7 +59,7 @@ export default defineConfig(({ mode }) => {
           ]
         },
         workbox: {
-          // the app shell is precached; the ~6 MB of exercise frames are cached as they are viewed
+          // the app shell is precached; the ~20 MB of exercise animations and frames are cached as they are viewed
           // (or all at once with Settings → "Save all exercise images for offline")
           globPatterns: ['**/*.{js,css,html,svg,png,woff2,webp}'],
           globIgnores: ['exercises/**'],
@@ -70,7 +70,7 @@ export default defineConfig(({ mode }) => {
             {
               urlPattern: ({ url }) => url.pathname.includes('/exercises/'),
               handler: 'CacheFirst',
-              options: { cacheName: 'tamrin-exercises', expiration: { maxEntries: 1000 } }
+              options: { cacheName: 'tamrin-exercises', expiration: { maxEntries: 2000 } }
             }
           ]
         }

@@ -19,6 +19,8 @@ interface RawExercise {
   r: number;
   v: [string[], string[], string[]];
   im?: 'svg';
+  /** 1 = animated with the Open Exercises Dataset (public/exercises/oed/, see docs/LIBRARY.md) */
+  a?: 1;
 }
 
 interface PatternText { good: string; mistakes: string[]; tips: string[] }
@@ -32,6 +34,12 @@ export const EXERCISE_IMG_BASE = './exercises/';
 export function frameUrls(id: string, ext: 'webp' | 'svg' = 'webp'): string[] {
   const safe = encodeURIComponent(id);
   return [`${EXERCISE_IMG_BASE}${safe}-0.${ext}`, `${EXERCISE_IMG_BASE}${safe}-1.${ext}`];
+}
+
+/** Animated moves: the looping animation plus its start/end stills (thumbnail, pause, reduced motion, fallback). */
+export function animUrls(id: string): { anim: string; frames: string[] } {
+  const base = `${EXERCISE_IMG_BASE}oed/${encodeURIComponent(id)}`;
+  return { anim: `${base}.webp`, frames: [`${base}-0.webp`, `${base}-1.webp`] };
 }
 
 export const LIBRARY: Exercise[] = (raw as RawExercise[]).map((r) => ({
@@ -48,7 +56,7 @@ export const LIBRARY: Exercise[] = (raw as RawExercise[]).map((r) => ({
   timed: r.t === 1,
   perSide: r.ps === 1,
   rank: r.r,
-  frames: frameUrls(r.id, r.im ?? 'webp'),
+  ...(r.a ? animUrls(r.id) : { frames: frameUrls(r.id, r.im ?? 'webp') }),
   easier: r.v[0],
   harder: r.v[1],
   similar: r.v[2],

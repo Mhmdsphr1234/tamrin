@@ -6,7 +6,7 @@ import { db } from '../lib/db';
 import { equipmentName, levelName, muscleName } from '../lib/i18n';
 import { musclesOf, patternText, stepsOf, tx } from '../lib/library';
 import { MuscleMap } from '../components/MuscleMap';
-import { Empty, ExerciseAnim, PageHeader, Sheet, Thumb } from '../components/ui';
+import { Empty, ExerciseAnim, OedCredit, PageHeader, Sheet, Thumb } from '../components/ui';
 import { Chevron } from './Home';
 import type { Exercise, ProgramItem } from '../lib/types';
 
@@ -143,7 +143,11 @@ export default function ExercisePage({ id }: { id: string }) {
         </>
       )}
 
-      {e.source === 'library' && <p className="muted tiny" style={{ margin: '16px 4px 0' }}>{t('source_credit')}</p>}
+      {e.source === 'library' && (
+        <p className="muted tiny credit" style={{ margin: '16px 4px 0' }}>
+          {e.anim ? <><OedCredit changes={false} /> {t('source_credit_anim')}</> : t('source_credit')}
+        </p>
+      )}
 
       <Sheet open={pick} onClose={() => setPick(false)} title={t('pick_program')}>
         <div className="card" style={{ marginBottom: 12 }}>

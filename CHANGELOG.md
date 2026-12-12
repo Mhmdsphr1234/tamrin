@@ -5,6 +5,22 @@ and the project uses [Semantic Versioning](https://semver.org/). Each section be
 
 همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. متن هر نسخه، یادداشت انتشار همان نسخه در گیت‌هاب است.
 
+## [1.3.0] – 2026-12-12
+
+### فارسی
+
+- **۲۳۵ حرکت حالا انیمیشن واقعی دارند**: به‌جای دو عکس شروع و پایان، حرکت کامل را روان و بی‌وقفه می‌بینید – در کتابخانه، صفحه‌ی هر حرکت و پخش تمرین
+- همه‌چیز همچنان آفلاین است: انیمیشن‌ها داخل برنامه‌ی اندروید هستند و نسخه‌ی وب هم آن‌ها را برای بدون اینترنت ذخیره می‌کند
+- وقتی تمرین را مکث می‌کنید تصویر ثابت می‌ماند، و اگر در گوشی «کاهش حرکت» روشن باشد، به‌جای انیمیشن دو تصویر آرام جابه‌جا می‌شوند
+- انیمیشن‌ها از Open Exercises Dataset اثر Laurent Wu با مجوز CC BY 4.0؛ منبع و تغییرات در «تنظیمات ← درباره»
+
+### English
+
+- **235 exercises now play a real animation**: instead of a start and an end photo you see the whole movement, smooth and looping – in the library, on each exercise page and in the workout player
+- Still fully offline: the animations are built into the Android app, and the web version saves them for offline use too
+- Pausing a workout holds a still picture, and with “reduce motion” turned on the two stills cross-fade gently instead
+- Animations from the Open Exercises Dataset by Laurent Wu, licensed under CC BY 4.0; source and changes in Settings → About
+
 ## [1.2.0] – 2026-12-11
 
 ### فارسی

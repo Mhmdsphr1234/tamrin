@@ -1,0 +1,1172 @@
+{
+ "_doc": "Library move -> Open Exercises Dataset id. Only confident matches (same movement, same equipment and variation), checked by name, aliases, equipment, steps and, for borderline ones, by viewing frames of the animation. Unmatched moves keep their free-exercise-db photos. Used by scripts/build_oed_media.py and scripts/build_library.py.",
+ "source": "https://github.com/laurentwu/open-exercises-dataset",
+ "datasetVersion": "0.2.0",
+ "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "attribution": "Open Exercises Dataset (https://github.com/laurentwu/open-exercises-dataset) by Laurent Wu, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "changes": "Animations resized to 384x288, padded to 432x288 (3:2) by repeating the edge pixels, and re-encoded as WebP (quality 60); two still frames (start and the frame furthest from it) extracted as WebP.",
+ "matched": {
+  "Ab_Crunch_Machine": {
+   "oed": "machine-crunch",
+   "confidence": "high",
+   "note": "alias Ab Crunch Machine"
+  },
+  "Ab_Roller": {
+   "oed": "ab-wheel-rollout",
+   "confidence": "high",
+   "note": "alias Ab Roller Rollout"
+  },
+  "Advanced_Kettlebell_Windmill": {
+   "oed": "kettlebell-windmill",
+   "confidence": "medium",
+   "note": "same overhead single-KB windmill"
+  },
+  "Air_Bike": {
+   "oed": "bicycle-crunch",
+   "confidence": "high",
+   "note": "free-exercise-db Air Bike is the bicycle crunch"
+  },
+  "All_Fours_Quad_Stretch": {
+   "oed": "quadruped-quad-stretch",
+   "confidence": "high",
+   "note": "alias All-Fours Quad Stretch"
+  },
+  "Alternate_Heel_Touchers": {
+   "oed": "alternating-heel-touch",
+   "confidence": "high"
+  },
+  "Alternating_Floor_Press": {
+   "oed": "kettlebell-alternating-floor-press",
+   "confidence": "high"
+  },
+  "Alternating_Hang_Clean": {
+   "oed": "kettlebell-alternating-hang-clean",
+   "confidence": "high"
+  },
+  "Alternating_Kettlebell_Press": {
+   "oed": "kettlebell-alternating-overhead-press",
+   "confidence": "high"
+  },
+  "Alternating_Kettlebell_Row": {
+   "oed": "kettlebell-alternating-bent-over-row",
+   "confidence": "high",
+   "note": "alias"
+  },
+  "Alternating_Renegade_Row": {
+   "oed": "kettlebell-renegade-row",
+   "confidence": "high",
+   "note": "kettlebells in plank"
+  },
+  "Ankle_Circles": {
+   "oed": "ankle-circle",
+   "confidence": "high"
+  },
+  "Ankle_On_The_Knee": {
+   "oed": "lying-figure-four-stretch",
+   "confidence": "high",
+   "note": "supine figure-four, pull legs to chest"
+  },
+  "Arm_Circles": {
+   "oed": "arm-circle",
+   "confidence": "high"
+  },
+  "Arnold_Dumbbell_Press": {
+   "oed": "dumbbell-arnold-press",
+   "confidence": "high"
+  },
+  "Back_Flyes_-_With_Bands": {
+   "oed": "band-reverse-fly",
+   "confidence": "high",
+   "note": "band anchored ahead, straight-arm reverse fly"
+  },
+  "Band_Assisted_Pull-Up": {
+   "oed": "band-assisted-pull-up",
+   "confidence": "high"
+  },
+  "Band_Good_Morning": {
+   "oed": "band-good-morning",
+   "confidence": "high"
+  },
+  "Band_Pull_Apart": {
+   "oed": "band-pull-apart",
+   "confidence": "high"
+  },
+  "Barbell_Bench_Press_-_Medium_Grip": {
+   "oed": "barbell-bench-press",
+   "confidence": "high"
+  },
+  "Barbell_Curl": {
+   "oed": "barbell-curl",
+   "confidence": "high"
+  },
+  "Barbell_Squat": {
+   "oed": "barbell-back-squat",
+   "confidence": "high",
+   "note": "alias Barbell Squat"
+  },
+  "Bench_Dips": {
+   "oed": "bench-dip",
+   "confidence": "high"
+  },
+  "Bench_Press_-_With_Bands": {
+   "oed": "band-bench-press",
+   "confidence": "high",
+   "note": "band under bench"
+  },
+  "Bent-Knee_Hip_Raise": {
+   "oed": "reverse-crunch",
+   "confidence": "medium",
+   "note": "knees bent, curl hips off floor = reverse crunch"
+  },
+  "Bent_Over_Barbell_Row": {
+   "oed": "barbell-bent-over-row",
+   "confidence": "high"
+  },
+  "Bent_Over_Two-Dumbbell_Row": {
+   "oed": "dumbbell-bent-over-row",
+   "confidence": "medium",
+   "note": "two-dumbbell bent-over row"
+  },
+  "Bent_Over_Two-Dumbbell_Row_With_Palms_In": {
+   "oed": "dumbbell-bent-over-row",
+   "confidence": "high",
+   "note": "animation shows a neutral (palms-in) grip"
+  },
+  "Bent_Press": {
+   "oed": "kettlebell-bent-press",
+   "confidence": "high"
+  },
+  "Body-Up": {
+   "oed": "bodyweight-triceps-extension",
+   "confidence": "high",
+   "note": "alias Body-Up"
+  },
+  "Bodyweight_Squat": {
+   "oed": "bodyweight-squat",
+   "confidence": "high"
+  },
+  "Bodyweight_Walking_Lunge": {
+   "oed": "walking-lunge",
+   "confidence": "high",
+   "note": "alias"
+  },
+  "Bottoms-Up_Clean_From_The_Hang_Position": {
+   "oed": "kettlebell-bottoms-up-hang-clean",
+   "confidence": "high"
+  },
+  "Burpees": {
+   "oed": "burpee",
+   "confidence": "high"
+  },
+  "Butt_Lift_Bridge": {
+   "oed": "glute-bridge",
+   "confidence": "high"
+  },
+  "Cable_Crossover": {
+   "oed": "cable-standing-chest-fly",
+   "confidence": "high",
+   "note": "alias Cable Crossover"
+  },
+  "Cable_Crunch": {
+   "oed": "cable-kneeling-crunch",
+   "confidence": "high"
+  },
+  "Calf_Raises_-_With_Bands": {
+   "oed": "band-standing-calf-raise",
+   "confidence": "high",
+   "note": "standing on band, ends at shoulders"
+  },
+  "Calf_Stretch_Hands_Against_Wall": {
+   "oed": "standing-calf-stretch",
+   "confidence": "high",
+   "note": "alias Wall Calf Stretch"
+  },
+  "Chair_Lower_Back_Stretch": {
+   "oed": "seated-lower-back-stretch",
+   "confidence": "high",
+   "note": "alias Chair Lower Back Stretch"
+  },
+  "Childs_Pose": {
+   "oed": "childs-pose",
+   "confidence": "high"
+  },
+  "Chin-Up": {
+   "oed": "chin-up",
+   "confidence": "high"
+  },
+  "Clock_Push-Up": {
+   "oed": "clock-push-up",
+   "confidence": "high"
+  },
+  "Cocoons": {
+   "oed": "tuck-crunch",
+   "confidence": "medium",
+   "note": "alias Cocoon Crunch"
+  },
+  "Concentration_Curls": {
+   "oed": "dumbbell-concentration-curl",
+   "confidence": "high"
+  },
+  "Cross-Body_Crunch": {
+   "oed": "oblique-crunch",
+   "confidence": "high",
+   "note": "alias Cross-Body Crunch"
+  },
+  "Cross_Body_Hammer_Curl": {
+   "oed": "dumbbell-cross-body-hammer-curl",
+   "confidence": "high"
+  },
+  "Crunches": {
+   "oed": "crunch",
+   "confidence": "high"
+  },
+  "Cuban_Press": {
+   "oed": "dumbbell-cuban-press",
+   "confidence": "high"
+  },
+  "Dead_Bug": {
+   "oed": "dead-bug",
+   "confidence": "high"
+  },
+  "Decline_Push-Up": {
+   "oed": "decline-push-up",
+   "confidence": "high"
+  },
+  "Dips_-_Triceps_Version": {
+   "oed": "triceps-dip",
+   "confidence": "high",
+   "note": "upright parallel-bar dip"
+  },
+  "Double_Kettlebell_Alternating_Hang_Clean": {
+   "oed": "kettlebell-alternating-hang-clean",
+   "confidence": "high",
+   "note": "two bells, alternate cleans"
+  },
+  "Double_Kettlebell_Jerk": {
+   "oed": "kettlebell-double-jerk",
+   "confidence": "high"
+  },
+  "Double_Kettlebell_Push_Press": {
+   "oed": "kettlebell-double-push-press",
+   "confidence": "high"
+  },
+  "Double_Kettlebell_Snatch": {
+   "oed": "kettlebell-double-snatch",
+   "confidence": "high"
+  },
+  "Double_Kettlebell_Windmill": {
+   "oed": "kettlebell-double-windmill",
+   "confidence": "high"
+  },
+  "Dumbbell_Alternate_Bicep_Curl": {
+   "oed": "dumbbell-alternating-curl",
+   "confidence": "high"
+  },
+  "Dumbbell_Bench_Press": {
+   "oed": "dumbbell-bench-press",
+   "confidence": "high"
+  },
+  "Dumbbell_Bicep_Curl": {
+   "oed": "dumbbell-curl",
+   "confidence": "high"
+  },
+  "Dumbbell_Clean": {
+   "oed": "dumbbell-clean",
+   "confidence": "high"
+  },
+  "Dumbbell_Floor_Press": {
+   "oed": "dumbbell-floor-press",
+   "confidence": "high"
+  },
+  "Dumbbell_Flyes": {
+   "oed": "dumbbell-fly",
+   "confidence": "high"
+  },
+  "Dumbbell_Incline_Shoulder_Raise": {
+   "oed": "dumbbell-incline-scapular-press",
+   "confidence": "high",
+   "note": "incline, straight arms, shoulders reach up"
+  },
+  "Dumbbell_Lunges": {
+   "oed": "dumbbell-forward-lunge",
+   "confidence": "high"
+  },
+  "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise": {
+   "oed": "dumbbell-lying-single-arm-reverse-fly",
+   "confidence": "medium",
+   "note": "chest-down one-arm rear raise (15 deg vs flat bench)"
+  },
+  "Dumbbell_Lying_Rear_Lateral_Raise": {
+   "oed": "dumbbell-incline-reverse-fly",
+   "confidence": "high",
+   "note": "chest down on low incline"
+  },
+  "Dumbbell_One-Arm_Shoulder_Press": {
+   "oed": "dumbbell-single-arm-shoulder-press",
+   "confidence": "medium",
+   "note": "upstream allows seated or standing"
+  },
+  "Dumbbell_One-Arm_Triceps_Extension": {
+   "oed": "dumbbell-single-arm-overhead-triceps-extension",
+   "confidence": "high"
+  },
+  "Dumbbell_One-Arm_Upright_Row": {
+   "oed": "dumbbell-single-arm-upright-row",
+   "confidence": "high"
+  },
+  "Dumbbell_Rear_Lunge": {
+   "oed": "dumbbell-reverse-lunge",
+   "confidence": "high"
+  },
+  "Dumbbell_Scaption": {
+   "oed": "dumbbell-scaption-raise",
+   "confidence": "high"
+  },
+  "Dumbbell_Seated_One-Leg_Calf_Raise": {
+   "oed": "dumbbell-seated-single-leg-calf-raise",
+   "confidence": "high"
+  },
+  "Dumbbell_Shoulder_Press": {
+   "oed": "dumbbell-seated-shoulder-press",
+   "confidence": "high",
+   "note": "seated on bench"
+  },
+  "Dumbbell_Shrug": {
+   "oed": "dumbbell-shrug",
+   "confidence": "high"
+  },
+  "Dumbbell_Side_Bend": {
+   "oed": "dumbbell-side-bend",
+   "confidence": "high"
+  },
+  "Dumbbell_Squat": {
+   "oed": "dumbbell-squat",
+   "confidence": "high"
+  },
+  "Dumbbell_Squat_To_A_Bench": {
+   "oed": "dumbbell-box-squat",
+   "confidence": "high"
+  },
+  "Dumbbell_Step_Ups": {
+   "oed": "dumbbell-step-up",
+   "confidence": "high"
+  },
+  "Dynamic_Chest_Stretch": {
+   "oed": "dynamic-chest-stretch",
+   "confidence": "high",
+   "note": "straight-arm open and close"
+  },
+  "External_Rotation": {
+   "oed": "dumbbell-side-lying-external-rotation",
+   "confidence": "high"
+  },
+  "External_Rotation_with_Band": {
+   "oed": "band-external-rotation",
+   "confidence": "high"
+  },
+  "Farmers_Walk": {
+   "oed": "dumbbell-farmers-walk",
+   "confidence": "high"
+  },
+  "Flat_Bench_Leg_Pull-In": {
+   "oed": "bench-knee-tuck",
+   "confidence": "high"
+  },
+  "Flat_Bench_Lying_Leg_Raise": {
+   "oed": "bench-lying-leg-raise",
+   "confidence": "high"
+  },
+  "Floor_Glute-Ham_Raise": {
+   "oed": "nordic-hamstring-curl",
+   "confidence": "high",
+   "note": "kneeling, feet held"
+  },
+  "Freehand_Jump_Squat": {
+   "oed": "jump-squat",
+   "confidence": "medium",
+   "note": "arms crossed upstream, same jump squat"
+  },
+  "Frog_Sit-Ups": {
+   "oed": "butterfly-sit-up",
+   "confidence": "medium",
+   "note": "soles together sit-up"
+  },
+  "Front_Leg_Raises": {
+   "oed": "front-to-back-leg-swing",
+   "confidence": "high"
+  },
+  "Front_Squats_With_Two_Kettlebells": {
+   "oed": "kettlebell-front-squat",
+   "confidence": "high"
+  },
+  "Front_Two-Dumbbell_Raise": {
+   "oed": "dumbbell-front-raise",
+   "confidence": "high"
+  },
+  "Gironda_Sternum_Chins": {
+   "oed": "sternum-chin-up",
+   "confidence": "high"
+  },
+  "Glute_Kickback": {
+   "oed": "donkey-kick",
+   "confidence": "high",
+   "note": "kneeling bent-knee kickback"
+  },
+  "Goblet_Squat": {
+   "oed": "kettlebell-goblet-squat",
+   "confidence": "high"
+  },
+  "Gorilla_Chin_Crunch": {
+   "oed": "gorilla-chin-up",
+   "confidence": "medium",
+   "note": "chin-up with knee raise"
+  },
+  "Hammer_Curls": {
+   "oed": "dumbbell-hammer-curl",
+   "confidence": "high"
+  },
+  "Hamstring_Stretch": {
+   "oed": "lying-hamstring-stretch",
+   "confidence": "high",
+   "note": "supine, leg up"
+  },
+  "Handstand_Push-Ups": {
+   "oed": "handstand-push-up",
+   "confidence": "high"
+  },
+  "Hanging_Leg_Raise": {
+   "oed": "hanging-leg-raise",
+   "confidence": "high"
+  },
+  "Hanging_Pike": {
+   "oed": "toes-to-bar",
+   "confidence": "high",
+   "note": "alias Hanging Pike"
+  },
+  "Hip_Extension_with_Bands": {
+   "oed": "band-glute-kickback",
+   "confidence": "high",
+   "note": "standing, band on ankle, leg back"
+  },
+  "Hug_Knees_To_Chest": {
+   "oed": "knees-to-chest-stretch",
+   "confidence": "high"
+  },
+  "Inchworm": {
+   "oed": "inchworm",
+   "confidence": "high"
+  },
+  "Incline_Dumbbell_Press": {
+   "oed": "dumbbell-incline-bench-press",
+   "confidence": "high"
+  },
+  "Incline_Push-Up": {
+   "oed": "incline-push-up",
+   "confidence": "high"
+  },
+  "Incline_Push-Up_Close-Grip": {
+   "oed": "incline-close-grip-push-up",
+   "confidence": "high"
+  },
+  "Incline_Push-Up_Medium": {
+   "oed": "incline-push-up",
+   "confidence": "high"
+  },
+  "Incline_Push-Up_Reverse_Grip": {
+   "oed": "incline-reverse-grip-push-up",
+   "confidence": "high"
+  },
+  "Internal_Rotation_with_Band": {
+   "oed": "band-internal-rotation",
+   "confidence": "high"
+  },
+  "Inverted_Row": {
+   "oed": "inverted-row",
+   "confidence": "high"
+  },
+  "Iron_Crosses_stretch": {
+   "oed": "prone-scorpion",
+   "confidence": "high",
+   "note": "face down, arms in T, leg across back"
+  },
+  "Isometric_Chest_Squeezes": {
+   "oed": "isometric-chest-squeeze",
+   "confidence": "high"
+  },
+  "Isometric_Neck_Exercise_-_Sides": {
+   "oed": "isometric-neck-press",
+   "confidence": "medium",
+   "note": "animation shows hand-on-side-of-head holds (four-way press)"
+  },
+  "Jackknife_Sit-Up": {
+   "oed": "v-up",
+   "confidence": "high",
+   "note": "alias Jackknife Sit-Up"
+  },
+  "Jumping_Jacks": {
+   "oed": "jumping-jack",
+   "confidence": "high"
+  },
+  "Kettlebell_Arnold_Press": {
+   "oed": "kettlebell-arnold-press",
+   "confidence": "high"
+  },
+  "Kettlebell_Figure_8": {
+   "oed": "kettlebell-figure-8",
+   "confidence": "high"
+  },
+  "Kettlebell_Halo": {
+   "oed": "kettlebell-halo",
+   "confidence": "high"
+  },
+  "Kettlebell_Hang_Clean": {
+   "oed": "kettlebell-hang-clean",
+   "confidence": "high"
+  },
+  "Kettlebell_One-Legged_Deadlift": {
+   "oed": "kettlebell-single-leg-deadlift",
+   "confidence": "high"
+  },
+  "Kettlebell_Pistol_Squat": {
+   "oed": "kettlebell-pistol-squat",
+   "confidence": "high"
+  },
+  "Kettlebell_Seesaw_Press": {
+   "oed": "kettlebell-alternating-overhead-press",
+   "confidence": "high",
+   "note": "alias Kettlebell Seesaw Press"
+  },
+  "Kettlebell_Sumo_High_Pull": {
+   "oed": "kettlebell-sumo-high-pull",
+   "confidence": "high"
+  },
+  "Kettlebell_Thruster": {
+   "oed": "kettlebell-thruster",
+   "confidence": "high",
+   "note": "two bells"
+  },
+  "Kettlebell_Turkish_Get-Up_Lunge_style": {
+   "oed": "kettlebell-turkish-get-up",
+   "confidence": "high",
+   "note": "dataset get-up passes through the kneeling lunge"
+  },
+  "Kettlebell_Windmill": {
+   "oed": "kettlebell-windmill",
+   "confidence": "high"
+  },
+  "Knee_Circles": {
+   "oed": "knee-circle",
+   "confidence": "high"
+  },
+  "Knee_Tuck_Jump": {
+   "oed": "tuck-jump",
+   "confidence": "high",
+   "note": "alias Knee Tuck Jump"
+  },
+  "Kneeling_Forearm_Stretch": {
+   "oed": "quadruped-wrist-stretch",
+   "confidence": "high",
+   "note": "palms flat, fingers back, lean back"
+  },
+  "Kneeling_Hip_Flexor": {
+   "oed": "kneeling-hip-flexor-stretch",
+   "confidence": "high"
+  },
+  "Lateral_Bound": {
+   "oed": "skater-hop",
+   "confidence": "medium",
+   "note": "lateral bound leg to leg"
+  },
+  "Lateral_Raise_-_With_Bands": {
+   "oed": "band-lateral-raise",
+   "confidence": "high"
+  },
+  "Leg-Up_Hamstring_Stretch": {
+   "oed": "lying-hamstring-stretch",
+   "confidence": "high"
+  },
+  "Leg_Extensions": {
+   "oed": "leg-extension",
+   "confidence": "high"
+  },
+  "Leg_Press": {
+   "oed": "leg-press",
+   "confidence": "high"
+  },
+  "Lower_Back_Curl": {
+   "oed": "floor-back-extension",
+   "confidence": "medium",
+   "note": "prone back extension, arm position differs"
+  },
+  "Lunge_Pass_Through": {
+   "oed": "kettlebell-lunge-pass-through",
+   "confidence": "high"
+  },
+  "Lying_Dumbbell_Tricep_Extension": {
+   "oed": "dumbbell-lying-triceps-extension",
+   "confidence": "high",
+   "note": "palms in"
+  },
+  "Lying_Leg_Curls": {
+   "oed": "lying-leg-curl",
+   "confidence": "high"
+  },
+  "Lying_One-Arm_Lateral_Raise": {
+   "oed": "dumbbell-lying-single-arm-reverse-fly",
+   "confidence": "high",
+   "note": "chest down on flat bench, one arm"
+  },
+  "Lying_Rear_Delt_Raise": {
+   "oed": "dumbbell-lying-reverse-fly",
+   "confidence": "high",
+   "note": "chest down on flat bench"
+  },
+  "Lying_Supine_Dumbbell_Curl": {
+   "oed": "dumbbell-lying-curl",
+   "confidence": "medium",
+   "note": "face-up curl on flat bench"
+  },
+  "Mixed_Grip_Chin": {
+   "oed": "mixed-grip-pull-up",
+   "confidence": "high"
+  },
+  "Monster_Walk": {
+   "oed": "band-monster-walk",
+   "confidence": "high"
+  },
+  "Mountain_Climbers": {
+   "oed": "mountain-climber",
+   "confidence": "high"
+  },
+  "On_Your_Side_Quad_Stretch": {
+   "oed": "lying-quad-stretch",
+   "confidence": "high"
+  },
+  "One-Arm_Flat_Bench_Dumbbell_Flye": {
+   "oed": "dumbbell-single-arm-fly",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Clean_and_Jerk": {
+   "oed": "kettlebell-single-arm-clean-and-jerk",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Floor_Press": {
+   "oed": "kettlebell-single-arm-floor-press",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Jerk": {
+   "oed": "kettlebell-single-arm-jerk",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Push_Press": {
+   "oed": "kettlebell-single-arm-push-press",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Row": {
+   "oed": "kettlebell-single-arm-row",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Snatch": {
+   "oed": "kettlebell-single-arm-snatch",
+   "confidence": "high"
+  },
+  "One-Arm_Kettlebell_Swings": {
+   "oed": "kettlebell-single-arm-swing",
+   "confidence": "high"
+  },
+  "One_Arm_Chin-Up": {
+   "oed": "single-arm-chin-up",
+   "confidence": "high"
+  },
+  "One_Arm_Dumbbell_Bench_Press": {
+   "oed": "dumbbell-single-arm-bench-press",
+   "confidence": "high"
+  },
+  "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench": {
+   "oed": "dumbbell-reverse-wrist-curl",
+   "confidence": "high",
+   "note": "kneeling at bench, palms down"
+  },
+  "Plank": {
+   "oed": "plank",
+   "confidence": "high"
+  },
+  "Plie_Dumbbell_Squat": {
+   "oed": "dumbbell-sumo-squat",
+   "confidence": "high",
+   "note": "alias Dumbbell Plie Squat"
+  },
+  "Plyo_Kettlebell_Pushups": {
+   "oed": "kettlebell-plyometric-push-up",
+   "confidence": "high"
+  },
+  "Plyo_Push-up": {
+   "oed": "plyometric-push-up",
+   "confidence": "high"
+  },
+  "Pullups": {
+   "oed": "pull-up",
+   "confidence": "high"
+  },
+  "Push-Up_Wide": {
+   "oed": "wide-grip-push-up",
+   "confidence": "high"
+  },
+  "Push-Ups_-_Close_Triceps_Position": {
+   "oed": "close-grip-push-up",
+   "confidence": "high"
+  },
+  "Push-Ups_With_Feet_Elevated": {
+   "oed": "decline-push-up",
+   "confidence": "high",
+   "note": "alias Feet-Elevated Push-Up"
+  },
+  "Push_Up_to_Side_Plank": {
+   "oed": "push-up-to-side-plank",
+   "confidence": "high"
+  },
+  "Pushups": {
+   "oed": "push-up",
+   "confidence": "high"
+  },
+  "Quad_Stretch": {
+   "oed": "lying-quad-stretch",
+   "confidence": "medium",
+   "note": "side-lying quad stretch (upstream uses a belt)"
+  },
+  "Reverse_Crunch": {
+   "oed": "reverse-crunch",
+   "confidence": "high"
+  },
+  "Reverse_Flyes": {
+   "oed": "dumbbell-incline-reverse-fly",
+   "confidence": "high",
+   "note": "chest on incline bench"
+  },
+  "Romanian_Deadlift": {
+   "oed": "barbell-romanian-deadlift",
+   "confidence": "high"
+  },
+  "Russian_Twist": {
+   "oed": "russian-twist",
+   "confidence": "medium",
+   "note": "feet anchored and arms straight upstream"
+  },
+  "Scapular_Pull-Up": {
+   "oed": "scapular-pull-up",
+   "confidence": "high"
+  },
+  "Scissors_Jump": {
+   "oed": "scissor-jump",
+   "confidence": "high"
+  },
+  "Seated_Cable_Rows": {
+   "oed": "cable-seated-row",
+   "confidence": "high"
+  },
+  "Seated_Calf_Stretch": {
+   "oed": "seated-calf-stretch",
+   "confidence": "high",
+   "note": "towel calf stretch"
+  },
+  "Seated_Dumbbell_Curl": {
+   "oed": "dumbbell-seated-curl",
+   "confidence": "high"
+  },
+  "Seated_Dumbbell_Palms-Up_Wrist_Curl": {
+   "oed": "dumbbell-wrist-curl",
+   "confidence": "high",
+   "note": "alias Seated/Palms-Up Dumbbell Wrist Curl"
+  },
+  "Seated_Dumbbell_Press": {
+   "oed": "dumbbell-seated-shoulder-press",
+   "confidence": "high"
+  },
+  "Seated_Flat_Bench_Leg_Pull-In": {
+   "oed": "seated-leg-raise",
+   "confidence": "medium",
+   "note": "seated on bench, legs extend and tuck"
+  },
+  "Seated_Leg_Tucks": {
+   "oed": "seated-knee-tuck",
+   "confidence": "high"
+  },
+  "Seated_Side_Lateral_Raise": {
+   "oed": "dumbbell-seated-lateral-raise",
+   "confidence": "high"
+  },
+  "Seated_Triceps_Press": {
+   "oed": "dumbbell-seated-overhead-triceps-extension",
+   "confidence": "high"
+  },
+  "Shadow_Boxing": {
+   "oed": "shadowboxing",
+   "confidence": "high"
+  },
+  "Shoulder_Circles": {
+   "oed": "shoulder-roll",
+   "confidence": "high",
+   "note": "alias Shoulder Circles"
+  },
+  "Shoulder_Press_-_With_Bands": {
+   "oed": "band-shoulder-press",
+   "confidence": "high"
+  },
+  "Shoulder_Stretch": {
+   "oed": "cross-body-shoulder-stretch",
+   "confidence": "high"
+  },
+  "Side_Bridge": {
+   "oed": "side-plank",
+   "confidence": "high",
+   "note": "alias Side Bridge"
+  },
+  "Side_Lateral_Raise": {
+   "oed": "dumbbell-lateral-raise",
+   "confidence": "high"
+  },
+  "Side_Laterals_to_Front_Raise": {
+   "oed": "dumbbell-lateral-to-front-raise",
+   "confidence": "high"
+  },
+  "Side_Lying_Groin_Stretch": {
+   "oed": "side-lying-adductor-stretch",
+   "confidence": "medium",
+   "note": "side-lying, top leg raised and held"
+  },
+  "Side_Neck_Stretch": {
+   "oed": "lateral-neck-stretch",
+   "confidence": "high",
+   "note": "alias Side Neck Stretch"
+  },
+  "Single-Arm_Push-Up": {
+   "oed": "single-arm-push-up",
+   "confidence": "high"
+  },
+  "Single_Leg_Glute_Bridge": {
+   "oed": "single-leg-glute-bridge",
+   "confidence": "high"
+  },
+  "Sit-Up": {
+   "oed": "sit-up",
+   "confidence": "high"
+  },
+  "Speed_Band_Overhead_Triceps": {
+   "oed": "band-overhead-triceps-extension",
+   "confidence": "medium",
+   "note": "upstream allows standing on the band"
+  },
+  "Split_Jump": {
+   "oed": "jumping-lunge",
+   "confidence": "high",
+   "note": "alias Split Jump"
+  },
+  "Split_Squat_with_Dumbbells": {
+   "oed": "dumbbell-bulgarian-split-squat",
+   "confidence": "high",
+   "note": "rear foot elevated"
+  },
+  "Split_Squats": {
+   "oed": "jumping-lunge",
+   "confidence": "medium",
+   "note": "upstream jumps into the split and reverses"
+  },
+  "Squats_-_With_Bands": {
+   "oed": "band-squat",
+   "confidence": "high"
+  },
+  "Standing_Alternating_Dumbbell_Press": {
+   "oed": "dumbbell-alternating-shoulder-press",
+   "confidence": "high"
+  },
+  "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": {
+   "oed": "dumbbell-single-arm-triceps-kickback",
+   "confidence": "medium",
+   "note": "bent-over one-arm kickback"
+  },
+  "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": {
+   "oed": "dumbbell-triceps-kickback",
+   "confidence": "high"
+  },
+  "Standing_Cable_Wood_Chop": {
+   "oed": "cable-high-to-low-woodchop",
+   "confidence": "high",
+   "note": "high pulley chop"
+  },
+  "Standing_Dumbbell_Calf_Raise": {
+   "oed": "dumbbell-standing-calf-raise",
+   "confidence": "high"
+  },
+  "Standing_Dumbbell_Press": {
+   "oed": "dumbbell-shoulder-press",
+   "confidence": "high"
+  },
+  "Standing_Dumbbell_Reverse_Curl": {
+   "oed": "dumbbell-reverse-curl",
+   "confidence": "high"
+  },
+  "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head": {
+   "oed": "dumbbell-overhead-front-raise",
+   "confidence": "high"
+  },
+  "Standing_Dumbbell_Triceps_Extension": {
+   "oed": "dumbbell-overhead-triceps-extension",
+   "confidence": "high"
+  },
+  "Standing_Dumbbell_Upright_Row": {
+   "oed": "dumbbell-upright-row",
+   "confidence": "high"
+  },
+  "Standing_Hip_Circles": {
+   "oed": "hip-circle",
+   "confidence": "high"
+  },
+  "Standing_Lateral_Stretch": {
+   "oed": "standing-side-stretch",
+   "confidence": "high",
+   "note": "alias"
+  },
+  "Standing_Long_Jump": {
+   "oed": "broad-jump",
+   "confidence": "high",
+   "note": "alias"
+  },
+  "Standing_One-Arm_Dumbbell_Triceps_Extension": {
+   "oed": "dumbbell-single-arm-overhead-triceps-extension",
+   "confidence": "high"
+  },
+  "Standing_Pelvic_Tilt": {
+   "oed": "standing-pelvic-tilt",
+   "confidence": "high"
+  },
+  "Standing_Toe_Touches": {
+   "oed": "standing-toe-touch-stretch",
+   "confidence": "high"
+  },
+  "Star_Jump": {
+   "oed": "star-jump",
+   "confidence": "high"
+  },
+  "Stiff-Legged_Dumbbell_Deadlift": {
+   "oed": "dumbbell-stiff-leg-deadlift",
+   "confidence": "high"
+  },
+  "Superman": {
+   "oed": "superman",
+   "confidence": "high"
+  },
+  "Tate_Press": {
+   "oed": "dumbbell-tate-press",
+   "confidence": "high"
+  },
+  "The_Straddle": {
+   "oed": "seated-straddle-stretch",
+   "confidence": "high"
+  },
+  "Tricep_Dumbbell_Kickback": {
+   "oed": "dumbbell-triceps-kickback",
+   "confidence": "high"
+  },
+  "Triceps_Pushdown": {
+   "oed": "cable-triceps-pushdown",
+   "confidence": "high"
+  },
+  "Triceps_Stretch": {
+   "oed": "overhead-triceps-stretch",
+   "confidence": "high"
+  },
+  "Tuck_Crunch": {
+   "oed": "tuck-crunch",
+   "confidence": "high"
+  },
+  "Two-Arm_Kettlebell_Clean": {
+   "oed": "kettlebell-double-clean",
+   "confidence": "high",
+   "note": "alias Two-Arm Kettlebell Clean"
+  },
+  "Two-Arm_Kettlebell_Jerk": {
+   "oed": "kettlebell-double-jerk",
+   "confidence": "high"
+  },
+  "Two-Arm_Kettlebell_Military_Press": {
+   "oed": "kettlebell-double-overhead-press",
+   "confidence": "high",
+   "note": "alias Double Kettlebell Military Press"
+  },
+  "Two-Arm_Kettlebell_Row": {
+   "oed": "kettlebell-bent-over-row",
+   "confidence": "high",
+   "note": "alias Two-Arm Kettlebell Row"
+  },
+  "Upper_Back_Stretch": {
+   "oed": "upper-back-stretch",
+   "confidence": "high"
+  },
+  "Wide-Grip_Lat_Pulldown": {
+   "oed": "lat-pulldown",
+   "confidence": "medium",
+   "note": "wide vs just-outside-shoulder grip"
+  },
+  "Wide-Grip_Rear_Pull-Up": {
+   "oed": "behind-the-neck-pull-up",
+   "confidence": "high",
+   "note": "wide grip pull-up behind the neck"
+  },
+  "Worlds_Greatest_Stretch": {
+   "oed": "worlds-greatest-stretch",
+   "confidence": "high"
+  },
+  "Wrist_Circles": {
+   "oed": "wrist-circle",
+   "confidence": "high"
+  },
+  "Zottman_Curl": {
+   "oed": "dumbbell-zottman-curl",
+   "confidence": "high"
+  }
+ },
+ "unmatched": {
+  "3_4_Sit-Up": "partial-range sit-up; dataset only has full sit-up",
+  "90_90_Hamstring": "no equivalent",
+  "Alternate_Hammer_Curl": "alternating standing; dataset has simultaneous or seated alternating only",
+  "Alternating_Deltoid_Raise": "unclear variation",
+  "Around_The_Worlds": "lying on bench; dataset version is standing",
+  "Band_Good_Morning_Pull_Through": "band around neck from a post; dataset pull-through is between the legs",
+  "Band_Hip_Adductions": "dataset only cable/machine adduction",
+  "Band_Skull_Crusher": "no band lying triceps extension",
+  "Bench_Jump": "jump over the bench and back; dataset only has jumps onto a box",
+  "Bent-Arm_Dumbbell_Pullover": "across-bench bent-arm pullover; dataset is lengthwise straight-arm",
+  "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench": "head supported on incline bench; dataset version unsupported",
+  "Bodyweight_Mid_Row": "hanging tuck row on bar, no equivalent",
+  "Bottoms_Up": "tuck then legs-up hip lift; no exact equivalent",
+  "Butt-Ups": "no equivalent",
+  "Calf_Stretch_Elbows_Against_Wall": "elbows-on-wall variant not in dataset",
+  "Cat_Stretch": "static rounded-back hold; dataset cat-cow alternates arch and round",
+  "Chair_Leg_Extended_Stretch": "no equivalent",
+  "Chair_Upper_Body_Stretch": "no equivalent",
+  "Chest_And_Front_Of_Shoulder_Stretch": "broomstick behind head; dataset only band pass-through",
+  "Chin_To_Chest_Stretch": "no equivalent",
+  "Close-Grip_Dumbbell_Press": "across-bench setup; dataset close-grip press is lengthwise",
+  "Cross_Over_-_With_Bands": "no band chest fly in dataset",
+  "Crossover_Reverse_Lunge": "reverse lunge with twist; dataset twist lunge steps forward",
+  "Crunch_-_Hands_Overhead": "no equivalent",
+  "Dancers_Stretch": "no equivalent",
+  "Double_Leg_Butt_Kick": "no equivalent (dataset butt kick is a run)",
+  "Dumbbell_Bench_Press_with_Neutral_Grip": "flat neutral-grip press not in dataset",
+  "Dumbbell_Lying_Pronation": "face-down forearm pronation not in dataset",
+  "Dumbbell_Lying_Supination": "side-lying forearm supination not in dataset",
+  "Dumbbell_Raise": "unclear raise variant",
+  "Dumbbell_Tricep_Extension_-Pronated_Grip": "palms-forward grip; dataset lying extension is palms-in",
+  "Dynamic_Back_Stretch": "no equivalent",
+  "Elbow_Circles": "no equivalent",
+  "Elbow_to_Knee": "crossed-leg twisting crunch not in dataset",
+  "Elbows_Back": "no equivalent",
+  "Extended_Range_One-Arm_Kettlebell_Floor_Press": "extended-range rolling variant",
+  "Fast_Skipping": "dataset skips are A-skip/power skip drills",
+  "Flutter_Kicks": "prone on bench; dataset flutter kick is supine",
+  "Frog_Hops": "no equivalent",
+  "Front_Dumbbell_Raise": "alternating standing; dataset alternating front raise is seated",
+  "Groin_and_Back_Stretch": "no equivalent",
+  "Groiners": "no equivalent",
+  "Hip_Circles_prone": "on all fours; dataset hip circle is standing",
+  "Hip_Flexion_with_Band": "ankle-band knee drive not in dataset",
+  "IT_Band_and_Glute_Stretch": "no equivalent",
+  "Incline_Push-Up_Wide": "wide-hand incline not in dataset",
+  "Intermediate_Groin_Stretch": "no equivalent",
+  "Intermediate_Hip_Flexor_and_Quad_Stretch": "no equivalent",
+  "Iron_Cross": "no equivalent",
+  "Isometric_Neck_Exercise_-_Front_And_Back": "dataset four-way animation mostly shows side presses",
+  "Isometric_Wipers": "no equivalent",
+  "Janda_Sit-Up": "no equivalent",
+  "Kettlebell_Dead_Clean": "single-bell dead clean from floor not in dataset",
+  "Kettlebell_Halo_With_Overhead_Extension": "halo combined with extension; not in dataset",
+  "Kettlebell_Overhead_Triceps_Extension": "no kettlebell overhead extension in dataset",
+  "Kettlebell_Pass_Between_The_Legs": "W-pattern pass; dataset figure-8 differs",
+  "Kettlebell_Pirate_Ships": "no equivalent",
+  "Kettlebell_Seated_Press": "single bell seated on floor; dataset seated press is double on bench",
+  "Kettlebell_Turkish_Get-Up_Squat_style": "squat-style get-up not in dataset",
+  "Knee_Across_The_Body": "single-knee version; dataset twist drops both knees",
+  "Leg-Over_Floor_Press": "leg-over variant not in dataset",
+  "Leg_Lift": "standing leg curl-style lift; unclear",
+  "Leg_Pull-In": "lying knee pull-in on floor; dataset versions seated or on bench",
+  "Looking_At_Ceiling": "no equivalent",
+  "Lying_Crossover": "partner stretch",
+  "Middle_Back_Stretch": "static standing twist hold",
+  "Oblique_Crunches": "feet-elevated shoulder lift; not dataset's twisting crunch",
+  "Oblique_Crunches_-_On_The_Floor": "side-lying crunch not in dataset",
+  "On-Your-Back_Quad_Stretch": "no equivalent",
+  "One-Arm_Dumbbell_Row": "knee and hand on bench; dataset one-arm row is standing with hand on thigh",
+  "One-Arm_Kettlebell_Clean": "full clean from floor; dataset single-arm clean is from the hang",
+  "One-Arm_Kettlebell_Military_Press_To_The_Side": "press to the side variant",
+  "One-Arm_Kettlebell_Para_Press": "para press variant",
+  "One-Arm_Kettlebell_Split_Jerk": "split stance jerk variant",
+  "One-Arm_Kettlebell_Split_Snatch": "split stance snatch variant",
+  "One-Arm_Open_Palm_Kettlebell_Clean": "open-palm flip not in dataset",
+  "One-Arm_Overhead_Kettlebell_Squats": "no kettlebell overhead squat",
+  "One_Arm_Against_Wall": "no equivalent",
+  "One_Arm_Pronated_Dumbbell_Triceps_Extension": "pronated grip; dataset lying one-arm extension is palm in",
+  "One_Arm_Supinated_Dumbbell_Triceps_Extension": "supinated grip; dataset lying one-arm extension is palm in",
+  "One_Half_Locust": "no equivalent",
+  "One_Handed_Hang": "feet on floor assisted hang",
+  "One_Knee_To_Chest": "single knee; dataset pulls both knees",
+  "Open_Palm_Kettlebell_Clean": "open-palm flip not in dataset",
+  "Overhead_Stretch": "no equivalent",
+  "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench": "kneeling at bench; dataset palms-up dumbbell curl is seated",
+  "Pelvic_Tilt_Into_Bridge": "no equivalent",
+  "Peroneals_Stretch": "no equivalent",
+  "Posterior_Tibialis_Stretch": "no equivalent",
+  "Power_Partials": "no equivalent",
+  "Pushups_Close_and_Wide_Hand_Positions": "combined close/wide variant",
+  "Rear_Leg_Raises": "straight-leg quadruped raise; dataset donkey kick is bent-knee",
+  "Rocket_Jump": "no equivalent",
+  "Round_The_World_Shoulder_Stretch": "broomstick variant",
+  "Runners_Stretch": "upstream pushes hips up into a hamstring stretch; dataset is the hip-flexor lunge",
+  "Scissor_Kick": "unclear plane of scissor",
+  "Seated_Band_Hamstring_Curl": "no band seated curl",
+  "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": "seated bent-over variant",
+  "Seated_Bent-Over_Rear_Delt_Raise": "seated dumbbell version; dataset only has the cable seated reverse fly",
+  "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": "seated bent-over variant",
+  "Seated_Dumbbell_Inner_Biceps_Curl": "no equivalent",
+  "Seated_Dumbbell_Palms-Down_Wrist_Curl": "seated dumbbell palms-down curl not in dataset",
+  "Seated_Floor_Hamstring_Stretch": "single-leg version; dataset folds over both legs",
+  "Seated_Hamstring_and_Calf_Stretch": "belt version not in dataset",
+  "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl": "forearm-on-thigh setup; dataset rests forearm on bench",
+  "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl": "forearm-on-thigh setup; dataset rests forearm on bench",
+  "Seated_Overhead_Stretch": "no equivalent",
+  "See-Saw_Press_Alternating_Side_Press": "side-bend press not in dataset",
+  "Shoulder_Raise": "bodyweight shrug not in dataset",
+  "Side-Lying_Floor_Stretch": "no equivalent",
+  "Side_Jackknife": "no equivalent",
+  "Side_Leg_Raises": "standing side swing; unclear match between dataset raise and swing",
+  "Side_Standing_Long_Jump": "lateral jump not in dataset",
+  "Side_To_Side_Chins": "closest is archer pull-up, not the same",
+  "Side_Wrist_Pull": "no equivalent",
+  "Single_Dumbbell_Raise": "two-hand single-dumbbell raise not in dataset",
+  "Single_Leg_Butt_Kick": "no equivalent",
+  "Sit_Squats": "partial squat stretch",
+  "Spell_Caster": "no equivalent",
+  "Spider_Crawl": "no equivalent",
+  "Spinal_Stretch": "no equivalent",
+  "Standing_Biceps_Stretch": "hands clasped behind back; dataset biceps stretch uses a wall despite the alias",
+  "Standing_Concentration_Curl": "no equivalent",
+  "Standing_Elevated_Quad_Stretch": "no equivalent",
+  "Standing_Gastrocnemius_Calf_Stretch": "heel on step, toe grab",
+  "Standing_Hamstring_and_Calf_Stretch": "belt version not in dataset",
+  "Standing_Hip_Flexors": "no equivalent",
+  "Standing_Inner-Biceps_Curl": "no equivalent",
+  "Standing_Palms-In_Dumbbell_Press": "unclear start position",
+  "Standing_Soleus_And_Achilles_Stretch": "no-wall version; dataset soleus stretch uses a wall",
+  "Standing_Towel_Triceps_Extension": "dataset version needs a partner",
+  "Step-up_with_Knee_Raise": "knee-raise step-up not in dataset",
+  "Stomach_Vacuum": "no equivalent",
+  "Straight-Arm_Dumbbell_Pullover": "across-bench setup; dataset pullover is lengthwise",
+  "Toe_Touchers": "no equivalent",
+  "Tricep_Side_Stretch": "no equivalent",
+  "Upper_Back-Leg_Grab": "no equivalent",
+  "Upright_Row_-_With_Bands": "no band upright row",
+  "Upward_Stretch": "no equivalent",
+  "Vertical_Swing": "no dumbbell swing",
+  "Wind_Sprints": "no equivalent",
+  "Windmills": "bodyweight stretch, not the kettlebell windmill"
+ }
+}

@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { filterLibrary, LIBRARY, LIBRARY_BY_ID, normalizeSearch, PATTERNS } from '../src/lib/library';
 import { MUSCLES } from '../src/lib/types';
@@ -34,6 +34,28 @@ describe('exercise library', () => {
     for (const e of LIBRARY) {
       expect(e.frames.length).toBe(2);
       for (const f of e.frames) expect(existsSync(pub(f)), f).toBe(true);
+    }
+  });
+  it('animated moves (Open Exercises Dataset) match oed-map.json and are bundled', () => {
+    const map = JSON.parse(readFileSync(new URL('../data/library/oed-map.json', import.meta.url), 'utf8'));
+    const matched = Object.keys(map.matched);
+    expect(matched.length).toBeGreaterThan(200);
+    expect(matched.length + Object.keys(map.unmatched).length).toBe(LIBRARY.length);
+    for (const id of matched) {
+      const e = LIBRARY_BY_ID.get(id);
+      expect(e, id).toBeTruthy();
+      expect(e!.anim, id).toMatch(/^\.\/exercises\/oed\/.+\.webp$/);
+      expect(existsSync(pub(e!.anim!)), e!.anim).toBe(true);
+      expect(['high', 'medium']).toContain(map.matched[id].confidence);
+    }
+    for (const id of Object.keys(map.unmatched)) expect(LIBRARY_BY_ID.get(id)?.anim, id).toBeUndefined();
+    expect(LIBRARY.filter((e) => e.anim).length).toBe(matched.length);
+  });
+  it('credits the Open Exercises Dataset (CC BY 4.0) with both links', () => {
+    for (const f of ['../README.md', '../README.en.md', '../NOTICE.md', '../docs/LIBRARY.md', '../src/components/ui.tsx']) {
+      const txt = readFileSync(new URL(f, import.meta.url), 'utf8');
+      expect(txt, f).toContain('https://github.com/laurentwu/open-exercises-dataset');
+      expect(txt, f).toContain('https://creativecommons.org/licenses/by/4.0/');
     }
   });
   it('variations point to existing exercises and go the right way', () => {

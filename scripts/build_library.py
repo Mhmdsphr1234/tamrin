@@ -7,11 +7,13 @@ Inputs (all committed):
   data/library/fa/*.txt               Persian name, movement pattern and steps:  id|name|pattern|step~step~step
   data/library/patterns.json          bilingual "good for", common mistakes and tips per movement pattern
   data/library/overrides.json         equipment, timed/per-side flags, difficulty ranks, missing English steps, gym/dumbbell extras
+  data/library/oed-map.json           moves animated with the Open Exercises Dataset (CC BY 4.0); their media is made by
+                                      scripts/build_oed_media.py into public/exercises/oed/
 
 Outputs (committed, so CI never needs ImageMagick):
   src/data/library.json   compact exercise list used by the app
   src/data/patterns.json  copy of the pattern texts
-  public/exercises/<id>-0.webp, <id>-1.webp   start/end frames (480px, WebP q50)
+  public/exercises/<id>-0.webp, <id>-1.webp   start/end frames (480px, WebP q50) of the moves without an animation
 
 Usage (maintainers):  python3 scripts/build_library.py [--images /path/to/free-exercise-db/exercises]
 The image step runs only when --images is given (needs ImageMagick `convert` with WebP support).
@@ -25,6 +27,7 @@ D = os.path.join(ROOT, 'data', 'library')
 src = {x['id']: x for x in json.load(open(os.path.join(D, 'source-exercises.json'), encoding='utf-8'))}
 patterns = json.load(open(os.path.join(D, 'patterns.json'), encoding='utf-8'))
 ov = json.load(open(os.path.join(D, 'overrides.json'), encoding='utf-8'))
+OED = json.load(open(os.path.join(D, 'oed-map.json'), encoding='utf-8'))['matched']
 
 fa = {}
 for f in sorted(os.listdir(os.path.join(D, 'fa'))):
@@ -137,7 +140,7 @@ for i in sorted(src):
         't': 1 if timed else 0,
         'ps': 1 if i in ov['perSide'] else 0,
         'r': rank,
-        **({'im': 'svg'} if i in FRAMES else {}),
+        **({'a': 1} if i in OED else {'im': 'svg'} if i in FRAMES else {}),
     })
 
 # Easier / harder / similar variations inside the same movement pattern.
@@ -178,6 +181,8 @@ if '--images' in sys.argv:
     os.makedirs(out, exist_ok=True)
     jobs = []
     for e in lib:
+        if e['id'] in OED:
+            continue  # animated: see scripts/build_oed_media.py
         if e['id'] in FRAMES:
             for k, fr in enumerate(FRAMES[e['id']]):
                 with open(os.path.join(out, f"{e['id']}-{k}.svg"), 'w') as fh:

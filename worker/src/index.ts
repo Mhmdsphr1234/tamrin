@@ -1,6 +1,6 @@
 // Cloudflare Worker "tamrin": serves the Tamrin web app. There is no backend – all data stays in the browser.
 //   https://tamrin.lmnop.dpdns.org/              -> the PWA (dist/, with service worker: installable, works offline)
-//   https://tamrin.lmnop.dpdns.org/exercises/*   -> exercise frames, served by the image shard Workers (service bindings)
+//   https://tamrin.lmnop.dpdns.org/exercises/*   -> exercise animations and frames, served by the image shard Workers (service bindings)
 import { SITE } from './site.gen';
 import { IMAGE_SHARD } from './images.gen';
 import { SITE_HEADERS } from './headers';
@@ -8,7 +8,8 @@ import { SITE_HEADERS } from './headers';
 interface Fetcher {
   fetch(req: Request): Promise<Response>;
 }
-type Env = Record<'IMG0' | 'IMG1' | 'IMG2' | 'IMG3', Fetcher>;
+// one service binding per image shard (IMG0 … IMG9, see wrangler.jsonc and SHARDS in build-site.mjs)
+type Env = Record<string, Fetcher>;
 
 const decoded = new Map<string, Uint8Array>();
 function body(path: string): string | Uint8Array {
@@ -40,7 +41,7 @@ export default {
     if (path.startsWith('/exercises/')) {
       const shard = IMAGE_SHARD[path];
       if (shard === undefined) return new Response('Not found', { status: 404, headers: plain });
-      const upstream = await env[`IMG${shard}` as keyof Env].fetch(new Request(new URL(path, 'https://img.internal').toString(), { method: req.method, headers: req.headers }));
+      const upstream = await env[`IMG${shard}`].fetch(new Request(new URL(path, 'https://img.internal').toString(), { method: req.method, headers: req.headers }));
       const headers = new Headers(upstream.headers);
       for (const [k, v] of Object.entries(SITE_HEADERS)) headers.set(k, v);
       return new Response(upstream.body, { status: upstream.status, headers });

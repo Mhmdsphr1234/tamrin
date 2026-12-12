@@ -119,13 +119,17 @@ publishes the APK. Docs: [exercise library](docs/LIBRARY.md) · [programs](docs/
 
 ## 🙏 Credits
 
-- Exercise images and English instructions: [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain,
-  Unlicense). Persian translations, tips, common mistakes, variations and a few drawn frames: Hark.
+- Animations of 235 exercises: [Open Exercises Dataset](https://github.com/laurentwu/open-exercises-dataset) by Laurent Wu,
+  licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The animations were resized (384×288), widened to a
+  3:2 frame by repeating their edge pixels and re-encoded as WebP, and two still frames (start and end) were taken from each.
+  Details: [NOTICE.md](NOTICE.md).
+- Images of the other exercises and English instructions of all exercises: [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
+  (public domain, Unlicense). Persian translations, tips, common mistakes, variations and a few drawn frames: Hark.
 - Fonts: [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and [Inter](https://rsms.me/inter/) (OFL), bundled. Icons: [Lucide](https://lucide.dev) (ISC).
 
 ## 📄 License
 
-[MIT](LICENSE).
+[MIT](LICENSE). The Open Exercises Dataset animations keep their own license (CC BY 4.0); see [NOTICE.md](NOTICE.md).
 
 ⚠️ Tamrin is not medical advice. If you have an illness, injury or pain, talk to a doctor before you start, and stop any
 exercise that hurts.

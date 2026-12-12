@@ -114,6 +114,7 @@ textarea.input { min-height: 96px; resize: vertical; line-height: 1.7; }
 .anim.paused img.f1 { animation-play-state: paused; }
 @keyframes xfade { 0%, 18% { opacity: 0; } 42%, 68% { opacity: 1; } 92%, 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .anim img.f1 { animation-duration: 5s; } }
+.anim.moving { background: #fff; }
 .anim .ph { position: absolute; inset: 0; display: grid; place-items: center; color: #94a3b8; }
 .thumb { width: 74px; height: 58px; border-radius: 14px; flex: none; }
 
@@ -168,3 +169,4 @@ ol.steps li::before { content: counter(s); flex: none; width: 26px; height: 26px
 ul.dots { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
 ul.dots li { display: flex; gap: 10px; }
 ul.dots li::before { content: ''; flex: none; width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .55; margin-top: 9px; }
+.credit a { color: var(--ac); text-decoration: underline; text-underline-offset: 2px; }

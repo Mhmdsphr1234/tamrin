@@ -132,13 +132,14 @@ npm run android:apk  # APK (نیاز به Android SDK)
 
 ## 🙏 قدردانی
 
-- تصاویر و متن انگلیسی حرکات: [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (مالکیت عمومی، Unlicense). ترجمه‌ی فارسی، نکته‌ها، اشتباهات رایج، حرکات جایگزین و چند تصویر طراحی‌شده: هارک.
+- انیمیشن ۲۳۵ حرکت: [Open Exercises Dataset](https://github.com/laurentwu/open-exercises-dataset) اثر Laurent Wu، با مجوز [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). انیمیشن‌ها کوچک‌شده (۳۸۴×۲۸۸)، با تکرار لبه‌ها به قاب ۳:۲ گسترش‌یافته و دوباره به WebP فشرده شده‌اند و دو تصویر ثابت (شروع و پایان) از هر کدام برداشته شده است. جزئیات: [NOTICE.md](NOTICE.md).
+- تصاویر بقیه‌ی حرکات و متن انگلیسی همه‌ی حرکات: [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (مالکیت عمومی، Unlicense). ترجمه‌ی فارسی، نکته‌ها، اشتباهات رایج، حرکات جایگزین و چند تصویر طراحی‌شده: هارک.
 - فونت‌ها: [Vazirmatn](https://github.com/rastikerdar/vazirmatn) و [Inter](https://rsms.me/inter/) (OFL) – داخل برنامه، بدون بارگذاری از اینترنت.
 - آیکون‌ها: [Lucide](https://lucide.dev) (ISC).
 
 ## 📄 مجوز
 
-[MIT](LICENSE) – رایگان برای استفاده، تغییر و انتشار.
+[MIT](LICENSE) – رایگان برای استفاده، تغییر و انتشار. انیمیشن‌های Open Exercises Dataset مجوز خودشان (CC BY 4.0) را دارند؛ [NOTICE.md](NOTICE.md) را ببینید.
 
 ⚠️ «تمرین» جایگزین مشاوره‌ی پزشک یا مربی نیست. اگر بیماری، آسیب یا درد دارید، قبل از شروع با پزشک مشورت کنید و هر حرکتی که درد ایجاد می‌کند را متوقف کنید.
 

@@ -1,6 +1,6 @@
 // Prepares the Cloudflare deploy of the web app (see docs/DEPLOY.md):
 //  1. embeds the built app shell (../dist without exercises/) into the main Worker as src/site.gen.ts
-//  2. splits the ~6 MB of exercise frames into SHARDS image Workers (tamrin-img-0 … ) that bundle the files as
+//  2. splits the ~20 MB of exercise animations and frames into SHARDS image Workers (tamrin-img-0 … ) that bundle the files as
 //     binary "Data" modules, because one free-plan Worker script may be at most 3 MB.
 //     The main Worker forwards /exercises/* to the right shard through a service binding (no extra request cost
 //     to the user, no other Cloudflare product needed).
@@ -9,7 +9,7 @@ import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFi
 import { createHash } from 'node:crypto';
 import { extname, join, relative } from 'node:path';
 
-export const SHARDS = 4;
+export const SHARDS = 10; // keep in sync with the IMG<n> service bindings in wrangler.jsonc
 const MAX_SHARD_BYTES = 2.6 * 1024 * 1024;
 const root = new URL('../dist/', import.meta.url).pathname;
 const here = new URL('./', import.meta.url).pathname;

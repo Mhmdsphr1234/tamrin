@@ -12,7 +12,7 @@ import { applyReminders } from '../services/reminders';
 import { isNative, NATIVE_BUILD } from '../services/native';
 import { APK_URL, checkForUpdate, REPO_URL, WEB_URL, type UpdateInfo } from '../services/updates';
 import { speak } from '../services/feedback';
-import { confirmDialog, PageHeader, Seg, SettingRow, Stepper, Toggle } from '../components/ui';
+import { confirmDialog, OedCredit, PageHeader, Seg, SettingRow, Stepper, Toggle } from '../components/ui';
 import { Logo } from './Home';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -78,7 +78,7 @@ export default function Settings() {
     }
   };
   const doImages = async () => {
-    const urls = LIBRARY.flatMap((e) => e.frames);
+    const urls = LIBRARY.flatMap((e) => (e.anim ? [...e.frames, e.anim] : e.frames));
     setImgProgress('0%');
     await cacheAllImages(urls, (d, n) => setImgProgress(`${digits(Math.round((d / n) * 100), lang)}٪`.replace('٪', lang === 'fa' ? '٪' : '%')));
     setImgProgress(null);
@@ -213,7 +213,8 @@ export default function Settings() {
             </div>
           )}
           <SettingRow title={t('auto_check')}><Toggle on={s.autoUpdateCheck} onChange={(v) => update({ autoUpdateCheck: v })} label={t('auto_check')} /></SettingRow>
-          <p className="muted tiny" style={{ margin: '10px 2px 0' }}>{t('credits')}</p>
+          <p className="muted tiny credit" style={{ margin: '10px 2px 0' }}><OedCredit /></p>
+          <p className="muted tiny" style={{ margin: '6px 2px 0' }}>{t('credits')}</p>
         </div>
       </Section>
     </div>

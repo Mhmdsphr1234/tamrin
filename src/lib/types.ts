@@ -40,6 +40,8 @@ export interface Exercise {
   rank: number;
   /** image urls (1–2 frames, cross-faded); empty → placeholder */
   frames: string[];
+  /** looping animated WebP (Open Exercises Dataset); shown instead of the cross-fade, frames stay as the fallback */
+  anim?: string;
   easier: string[];
   harder: string[];
   similar: string[];
