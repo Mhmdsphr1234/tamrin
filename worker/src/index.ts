@@ -1,6 +1,7 @@
 // Cloudflare Worker "tamrin": serves the Tamrin web app. There is no backend – all data stays in the browser.
 //   https://tamrin.lmnop.dpdns.org/              -> the PWA (dist/, with service worker: installable, works offline)
 //   https://tamrin.lmnop.dpdns.org/exercises/*   -> exercise animations and frames, served by the image shard Workers (service bindings)
+//   https://tamrin.lmnop.dpdns.org/voice/*       -> Persian voice clips + manifest, served by the same shard Workers
 import { SITE } from './site.gen';
 import { IMAGE_SHARD } from './images.gen';
 import { SITE_HEADERS } from './headers';
@@ -38,7 +39,7 @@ export default {
       return new Response('Bad request', { status: 400, headers: plain });
     }
 
-    if (path.startsWith('/exercises/')) {
+    if (path.startsWith('/exercises/') || path.startsWith('/voice/')) {
       const shard = IMAGE_SHARD[path];
       if (shard === undefined) return new Response('Not found', { status: 404, headers: plain });
       const upstream = await env[`IMG${shard}`].fetch(new Request(new URL(path, 'https://img.internal').toString(), { method: req.method, headers: req.headers }));

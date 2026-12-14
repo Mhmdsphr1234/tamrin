@@ -9,7 +9,9 @@ import { stepsOf, tx } from '../lib/library';
 import { buildPlan, type Plan, type Step, type WorkStep } from '../lib/player';
 import { HARK_PROGRAMS, harkToProgram } from '../lib/harkPrograms';
 import { uuid } from '../lib/uuid';
-import { beep, keepAwake, rearmWakeLockOnVisible, speak, unlockAudio, vibrate } from '../services/feedback';
+import { beep, keepAwake, preloadVoice, rearmWakeLockOnVisible, speak, stopVoice, unlockAudio, vibrate } from '../services/feedback';
+import { phaseIntro, planCues, readyCue, restCue, workCue } from '../lib/cues';
+import type { Cue } from '../lib/voiceKey';
 import { confirmDialog, ExerciseAnim, Ring, Sheet, Thumb } from '../components/ui';
 import { defaultItem } from './ExercisePage';
 import type { EntryLog, Program, Session, Workout } from '../lib/types';
@@ -93,7 +95,7 @@ function Run({ loaded }: { loaded: Loaded }) {
   const lastTick = useRef(-1);
   const halfSaid = useRef(false);
   const step = steps[idx] as Step | undefined;
-  const say = useCallback((s: string) => settings.voice && void speak(s, lang), [settings.voice, lang]);
+  const say = useCallback((c: Cue) => settings.voice && void speak(c, lang), [settings.voice, lang]);
   const buzz = useCallback((ms: number | number[]) => settings.vibrate && void vibrate(ms), [settings.vibrate]);
   const sound = useCallback((k: 'tick' | 'go' | 'end') => settings.sound && beep(k), [settings.sound]);
 
@@ -117,18 +119,21 @@ function Run({ loaded }: { loaded: Loaded }) {
 
   const nextWork = useCallback((from: number): WorkStep | undefined => steps.slice(from).find((s): s is WorkStep => s.kind === 'work'), [steps]);
 
-  const announce = useCallback((s: Step | undefined) => {
+  const announce = useCallback((s: Step | undefined, at = idx) => {
     if (!s) return;
     if (s.kind === 'work') {
-      const e = ex(s.exerciseId);
-      const target = s.mode === 'time' ? `${digits(s.seconds ?? 30, lang)} ${t('sec')}` : `${digits(s.reps ?? 10, lang)} ${t('reps')}`;
-      const side = s.side ? ` ${s.side === 'left' ? t('side_left') : t('side_right')}` : '';
-      say(`${tx(e.name, lang)}${side}. ${target}`);
+      say(workCue(s, tx(ex(s.exerciseId).name, lang), t, lang, phaseIntro(steps, at)));
     } else if (!s.short) {
-      const n = nextWork(idx + 1);
-      say(`${t('voice_rest')}. ${n ? `${t('voice_next')}: ${tx(ex(n.exerciseId).name, lang)}` : ''}`);
+      const n = nextWork(at + 1);
+      say(restCue(n ? tx(ex(n.exerciseId).name, lang) : undefined, t));
     }
-  }, [ex, lang, say, t, nextWork, idx]);
+  }, [ex, lang, say, t, nextWork, idx, steps]);
+
+  // decode the voice clips of this workout ahead of time; stop talking when the player closes
+  useEffect(() => {
+    if (settings.voice) void preloadVoice(planCues(plan.steps, (id) => tx(ex(id).name, lang), t, lang), lang);
+    return () => stopVoice();
+  }, [plan, settings.voice, lang, ex, t]);
 
   // entering a step: set up its timer
   const enter = useCallback((i: number, list = steps) => {
@@ -164,7 +169,7 @@ function Run({ loaded }: { loaded: Loaded }) {
     if (completed) {
       sound('end');
       buzz([200, 100, 200, 100, 400]);
-      say(t('voice_done'));
+      say([t('voice_done')]);
     }
     setMode({ kind: 'done', session });
   }, [plan.entries, program, workout, sound, buzz, say, t]);
@@ -179,7 +184,7 @@ function Run({ loaded }: { loaded: Loaded }) {
     enter(n);
     const s = steps[n];
     if (s.kind === 'work') { sound('go'); buzz(150); } else if (!s.short) buzz([80, 60, 80]);
-    announce(s);
+    announce(s, n);
   }, [idx, steps, enter, finish, sound, buzz, announce]);
 
   const completeWork = useCallback((value?: number) => {
@@ -210,7 +215,7 @@ function Run({ loaded }: { loaded: Loaded }) {
           enter(0);
           sound('go');
           buzz(150);
-          announce(steps[0]);
+          announce(steps[0], 0);
         } else setMode({ ...mode, left });
         return;
       }
@@ -224,7 +229,7 @@ function Run({ loaded }: { loaded: Loaded }) {
         const s = steps[idx];
         if (s?.kind === 'work' && s.mode === 'time' && !halfSaid.current && (s.seconds ?? 0) >= 20 && left <= (s.seconds ?? 0) / 2) {
           halfSaid.current = true;
-          say(t('voice_halfway'));
+          say([t('voice_halfway')]);
         }
       }
       if (left <= 0) {
@@ -242,11 +247,11 @@ function Run({ loaded }: { loaded: Loaded }) {
     if (settings.getReadySec <= 0) {
       setMode({ kind: 'step' });
       enter(0);
-      announce(steps[0]);
+      announce(steps[0], 0);
     } else {
       setMode({ kind: 'ready', until: Date.now() + settings.getReadySec * 1000, left: settings.getReadySec });
       const first = steps[0];
-      if (first?.kind === 'work') say(`${t('get_ready')}. ${tx(ex(first.exerciseId).name, lang)}`);
+      if (first?.kind === 'work') say(readyCue(tx(ex(first.exerciseId).name, lang), t));
     }
   }, [settings.getReadySec, enter, announce, steps, say, t, ex, lang]);
 

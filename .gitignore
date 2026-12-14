@@ -18,3 +18,5 @@ secrets/
 .env.local
 worker/shards/
 e2e-failure.png
+.voice-cache/
+__pycache__/

@@ -5,6 +5,22 @@ and the project uses [Semantic Versioning](https://semver.org/). Each section be
 
 همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. متن هر نسخه، یادداشت انتشار همان نسخه در گیت‌هاب است.
 
+## [1.4.0] – 2026-12-14
+
+### فارسی
+
+- **راهنمای صوتی فارسی با صدای خود برنامه**: نام حرکت، ست چندم، تعداد تکرار یا ثانیه، استراحت و حرکت بعدی را به فارسی می‌شنوید – بدون اینترنت و بدون نیاز به موتور گفتار گوشی
+- اعلام «گرم کردن» و «سرد کردن»، «ست ۲ از ۳» و «ست آخر»؛ صدا هیچ‌وقت روی بوق‌ها نمی‌افتد
+- برای روشن کردنش: تنظیمات ← راهنمای صوتی. انگلیسی مثل قبل با صدای گوشی
+- صداها به‌صورت آفلاین با Piper و صدای «امیر» (داده‌های Datacula با مجوز CC0) ساخته شده‌اند؛ منبع در «تنظیمات ← درباره»
+
+### English
+
+- **Persian voice guide with the app’s own voice**: hear the move, the set, the reps or seconds, the rest and what comes next in Persian – offline, no text-to-speech engine needed on the phone
+- Warm-up and cool-down are announced, plus “set 2 of 3” and “last set”; the voice never talks over the beeps
+- Turn it on in Settings → Voice cues. English still uses the phone’s voice
+- Clips made offline with Piper and its “amir” Persian voice (Datacula dataset, CC0); credits in Settings → About
+
 ## [1.3.0] – 2026-12-12
 
 ### فارسی

@@ -12,6 +12,15 @@ import { serve } from './serve.mjs';
 const srv = await serve('../dist/', 4410);
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark', acceptDownloads: true });
+// 1.4.0: count voice clips the player starts (beeps are oscillators, voice clips are decoded audio buffers)
+await ctx.addInitScript(() => {
+  window.__voiceClips = [];
+  const start = AudioBufferSourceNode.prototype.start;
+  AudioBufferSourceNode.prototype.start = function (...a) {
+    if (this.buffer && this.buffer.duration > 0.2) window.__voiceClips.push(Math.round(this.buffer.duration * 100) / 100);
+    return start.apply(this, a);
+  };
+});
 const page = await ctx.newPage();
 const problems = [];
 page.on('pageerror', (e) => problems.push('pageerror: ' + e));
@@ -95,6 +104,18 @@ try {
   await page.waitForSelector('[data-testid=start-workout]');
   log('program saved');
 
+  // 1.4.0: turn on the voice guide (Persian: bundled Piper clips, no device text-to-speech needed)
+  const voiceReqs = [];
+  page.on('response', (r) => /\/voice\/fa\//.test(r.url()) && voiceReqs.push(`${r.status()} ${r.url().replace(/^.*\/voice\//, '')}`));
+  const programUrl = page.url();
+  await page.click('[data-testid=tab-settings]');
+  await page.locator('[role=switch][aria-label="راهنمای صوتی"]').click();
+  await page.locator('[data-testid=voice-credit]').waitFor();
+  const vlinks = await page.locator('[data-testid=voice-credit] a').evaluateAll((as) => as.map((a) => a.href));
+  assert(vlinks.some((h) => h.includes('piper1-gpl')) && vlinks.some((h) => h.includes('fa_IR/amir/medium')) && vlinks.some((h) => h.includes('publicdomain/zero')), 'About credits Piper and the voice: ' + vlinks);
+  await page.goto(programUrl);
+  await page.waitForSelector('[data-testid=start-workout]');
+
   // run the workout
   await page.click('[data-testid=start-workout]');
   await page.waitForSelector('[data-testid=player-ready]');
@@ -121,6 +142,12 @@ try {
   await page.waitForSelector('[data-testid=player-done]');
   assert(swapped, 'swap was tested');
   log('workout finished');
+  await page.waitForTimeout(600);
+  const clipsPlayed = await page.evaluate(() => window.__voiceClips.length);
+  const oggOk = voiceReqs.filter((r) => /^200 fa\/[pn]\/.+\.ogg$/.test(r)).length;
+  assert(voiceReqs.includes('200 fa/manifest.json') && oggOk >= 5 && !voiceReqs.some((r) => !r.startsWith('200')), 'voice clips load: ' + voiceReqs.slice(0, 8));
+  assert(clipsPlayed >= 5, 'voice clips are played (decoded Opus): ' + clipsPlayed);
+  log('persian voice guide ok', `${oggOk} clips loaded, ${clipsPlayed} played`);
   await page.click('[data-testid=back-home]');
   await page.click('[data-testid=tab-history]');
   await page.waitForSelector('[data-testid=calendar] .d.on', { timeout: 5000 });

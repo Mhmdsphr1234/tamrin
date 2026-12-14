@@ -56,7 +56,7 @@ and voice cues, and a progress calendar. No account, no ads, no internet needed.
 - 📝 **Your own programs** – pick exercises, sets, reps or time, rest, order and training days; multi-day (A/B), duplicate,
   edit, delete. Missing a move? Add a custom exercise with your own photos.
 - ▶️ **Workout player** – get-ready countdown, big animation, set and rep counter, timers for timed moves, rest countdown
-  (+15 s / skip), **beeps and vibration**, **voice cues** (text-to-speech), screen kept on, and **swap to an easier or harder
+  (+15 s / skip), **beeps and vibration**, **voice cues** (Persian with the app’s own built-in voice, offline; English with the phone’s text-to-speech), screen kept on, and **swap to an easier or harder
   version** mid-workout.
 - 🔥 **Automatic warm-up and cool-down** (~3 min each), matched to the muscles you train; can be turned off.
 - 📈 **Progress** – history, training calendar, streaks, workouts and minutes per week, per-exercise progress chart.
@@ -114,7 +114,7 @@ node scripts/e2e.mjs # end-to-end check of dist/ in Chromium
 ```
 
 Releases: add a section to `CHANGELOG.md`, bump `package.json`, push a `vX.Y.Z` tag – GitHub Actions builds, signs and
-publishes the APK. Docs: [exercise library](docs/LIBRARY.md) · [programs](docs/PROGRAMS.md) · [web deploy](docs/DEPLOY.md) ·
+publishes the APK. Docs: [exercise library](docs/LIBRARY.md) · [programs](docs/PROGRAMS.md) · [voice guide](docs/VOICE.md) · [web deploy](docs/DEPLOY.md) ·
 [contributing](CONTRIBUTING.md).
 
 ## 🙏 Credits
@@ -125,6 +125,10 @@ publishes the APK. Docs: [exercise library](docs/LIBRARY.md) · [programs](docs/
   Details: [NOTICE.md](NOTICE.md).
 - Images of the other exercises and English instructions of all exercises: [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
   (public domain, Unlicense). Persian translations, tips, common mistakes, variations and a few drawn frames: Hark.
+- Persian voice guide: generated offline with [Piper](https://github.com/OHF-Voice/piper1-gpl) (GPL-3.0; a build tool only, not part of
+  the app) and its “amir” Persian voice ([fa_IR-amir-medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir/medium)),
+  trained on the [Datacula](https://datacula.com/tts-databases) Persian speech dataset, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+  Details: [NOTICE.md](NOTICE.md).
 - Fonts: [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and [Inter](https://rsms.me/inter/) (OFL), bundled. Icons: [Lucide](https://lucide.dev) (ISC).
 
 ## 📄 License

@@ -194,6 +194,9 @@ export function ExerciseAnim({ ex, className = '', style, paused, eager }: { ex:
 
 export const OED_URL = 'https://github.com/laurentwu/open-exercises-dataset';
 export const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/';
+export const PIPER_URL = 'https://github.com/OHF-Voice/piper1-gpl';
+export const VOICE_URL = 'https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir/medium';
+export const CC0_URL = 'https://creativecommons.org/publicdomain/zero/1.0/';
 
 /** Attribution required by CC BY 4.0 for the Open Exercises Dataset animations (both links stay clickable). */
 export function OedCredit({ changes = true }: { changes?: boolean }) {
@@ -231,5 +234,20 @@ export function Ring({ size, progress, stroke = 12, children, color = 'var(--ac)
       </svg>
       <div className="ring-val">{children}</div>
     </div>
+  );
+}
+
+/** Credit for the bundled Persian voice clips (Settings → About; see NOTICE.md and docs/VOICE.md). */
+export function VoiceCredit() {
+  const { t } = useApp();
+  return (
+    <span data-testid="voice-credit">
+      {t('voice_credit_a')}{' '}
+      <a href={PIPER_URL} target="_blank" rel="noopener noreferrer" dir="ltr">Piper</a>{' '}
+      {t('voice_credit_b')}{' '}
+      (<a href={VOICE_URL} target="_blank" rel="noopener noreferrer" dir="ltr">fa_IR-amir-medium</a>){' '}
+      {t('voice_credit_d')}{' '}
+      <a href={CC0_URL} target="_blank" rel="noopener noreferrer" dir="ltr">CC0</a>. {t('voice_credit_c')}
+    </span>
   );
 }

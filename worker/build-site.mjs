@@ -1,8 +1,9 @@
 // Prepares the Cloudflare deploy of the web app (see docs/DEPLOY.md):
 //  1. embeds the built app shell (../dist without exercises/) into the main Worker as src/site.gen.ts
-//  2. splits the ~20 MB of exercise animations and frames into SHARDS image Workers (tamrin-img-0 … ) that bundle the files as
+//  2. splits the ~20 MB of exercise animations and frames and the ~4 MB of Persian voice clips (/voice/, since 1.4.0)
+//     into SHARDS image Workers (tamrin-img-0 … ) that bundle the files as
 //     binary "Data" modules, because one free-plan Worker script may be at most 3 MB.
-//     The main Worker forwards /exercises/* to the right shard through a service binding (no extra request cost
+//     The main Worker forwards /exercises/* and /voice/* to the right shard through a service binding (no extra request cost
 //     to the user, no other Cloudflare product needed).
 // Output (git-ignored): src/site.gen.ts, src/images.gen.ts, shards/<n>/{index.js,wrangler.jsonc,files/*}
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
@@ -16,7 +17,8 @@ const here = new URL('./', import.meta.url).pathname;
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2',
-  '.woff': 'font/woff', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp'
+  '.woff': 'font/woff', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp',
+  '.ogg': 'audio/ogg'
 };
 const TEXT = new Set(['.html', '.js', '.css', '.webmanifest', '.svg', '.txt', '.json']);
 
@@ -31,7 +33,7 @@ for (const f of files.sort()) {
   const rel = '/' + relative(root, f).split('\\').join('/');
   const ext = extname(f);
   if (!TYPES[ext]) continue;
-  if (rel.startsWith('/exercises/')) { images.push({ rel, f, size: statSync(f).size }); continue; }
+  if (rel.startsWith('/exercises/') || rel.startsWith('/voice/')) { images.push({ rel, f, size: statSync(f).size }); continue; }
   if (ext === '.woff') continue; // every browser that runs the app supports woff2
   const buf = readFileSync(f);
   const etag = '"' + createHash('sha256').update(buf).digest('base64url').slice(0, 22) + '"';
@@ -70,7 +72,9 @@ export default {
     const path = new URL(req.url).pathname;
     const f = FILES[path];
     if (!f) return new Response('Not found', { status: 404 });
-    const headers = { 'content-type': f[1], etag: f[2], 'cache-control': 'public, max-age=604800, stale-while-revalidate=86400' };
+    // the voice manifest changes with each app version; frames and clips are long-lived
+    const cache = path.endsWith('.json') ? 'no-cache' : 'public, max-age=604800, stale-while-revalidate=86400';
+    const headers = { 'content-type': f[1], etag: f[2], 'cache-control': cache };
     if (req.headers.get('if-none-match') === f[2]) return new Response(null, { status: 304, headers });
     return new Response(req.method === 'HEAD' ? null : f[0], { headers });
   }
@@ -78,7 +82,7 @@ export default {
 `);
   writeFileSync(join(dir, 'wrangler.jsonc'), JSON.stringify({
     name: `tamrin-img-${k}`, main: 'index.js', compatibility_date: '2025-09-01', workers_dev: false,
-    rules: [{ type: 'Data', globs: ['**/*.webp', '**/*.svg'], fallthrough: false }]
+    rules: [{ type: 'Data', globs: ['**/*.webp', '**/*.svg', '**/*.ogg', '**/*.json'], fallthrough: false }]
   }, null, 2));
   console.log(`shard ${k}: ${s.items.length} files, ${(s.bytes / 1e6).toFixed(2)} MB`);
 });
