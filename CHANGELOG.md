@@ -1,9 +1,10 @@
 # Changelog · تغییرات
 
 All notable changes to Tamrin are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/),
-and the project uses [Semantic Versioning](https://semver.org/). Each section becomes the notes of its GitHub Release.
+and the project uses [Semantic Versioning](https://semver.org/). The GitHub Release notes are not copied from here:
+they are short Persian-only one-liners in `release-notes/<version>.md` (see [docs/RELEASING.md](docs/RELEASING.md)).
 
-همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. متن هر نسخه، یادداشت انتشار همان نسخه در گیت‌هاب است.
+همه‌ی تغییرات مهم «تمرین» این‌جا نوشته می‌شود. یادداشت انتشار گیت‌هاب جداست: چند خط کوتاه فارسی در پوشه‌ی `release-notes`.
 
 ## [1.4.0] – 2026-12-14
 

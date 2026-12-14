@@ -56,5 +56,13 @@
     "vite-plugin-pwa": "^1.3.0",
     "vitest": "^5.1.2"
   },
-  "engines": { "node": ">=22.12" }
+  "engines": { "node": ">=22.12" },
+  "overrides": {
+    "@capacitor/cli": {
+      "tar": "^8.1.8"
+    },
+    "workbox-build": {
+      "glob": "^14.0.9"
+    }
+  }
 }

@@ -20,7 +20,8 @@ never break when a website is blocked.
 4. **Validate:** `npm test` (tests/programs.test.ts checks the schema, every exercise id, every frame file and that the
    file name equals the id). `npm run dev` → *Programs* to look at it.
 5. **Changelog:** add a section for the new version in `CHANGELOG.md` (Persian + English), e.g.
-   “New in Ready-made programs: *20-minute full body* (from @account)”.
+   “New in Ready-made programs: *20-minute full body* (from @account)”, plus a short Persian-only
+   `release-notes/<version>.md` for the GitHub Release (see [RELEASING.md](RELEASING.md)).
 6. **Release:** bump `version` in `package.json` (minor for new programs, e.g. 1.1.0), commit, tag `v1.1.0`, push the tag.
    CI builds and signs the APK and publishes the release; deploy the web version (docs/DEPLOY.md). Users get it with the
    in-app update check.

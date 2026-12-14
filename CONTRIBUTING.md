@@ -43,7 +43,7 @@ The exercise library is generated: edit the sources in `data/library/` (see [doc
 1. Fork, branch from `main` (`fix/…`, `feat/…`, `program/…`, `docs/…`).
 2. Keep PRs focused; add tests for logic changes (`tests/`).
 3. `npx tsc -b`, `npm test` and `npm run build` must pass – CI runs them (plus the end-to-end check) on every PR.
-4. Add a line under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md) (Persian and English).
+4. Add a line under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md) (Persian and English). Release notes on GitHub are separate and Persian only – see [docs/RELEASING.md](docs/RELEASING.md).
 
 By contributing you agree that your contributions are licensed under the [MIT License](LICENSE) and that you follow the
 [Code of Conduct](CODE_OF_CONDUCT.md).

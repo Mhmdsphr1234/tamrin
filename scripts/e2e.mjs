@@ -79,7 +79,8 @@ try {
   const animOk = await page.waitForFunction(() => { const im = document.querySelector('.anim[data-anim="1"] img.loop'); return !!im && im.complete && im.naturalWidth === 432 && /\/exercises\/oed\/Burpees\.webp$/.test(im.src); }, null, { timeout: 5000 }).then(() => true, () => false);
   assert(animOk, 'Burpees animation loads');
   const links = await page.locator('[data-testid=oed-credit] a').evaluateAll((as) => as.map((a) => a.href));
-  assert(links.includes('https://github.com/laurentwu/open-exercises-dataset') && links.includes('https://creativecommons.org/licenses/by/4.0/'), 'exercise page credits the dataset: ' + links);
+  const hasLink = (u) => links.some((h) => h === u); // exact match, not a substring check
+  assert(hasLink('https://github.com/laurentwu/open-exercises-dataset') && hasLink('https://creativecommons.org/licenses/by/4.0/'), 'exercise page credits the dataset: ' + links);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   assert(await page.waitForFunction(() => !document.querySelector('.anim img.loop') && document.querySelectorAll('.anim:not(.thumb) img.f0, .anim:not(.thumb) img.f1').length === 2, null, { timeout: 4000 }).then(() => true, () => false), 'reduced motion shows the still cross-fade');
   await page.emulateMedia({ reducedMotion: 'no-preference' });

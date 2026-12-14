@@ -5,6 +5,8 @@ import { notesForLang, parseRelease } from '../src/services/updates';
 import { capWeekday } from '../src/services/reminders';
 // @ts-expect-error plain JS helper
 import { changelogSection } from '../scripts/changelog-section.mjs';
+// @ts-expect-error plain JS helper
+import { checkNotes, releaseBody, releaseTitle } from '../scripts/release-notes.mjs';
 
 const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
@@ -20,6 +22,17 @@ describe('release plumbing', () => {
     expect(sec).toBeTruthy();
     expect(sec).toContain('### فارسی');
     expect(sec).toContain('### English');
+  });
+  it('release notes for the current version are short Persian-only one-liners', () => {
+    const md = readFileSync(new URL(`../release-notes/${pkg.version}.md`, import.meta.url), 'utf8');
+    expect(checkNotes(md)).toEqual([]);
+    const body = releaseBody(md, pkg.version);
+    expect(body.split('\n---\n')[0]).not.toMatch(/[A-Za-z]/);
+    expect(notesForLang(body, 'fa')).toBe(body);
+    expect(releaseTitle('v1.4.0')).toBe('تمرین ۱.۴.۰');
+    expect(checkNotes('- new thing')).not.toEqual([]);
+    expect(checkNotes('### فارسی\n- چیز')).not.toEqual([]);
+    expect(checkNotes('- ' + 'آ'.repeat(200))).not.toEqual([]);
   });
   it('update check parses GitHub releases and picks the notes language', () => {
     const body = '### فارسی\n- چیز جدید\n\n### English\n- new thing\n\n---\nDownload…';

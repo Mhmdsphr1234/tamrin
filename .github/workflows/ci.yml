@@ -43,8 +43,12 @@ jobs:
         run: |
           npx playwright install --with-deps chromium-headless-shell
           node scripts/e2e.mjs
-      - name: Release notes extractor
-        run: node scripts/changelog-section.mjs "$(node -p "require('./package.json').version")" > /dev/null
+      - name: Release notes (Persian-only one-liners for the current version)
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          node scripts/changelog-section.mjs "$VERSION" > /dev/null
+          node scripts/release-notes.mjs --check
+          node scripts/release-notes.mjs "$VERSION"
 
   audit:
     name: npm audit (shipped dependencies)

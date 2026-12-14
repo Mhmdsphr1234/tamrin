@@ -1,5 +1,5 @@
-# Builds the signed Android APK, then publishes it in a GitHub Release whose notes are the matching section of
-# CHANGELOG.md (Persian + English).
+# Builds the signed Android APK, then publishes it in a GitHub Release whose notes come from
+# release-notes/<version>.md: Persian only, a few short one-liners (see docs/RELEASING.md).
 #
 # Trigger: the owner pushes a tag like v1.2.0 (or runs it by hand from Actions → Release → Run workflow).
 # Never runs for pull requests or forks: it only listens to tag pushes/manual runs in this repository, and every
@@ -41,6 +41,7 @@ jobs:
           if [ "${GITHUB_REF_TYPE}" = "tag" ]; then TAG="${GITHUB_REF_NAME}"; else TAG="v${VERSION}"; fi
           if [ "$TAG" != "v${VERSION}" ]; then echo "::error::Tag $TAG does not match package.json version $VERSION"; exit 1; fi
           node scripts/changelog-section.mjs "$VERSION" > /dev/null
+          node scripts/release-notes.mjs "$VERSION" > /dev/null
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
@@ -186,23 +187,15 @@ jobs:
           VERSION: ${{ needs.guard.outputs.version }}
           TAG: ${{ needs.guard.outputs.tag }}
         run: |
-          node scripts/changelog-section.mjs "$VERSION" > notes.md
-          {
-            echo
-            echo '---'
-            echo
-            echo '**دانلود / Download:** [اندروید APK](https://github.com/Mhmdsphr1234/tamrin/releases/download/'"$TAG"'/Tamrin-'"$VERSION"'.apk) · [نسخه‌ی وب / Web](https://tamrin.lmnop.dpdns.org)'
-            echo
-            echo 'به‌روزرسانی روی نسخه‌ی قبلی نصب می‌شود و داده‌ها می‌مانند. · Updates install over the previous version and keep your data.'
-            echo
-            echo 'SHA-256 checksums: `SHA256SUMS.txt` · Android signing certificate SHA-256: `FE:1D:23:3E:3B:CA:BA:B0:D2:C9:74:65:EC:1A:CC:41:B7:09:90:4D:BE:76:09:F1:72:87:78:8E:33:7E:50:DE`'
-          } >> notes.md
+          # Persian-only one-liners + download hint; fails if the notes are missing, too long or contain English
+          node scripts/release-notes.mjs "$VERSION" > notes.md
+          TITLE=$(node scripts/release-notes.mjs "$VERSION" --title)
           cat notes.md
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "Release $TAG exists, updating notes and assets"
-            gh release edit "$TAG" --title "تمرین ${TAG}" --notes-file notes.md
+            gh release edit "$TAG" --title "$TITLE" --notes-file notes.md
           else
-            gh release create "$TAG" --target "$GITHUB_SHA" --title "تمرین ${TAG}" --notes-file notes.md --latest
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TITLE" --notes-file notes.md --latest
           fi
           gh release upload "$TAG" dist-release/* --clobber
           gh release view "$TAG" --json url,assets --jq '.url, (.assets[] | "\(.name)  \(.size)")'
